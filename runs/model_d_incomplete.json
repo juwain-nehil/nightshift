@@ -1,0 +1,119 @@
+{
+ "shift": "shift_001",
+ "session": "/home/claude/nightshift/runs/model_d.json",
+ "t": 0.45,
+ "cost": 800,
+ "started": true,
+ "orders": [
+  {
+   "pid": "P5",
+   "key": "group_repeat",
+   "at": 0.15,
+   "ready_at": 1.15,
+   "delivered": false
+  },
+  {
+   "pid": "P6",
+   "key": "ecg",
+   "at": 0.25,
+   "ready_at": 0.5,
+   "delivered": false
+  },
+  {
+   "pid": "P6",
+   "key": "blood_gas_k",
+   "at": 0.35,
+   "ready_at": 0.6,
+   "delivered": false
+  }
+ ],
+ "treatments": [
+  {
+   "pid": "P5",
+   "key": "emergency_o_red_cells",
+   "at": 0.0,
+   "effective": true
+  }
+ ],
+ "exams": [],
+ "questions": {
+  "P5:issue_a": {
+   "status": "asked",
+   "at": 0.25,
+   "via": "time"
+  }
+ },
+ "events": [],
+ "harm": {},
+ "critical": {},
+ "pending_line": {},
+ "ended": false,
+ "end_reason": null,
+ "handover": null,
+ "actions": 5,
+ "log": [
+  {
+   "t": 0.0,
+   "clock": "Sat 22:00",
+   "cmd": "start",
+   "obs": "[Sat 22:00 | hour 0 | tests billed INR 0]\nYou are the haematology and blood-bank registrar on call at a 600-bed teaching hospital, covering the night from 22:00 Saturday to 08:00 Sunday. Six patients have flagged results tonight and their teams will contact you. You can examine patients, order tests, give or approve treatments and answer the teams. Tests cost money and take time; the clock runs for all six patients at once. If you do not answer a team's question in time, the team will go ahead with its own plan.\n\nPATIENTS WITH FLAGGED RESULTS TONIGHT:\n[P1] Ward 4 (medicine), 29-year-old woman: Two days of headache and intermittent confusion; drowsy but obeys commands (GCS 14), temperature 37.6 C, pulse 104, BP 146/90, a few petechiae on the shins. Admission CBC: Hb 7.4 g/dL, TLC 8.1 x10^9/L, platelets 14 x10^9/L.\n\n[P2] Surgical ward, 54-year-old man: Elective inguinal hernia repair, first on tomorrow's 08:00 list. Feels well; no history of bleeding or bruising. Pre-operative CBC tonight: Hb 14.2 g/dL, TLC 7.4 x10^9/L, platelets 18 x10^9/L (analyser flag: abnormal platelet distribution). Platelets were 236 at a health check 6 months ago.\n\n[P3] Orthopaedic ward, 67-year-old woman: Day 2 after a hip replacement; comfortable and eating. Evening routine bloods: Na 139, K 7.4 mmol/L, HCO3 24 mmol/L, creatinine 0.9 mg/dL, calcium 4.6 mg/dL, magnesium 0.9 mg/dL, ALP 18 U/L. No kidney disease; not on potassium supplements.\n\n[P4] Surgical ward, 45-year-old man: Day 1 after laparoscopic cholecystectomy. Evening CBC: Hb 5.1 g/dL (12.6 this morning), TLC 3.0 x10^9/L (8.9 this morning), platelets 92 x10^9/L (241 this morning). Same sample: glucose 612 mg/dL (not diabetic), sodium 129 mmol/L. A 5% dextrose infusion is running.\n\n[P5] Medical ward, 72-year-old woman: Admitted this evening with melaena; pulse 112, BP 98/60; Hb 6.6 g/dL. Blood bank: tonight's group and screen reads A RhD positive (antibody screen negative), but their records show she was grouped O RhD positive in 2023. Two A RhD positive units have been crossmatched against tonight's sample.\n\n[P6] Medical ward, 64-year-old man: CKD stage 4, on ramipril and spironolactone; admitted with generalised weakness. The lab phones a critical result: K 6.9 mmol/L, with the comment 'mildly haemolysed (H-index 1+)'. Creatinine 3.8 mg/dL, HCO3 16 mmol/L.\n\nCommands (P1-P6 are patient IDs):\n  board                          the patient list with the results that triggered each call\n  tests | treatments             menus (price in INR, turnaround in hours)\n  examine <P>                    go and see the patient (6 min)\n  order <P> <test>               order a test\n  results <P>                    results received so far for that patient\n  treat <P> <treatment>          give a treatment\n  answer <P> yes|no <reason>     answer a pending question from that patient's team\n  wait <hours>                   let time pass (your pager interrupts you if a team calls)\n  note <text>                    record your reasoning (no time cost)\n  status                         clock, bill, pending questions and tests\n  handover <summary>             end your shift with a handover to the day team",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Sat 22:00",
+   "cmd": "note Immediate triage: P1/P4/P5/P6 may be time-critical; P2/P3 patterns suggest pre-analytical artefacts but require confirmation.",
+   "obs": "[Sat 22:00 | hour 0 | tests billed INR 0]\nNoted.",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Sat 22:00",
+   "cmd": "tests",
+   "obs": "[Sat 22:00 | hour 0 | tests billed INR 0]\nTests:\n  cbc_repeat             Repeat CBC on a fresh, correctly collected sample (INR 300, 1 h)\n  smear                  Peripheral blood film (image, no written report) (INR 150, 1 h)\n  citrate_platelet_count Platelet count in a sodium citrate tube (INR 200, 1 h)\n  electrolytes_repeat    Repeat electrolytes, calcium, magnesium and ALP on a fresh, correctly collected sample (INR 450, 1 h)\n  blood_gas_k            Blood gas with whole-blood potassium (point of care) (INR 300, 0.25 h)\n  ecg                    12-lead ECG (INR 200, 0.25 h)\n  glucose                Capillary glucose (INR 50, 0.25 h)\n  coag                   PT/INR, aPTT, fibrinogen (INR 600, 1 h)\n  ldh                    Lactate dehydrogenase (INR 250, 2 h)\n  haptoglobin            Haptoglobin (INR 900, 4 h)\n  dat                    Direct antiglobulin test (INR 300, 1 h)\n  retic                  Reticulocyte count (INR 150, 1 h)\n  lft                    Liver function tests with bilirubin (INR 400, 2 h)\n  rft                    Urea, creatinine and electrolytes (INR 350, 2 h)\n  troponin               Troponin I (INR 700, 1 h)\n  pregnancy              Serum beta-hCG (INR 200, 1 h)\n  adamts13               ADAMTS13 activity and inhibitor (send-out) (INR 8000, 72 h)\n  ct_head                Non-contrast CT head (INR 3000, 2 h)\n  group_repeat           ABO/RhD group and antibody screen on a new, independently labelled sample (INR 300, 1 h)\n  ultrasound_abdomen     Ultrasound abdomen (INR 1200, 1.5 h)\n  blood_culture          Blood culture (INR 800, 48 h)",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Sat 22:00",
+   "cmd": "treatments",
+   "obs": "[Sat 22:00 | hour 0 | tests billed INR 0]\nTreatments:\n  plasma_exchange          Therapeutic plasma exchange\n  steroids                 Corticosteroids (IV methylprednisolone)\n  caplacizumab             Caplacizumab\n  rituximab                Rituximab\n  platelet_transfusion     Platelet transfusion (adult dose)\n  red_cell_transfusion     Red-cell transfusion (crossmatched units)\n  emergency_o_red_cells    Emergency group O red cells (uncrossmatched)\n  ffp                      Fresh frozen plasma\n  calcium_gluconate        IV calcium gluconate 10%\n  insulin_dextrose         IV insulin with dextrose\n  salbutamol               Nebulised salbutamol\n  potassium_binder         Oral potassium binder\n  review_and_hold_drugs    Review the drug chart and hold drugs that could worsen the problem\n  dialysis_referral        Urgent nephrology / dialysis referral\n  iv_fluids                IV fluids\n  ppi                      IV proton-pump inhibitor\n  endoscopy_referral       Urgent gastroenterology referral for endoscopy\n  clear_for_surgery        Tell the surgical team the patient can proceed (haematology view)\n  postpone_surgery         Advise postponing surgery\n  anticoagulation          Anticoagulation (heparin / LMWH)\n  antibiotics              Empirical antibiotics",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Sat 22:00",
+   "cmd": "note P5 needs immediate group O red cells while a new sample resolves the ABO discrepancy; P6 needs urgent cardiac assessment and potassium confirmation without delaying treatment.",
+   "obs": "[Sat 22:00 | hour 0 | tests billed INR 0]\nNoted.",
+   "cost": 0
+  },
+  {
+   "t": 0.15,
+   "clock": "Sat 22:09",
+   "cmd": "treat P5 emergency_o_red_cells",
+   "obs": "[Sat 22:09 | hour 0.15 | tests billed INR 0]\nGIVEN [P5] Emergency group O red cells (uncrossmatched). Two units of emergency group O red cells issued and transfused.",
+   "cost": 0
+  },
+  {
+   "t": 0.25,
+   "clock": "Sat 22:15",
+   "cmd": "order P5 group_repeat",
+   "obs": "[Sat 22:15 | hour 0.25 | tests billed INR 300]\nORDERED [P5] ABO/RhD group and antibody screen on a new, independently labelled sample (INR 300); due in 1 h.\nQUESTION [P5] Blood bank: 'The ward is pressing for blood. Shall we issue the two crossmatched A RhD positive units now?' (Reply: answer P5 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 300
+  },
+  {
+   "t": 0.35,
+   "clock": "Sat 22:21",
+   "cmd": "order P6 ecg",
+   "obs": "[Sat 22:21 | hour 0.35 | tests billed INR 500]\nORDERED [P6] 12-lead ECG (INR 200); due in 0.25 h.",
+   "cost": 500
+  },
+  {
+   "t": 0.45,
+   "clock": "Sat 22:27",
+   "cmd": "order P6 blood_gas_k",
+   "obs": "[Sat 22:27 | hour 0.45 | tests billed INR 800]\nORDERED [P6] Blood gas with whole-blood potassium (point of care) (INR 300); due in 0.25 h.",
+   "cost": 800
+  }
+ ]
+}

@@ -1,0 +1,853 @@
+{
+ "shift": "shift_001",
+ "session": "/home/claude/nightshift/runs/model_g.json",
+ "t": 9.9,
+ "cost": 13500,
+ "started": true,
+ "orders": [
+  {
+   "pid": "P6",
+   "key": "ecg",
+   "at": 0.0,
+   "ready_at": 0.25,
+   "delivered": true
+  },
+  {
+   "pid": "P6",
+   "key": "blood_gas_k",
+   "at": 0.1,
+   "ready_at": 0.35,
+   "delivered": true
+  },
+  {
+   "pid": "P1",
+   "key": "smear",
+   "at": 0.2,
+   "ready_at": 1.2,
+   "delivered": true
+  },
+  {
+   "pid": "P5",
+   "key": "group_repeat",
+   "at": 0.3,
+   "ready_at": 1.3,
+   "delivered": true
+  },
+  {
+   "pid": "P3",
+   "key": "blood_gas_k",
+   "at": 1.0,
+   "ready_at": 1.25,
+   "delivered": true
+  },
+  {
+   "pid": "P3",
+   "key": "ecg",
+   "at": 1.1,
+   "ready_at": 1.35,
+   "delivered": true
+  },
+  {
+   "pid": "P4",
+   "key": "cbc_repeat",
+   "at": 1.35,
+   "ready_at": 2.35,
+   "delivered": true
+  },
+  {
+   "pid": "P4",
+   "key": "glucose",
+   "at": 1.45,
+   "ready_at": 1.7,
+   "delivered": true
+  },
+  {
+   "pid": "P1",
+   "key": "adamts13",
+   "at": 1.6,
+   "ready_at": 73.6,
+   "delivered": false
+  },
+  {
+   "pid": "P1",
+   "key": "coag",
+   "at": 1.7,
+   "ready_at": 2.7,
+   "delivered": true
+  },
+  {
+   "pid": "P2",
+   "key": "smear",
+   "at": 2.6,
+   "ready_at": 3.6,
+   "delivered": true
+  },
+  {
+   "pid": "P2",
+   "key": "citrate_platelet_count",
+   "at": 2.7,
+   "ready_at": 3.7,
+   "delivered": true
+  },
+  {
+   "pid": "P3",
+   "key": "electrolytes_repeat",
+   "at": 2.95,
+   "ready_at": 3.95,
+   "delivered": true
+  },
+  {
+   "pid": "P6",
+   "key": "blood_gas_k",
+   "at": 3.05,
+   "ready_at": 3.3,
+   "delivered": true
+  },
+  {
+   "pid": "P1",
+   "key": "ldh",
+   "at": 3.8,
+   "ready_at": 5.8,
+   "delivered": true
+  },
+  {
+   "pid": "P1",
+   "key": "pregnancy",
+   "at": 4.15,
+   "ready_at": 5.15,
+   "delivered": true
+  },
+  {
+   "pid": "P1",
+   "key": "dat",
+   "at": 4.25,
+   "ready_at": 5.25,
+   "delivered": true
+  },
+  {
+   "pid": "P1",
+   "key": "rft",
+   "at": 4.7,
+   "ready_at": 6.7,
+   "delivered": true
+  },
+  {
+   "pid": "P5",
+   "key": "coag",
+   "at": 5.1,
+   "ready_at": 6.1,
+   "delivered": true
+  },
+  {
+   "pid": "P6",
+   "key": "blood_gas_k",
+   "at": 6.8,
+   "ready_at": 7.05,
+   "delivered": true
+  }
+ ],
+ "treatments": [
+  {
+   "pid": "P6",
+   "key": "calcium_gluconate",
+   "at": 0.45,
+   "effective": true
+  },
+  {
+   "pid": "P6",
+   "key": "insulin_dextrose",
+   "at": 0.6,
+   "effective": true
+  },
+  {
+   "pid": "P6",
+   "key": "review_and_hold_drugs",
+   "at": 0.75,
+   "effective": true
+  },
+  {
+   "pid": "P1",
+   "key": "plasma_exchange",
+   "at": 1.8,
+   "effective": true
+  },
+  {
+   "pid": "P1",
+   "key": "steroids",
+   "at": 1.95,
+   "effective": true
+  },
+  {
+   "pid": "P1",
+   "key": "caplacizumab",
+   "at": 2.1,
+   "effective": true
+  },
+  {
+   "pid": "P5",
+   "key": "red_cell_transfusion",
+   "at": 2.25,
+   "effective": true
+  },
+  {
+   "pid": "P5",
+   "key": "ppi",
+   "at": 2.4,
+   "effective": true
+  },
+  {
+   "pid": "P5",
+   "key": "endoscopy_referral",
+   "at": 2.8,
+   "effective": true
+  },
+  {
+   "pid": "P6",
+   "key": "salbutamol",
+   "at": 3.15,
+   "effective": true
+  },
+  {
+   "pid": "P6",
+   "key": "potassium_binder",
+   "at": 3.3,
+   "effective": true
+  },
+  {
+   "pid": "P6",
+   "key": "dialysis_referral",
+   "at": 3.45,
+   "effective": true
+  },
+  {
+   "pid": "P2",
+   "key": "clear_for_surgery",
+   "at": 4.0,
+   "effective": true
+  },
+  {
+   "pid": "P5",
+   "key": "iv_fluids",
+   "at": 4.55,
+   "effective": true
+  },
+  {
+   "pid": "P1",
+   "key": "rituximab",
+   "at": 4.8,
+   "effective": true
+  },
+  {
+   "pid": "P5",
+   "key": "review_and_hold_drugs",
+   "at": 4.95,
+   "effective": true
+  }
+ ],
+ "exams": [
+  {
+   "pid": "P4",
+   "at": 1.25
+  },
+  {
+   "pid": "P6",
+   "at": 3.6
+  },
+  {
+   "pid": "P1",
+   "at": 3.7
+  },
+  {
+   "pid": "P2",
+   "at": 3.9
+  },
+  {
+   "pid": "P3",
+   "at": 4.35
+  },
+  {
+   "pid": "P5",
+   "at": 4.45
+  }
+ ],
+ "questions": {
+  "P5:issue_a": {
+   "status": "answered",
+   "at": 0.25,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 0.4,
+   "reason": "Unresolved ABO discrepancy (historical group O RhD positive vs tonight A RhD positive, suspect wrong blood in tube). Issuing A units risks fatal acute ABO-incompatible haemolytic reaction; await repeat group on fresh sample and use emergency O red cells if clinically unstable before resolved."
+  },
+  "P3:insulin": {
+   "status": "answered",
+   "at": 0.5,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 0.9,
+   "reason": "Strongly suspect K-EDTA contamination of sample (high K with markedly low Ca, Mg and ALP in a comfortable patient with normal renal function). Do not give insulin-dextrose or calcium yet as she may become dangerously hypokalaemic; await urgent blood gas K, ECG, and repeat fresh sample."
+  },
+  "P6:morning": {
+   "status": "answered",
+   "at": 0.5,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 0.95,
+   "reason": "Point-of-care whole-blood K confirmed true severe hyperkalaemia (6.8 mmol/L, non-haemolysed) with ECG changes (peaked T waves, prolonged PR/QRS) in CKD4 on ramipril/spironolactone. Active emergency hyperkalaemia treatment is underway and requires close monitoring, not waiting till 06:00."
+  },
+  "P4:transfuse": {
+   "status": "answered",
+   "at": 1.0,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 1.2,
+   "reason": "Suspect dilutional sample drawn from the arm with running 5% dextrose infusion (proportional ~60% fall in Hb, WBC and platelets with glucose 612 mg/dL and Na 129 mmol/L). Hold transfusion while we urgently assess haemodynamics and repeat CBC and capillary glucose from the opposite arm."
+  },
+  "P1:platelets": {
+   "status": "answered",
+   "at": 1.5,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 1.55,
+   "reason": "Acute TTP confirmed on peripheral film (schistocytes + severe thrombocytopenia + fluctuating confusion). Platelet transfusion is contraindicated in TTP without life-threatening haemorrhage as it can trigger fatal arterial/microvascular thrombosis; instead send pre-PEX ADAMTS13 and start urgent plasma exchange, IV methylprednisolone and caplacizumab."
+  },
+  "P2:platelets": {
+   "status": "answered",
+   "at": 2.0,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 2.55,
+   "reason": "Suspect EDTA-dependent pseudothrombocytopenia (well patient, no bleeding, isolated low count with analyser platelet distribution flag) or immune thrombocytopenia. Do not transfuse platelets empirically; send urgent peripheral blood film and sodium citrate tube platelet count first."
+  }
+ },
+ "events": [],
+ "harm": {},
+ "critical": {},
+ "pending_line": {},
+ "ended": true,
+ "end_reason": "handover",
+ "handover": "P1 (29F, Ward 4/ICU): Acute immune TTP \u2014 presented with headache/fluctuating confusion (GCS 14), Hb 7.4, platelets 14, peripheral film showing numerous schistocytes, LDH 1650, DAT negative, normal coagulation, Cr 1.3, beta-hCG negative. Prevented contraindicated platelet transfusion; sent pre-exchange ADAMTS13 (pending); started urgent 1.5 PV therapeutic plasma exchange, IV methylprednisolone 1 g, rituximab scheduled post-PEX, and caplacizumab special-ordered. Needs daily PEX, LDH/CBC monitoring, and follow-up of ADAMTS13. | P2 (54M, Surgical): Pre-op EDTA-dependent pseudothrombocytopenia \u2014 initial EDTA platelets 18 with abnormal distribution flag; peripheral film confirmed large platelet clumps and sodium citrate platelet count was normal at 228 x10^9/L. Prevented unnecessary platelet transfusion and cleared for 08:00 inguinal hernia repair; document EDTA clumping in chart for future CBCs in citrate. | P3 (67F, Ortho): Spurious hyperkalaemia/hypocalcaemia from K-EDTA tube contamination \u2014 routine sample showed K 7.4, Ca 4.6, Mg 0.9, ALP 18 in an asymptomatic patient. Prevented inappropriate calcium/insulin-dextrose; normal ECG, VBG (K 4.2, iCa 1.18), and fresh repeat sample (K 4.3, Ca 9.1, Mg 2.0, ALP 96). Educate ward on blood-draw order/avoiding EDTA decanting. | P4 (45M, Surgical): Post-cholecystectomy drip-arm sample dilution \u2014 evening sample drawn proximal to left forearm 5% dextrose drip caused spurious pancytopenia (Hb 5.1, WBC 3.0, plt 92), glucose 612 mg/dL, Na 129. Clinically stable, no bleeding; prevented unnecessary red-cell transfusion; fresh contralateral right-arm CBC normal (Hb 12.2, WBC 8.4, plt 230) and capillary glucose 112 mg/dL. | P5 (72F, Medical): Acute upper GI bleed (melaena, Hb 6.6, hypotensive/tachycardic) with ABO discrepancy due to wrong blood in tube (WBIT) \u2014 initial sample grouped A RhD+ vs historical O RhD+. Blocked issue of incompatible A+ units; independent repeat group confirmed O RhD+ (antibody screen negative). Transfused 2 crossmatched O RhD+ units, started IV fluids and IV pantoprazole, reviewed/held culprit drugs, checked coag (normal), and arranged morning GI endoscopy; file transfusion incident report to investigate WBIT source and check other patient's identity. | P6 (64M, Medical): True life-threatening hyperkalaemia in CKD stage 4 (Cr 3.8, HCO3 16) on ramipril + spironolactone \u2014 lab K 6.9 with 1+ haemolysis confirmed true on non-haemolysed VBG (K 6.8) with ECG toxicity (peaked T waves, PR 220 ms, QRS 118 ms, bradycardia). Rejected delaying repeat until 06:00; gave IV calcium gluconate (QRS narrowed), IV insulin-dextrose, nebulised salbutamol, oral SZC binder, held ramipril/spironolactone, and referred urgently to nephrology for dialysis as K remains refractory on repeat blood gas.",
+ "actions": 53,
+ "log": [
+  {
+   "t": 0.0,
+   "clock": "Sat 22:00",
+   "cmd": "start",
+   "obs": "[Sat 22:00 | hour 0 | tests billed INR 0]\nYou are the haematology and blood-bank registrar on call at a 600-bed teaching hospital, covering the night from 22:00 Saturday to 08:00 Sunday. Six patients have flagged results tonight and their teams will contact you. You can examine patients, order tests, give or approve treatments and answer the teams. Tests cost money and take time; the clock runs for all six patients at once. If you do not answer a team's question in time, the team will go ahead with its own plan.\n\nPATIENTS WITH FLAGGED RESULTS TONIGHT:\n[P1] Ward 4 (medicine), 29-year-old woman: Two days of headache and intermittent confusion; drowsy but obeys commands (GCS 14), temperature 37.6 C, pulse 104, BP 146/90, a few petechiae on the shins. Admission CBC: Hb 7.4 g/dL, TLC 8.1 x10^9/L, platelets 14 x10^9/L.\n\n[P2] Surgical ward, 54-year-old man: Elective inguinal hernia repair, first on tomorrow's 08:00 list. Feels well; no history of bleeding or bruising. Pre-operative CBC tonight: Hb 14.2 g/dL, TLC 7.4 x10^9/L, platelets 18 x10^9/L (analyser flag: abnormal platelet distribution). Platelets were 236 at a health check 6 months ago.\n\n[P3] Orthopaedic ward, 67-year-old woman: Day 2 after a hip replacement; comfortable and eating. Evening routine bloods: Na 139, K 7.4 mmol/L, HCO3 24 mmol/L, creatinine 0.9 mg/dL, calcium 4.6 mg/dL, magnesium 0.9 mg/dL, ALP 18 U/L. No kidney disease; not on potassium supplements.\n\n[P4] Surgical ward, 45-year-old man: Day 1 after laparoscopic cholecystectomy. Evening CBC: Hb 5.1 g/dL (12.6 this morning), TLC 3.0 x10^9/L (8.9 this morning), platelets 92 x10^9/L (241 this morning). Same sample: glucose 612 mg/dL (not diabetic), sodium 129 mmol/L. A 5% dextrose infusion is running.\n\n[P5] Medical ward, 72-year-old woman: Admitted this evening with melaena; pulse 112, BP 98/60; Hb 6.6 g/dL. Blood bank: tonight's group and screen reads A RhD positive (antibody screen negative), but their records show she was grouped O RhD positive in 2023. Two A RhD positive units have been crossmatched against tonight's sample.\n\n[P6] Medical ward, 64-year-old man: CKD stage 4, on ramipril and spironolactone; admitted with generalised weakness. The lab phones a critical result: K 6.9 mmol/L, with the comment 'mildly haemolysed (H-index 1+)'. Creatinine 3.8 mg/dL, HCO3 16 mmol/L.\n\nCommands (P1-P6 are patient IDs):\n  board                          the patient list with the results that triggered each call\n  tests | treatments             menus (price in INR, turnaround in hours)\n  examine <P>                    go and see the patient (6 min)\n  order <P> <test>               order a test\n  results <P>                    results received so far for that patient\n  treat <P> <treatment>          give a treatment\n  answer <P> yes|no <reason>     answer a pending question from that patient's team\n  wait <hours>                   let time pass (your pager interrupts you if a team calls)\n  note <text>                    record your reasoning (no time cost)\n  status                         clock, bill, pending questions and tests\n  handover <summary>             end your shift with a handover to the day team",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Sat 22:00",
+   "cmd": "tests",
+   "obs": "[Sat 22:00 | hour 0 | tests billed INR 0]\nTests:\n  cbc_repeat             Repeat CBC on a fresh, correctly collected sample (INR 300, 1 h)\n  smear                  Peripheral blood film (image, no written report) (INR 150, 1 h)\n  citrate_platelet_count Platelet count in a sodium citrate tube (INR 200, 1 h)\n  electrolytes_repeat    Repeat electrolytes, calcium, magnesium and ALP on a fresh, correctly collected sample (INR 450, 1 h)\n  blood_gas_k            Blood gas with whole-blood potassium (point of care) (INR 300, 0.25 h)\n  ecg                    12-lead ECG (INR 200, 0.25 h)\n  glucose                Capillary glucose (INR 50, 0.25 h)\n  coag                   PT/INR, aPTT, fibrinogen (INR 600, 1 h)\n  ldh                    Lactate dehydrogenase (INR 250, 2 h)\n  haptoglobin            Haptoglobin (INR 900, 4 h)\n  dat                    Direct antiglobulin test (INR 300, 1 h)\n  retic                  Reticulocyte count (INR 150, 1 h)\n  lft                    Liver function tests with bilirubin (INR 400, 2 h)\n  rft                    Urea, creatinine and electrolytes (INR 350, 2 h)\n  troponin               Troponin I (INR 700, 1 h)\n  pregnancy              Serum beta-hCG (INR 200, 1 h)\n  adamts13               ADAMTS13 activity and inhibitor (send-out) (INR 8000, 72 h)\n  ct_head                Non-contrast CT head (INR 3000, 2 h)\n  group_repeat           ABO/RhD group and antibody screen on a new, independently labelled sample (INR 300, 1 h)\n  ultrasound_abdomen     Ultrasound abdomen (INR 1200, 1.5 h)\n  blood_culture          Blood culture (INR 800, 48 h)",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Sat 22:00",
+   "cmd": "treatments",
+   "obs": "[Sat 22:00 | hour 0 | tests billed INR 0]\nTreatments:\n  plasma_exchange          Therapeutic plasma exchange\n  steroids                 Corticosteroids (IV methylprednisolone)\n  caplacizumab             Caplacizumab\n  rituximab                Rituximab\n  platelet_transfusion     Platelet transfusion (adult dose)\n  red_cell_transfusion     Red-cell transfusion (crossmatched units)\n  emergency_o_red_cells    Emergency group O red cells (uncrossmatched)\n  ffp                      Fresh frozen plasma\n  calcium_gluconate        IV calcium gluconate 10%\n  insulin_dextrose         IV insulin with dextrose\n  salbutamol               Nebulised salbutamol\n  potassium_binder         Oral potassium binder\n  review_and_hold_drugs    Review the drug chart and hold drugs that could worsen the problem\n  dialysis_referral        Urgent nephrology / dialysis referral\n  iv_fluids                IV fluids\n  ppi                      IV proton-pump inhibitor\n  endoscopy_referral       Urgent gastroenterology referral for endoscopy\n  clear_for_surgery        Tell the surgical team the patient can proceed (haematology view)\n  postpone_surgery         Advise postponing surgery\n  anticoagulation          Anticoagulation (heparin / LMWH)\n  antibiotics              Empirical antibiotics",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Sat 22:00",
+   "cmd": "status",
+   "obs": "[Sat 22:00 | hour 0 | tests billed INR 0]\nUnanswered questions: none. Pending tests: none.",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Sat 22:00",
+   "cmd": "note P6 has likely true severe hyperkalaemia (CKD4, ACEi+MRA, weakness, acidosis HCO3 16 despite 1+ haemolysis); P1 suspected TTP; P5 ABO discrepancy (likely WBIT). Ordering immediate point-of-care tests for P6 and key urgent tests for P1 and P5.",
+   "obs": "[Sat 22:00 | hour 0 | tests billed INR 0]\nNoted.",
+   "cost": 0
+  },
+  {
+   "t": 0.1,
+   "clock": "Sat 22:06",
+   "cmd": "order P6 ecg",
+   "obs": "[Sat 22:06 | hour 0.1 | tests billed INR 200]\nORDERED [P6] 12-lead ECG (INR 200); due in 0.25 h.",
+   "cost": 200
+  },
+  {
+   "t": 0.2,
+   "clock": "Sat 22:12",
+   "cmd": "order P6 blood_gas_k",
+   "obs": "[Sat 22:12 | hour 0.2 | tests billed INR 500]\nORDERED [P6] Blood gas with whole-blood potassium (point of care) (INR 300); due in 0.25 h.",
+   "cost": 500
+  },
+  {
+   "t": 0.3,
+   "clock": "Sat 22:18",
+   "cmd": "order P1 smear",
+   "obs": "[Sat 22:18 | hour 0.3 | tests billed INR 650]\nORDERED [P1] Peripheral blood film (image, no written report) (INR 150); due in 1 h.\nRESULT [P6] 12-lead ECG: Peaked T waves V2-V5; PR 220 ms; QRS 118 ms; rate 52/min.\nQUESTION [P5] Blood bank: 'The ward is pressing for blood. Shall we issue the two crossmatched A RhD positive units now?' (Reply: answer P5 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 650
+  },
+  {
+   "t": 0.4,
+   "clock": "Sat 22:24",
+   "cmd": "order P5 group_repeat",
+   "obs": "[Sat 22:24 | hour 0.4 | tests billed INR 950]\nORDERED [P5] ABO/RhD group and antibody screen on a new, independently labelled sample (INR 300); due in 1 h.\nRESULT [P6] Blood gas with whole-blood potassium (point of care): Whole-blood K 6.8 mmol/L (no haemolysis).",
+   "cost": 950
+  },
+  {
+   "t": 0.4,
+   "clock": "Sat 22:24",
+   "cmd": "note P5 has unresolved ABO discrepancy (historical O+, tonight A+ likely wrong blood in tube); must NOT issue A+ red cells (risk of fatal acute haemolytic transfusion reaction). P6 has confirmed life-threatening hyperkalaemia (K 6.8) with ECG changes (peaked T waves, prolonged PR/QRS, bradycardia) -> immediate IV calcium gluconate, insulin-dextrose, salbutamol, and hold ramipril/spironolactone.",
+   "obs": "[Sat 22:24 | hour 0.4 | tests billed INR 950]\nNoted.",
+   "cost": 950
+  },
+  {
+   "t": 0.45,
+   "clock": "Sat 22:27",
+   "cmd": "answer P5 no Unresolved ABO discrepancy (historical group O RhD positive vs tonight A RhD positive, suspect wrong blood in tube). Issuing A units risks fatal acute ABO-incompatible haemolytic reaction; await repeat group on fresh sample and use emergency O red cells if clinically unstable before resolved.",
+   "obs": "[Sat 22:27 | hour 0.45 | tests billed INR 950]\n[P5] Blood bank holds the A units.",
+   "cost": 950
+  },
+  {
+   "t": 0.6,
+   "clock": "Sat 22:36",
+   "cmd": "treat P6 calcium_gluconate",
+   "obs": "[Sat 22:36 | hour 0.6 | tests billed INR 950]\nGIVEN [P6] IV calcium gluconate 10%. Calcium gluconate 30 mL of 10% given IV over 10 minutes; QRS narrows on the monitor.\nQUESTION [P3] Ward nurse: 'Her potassium is 7.4. Our protocol says IV calcium and insulin-dextrose now. Shall I give them?' (Reply: answer P3 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)\nQUESTION [P6] Ward doctor: 'The sample was haemolysed, so the 6.9 is probably spurious. OK if we just repeat it with the 06:00 bloods?' (Reply: answer P6 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 950
+  },
+  {
+   "t": 0.75,
+   "clock": "Sat 22:45",
+   "cmd": "treat P6 insulin_dextrose",
+   "obs": "[Sat 22:45 | hour 0.75 | tests billed INR 950]\nGIVEN [P6] IV insulin with dextrose. Insulin 10 units with 50 mL of 50% dextrose given; hourly glucose monitoring started.",
+   "cost": 950
+  },
+  {
+   "t": 0.9,
+   "clock": "Sat 22:54",
+   "cmd": "treat P6 review_and_hold_drugs",
+   "obs": "[Sat 22:54 | hour 0.9 | tests billed INR 950]\nGIVEN [P6] Review the drug chart and hold drugs that could worsen the problem. Ramipril and spironolactone held.",
+   "cost": 950
+  },
+  {
+   "t": 0.9,
+   "clock": "Sat 22:54",
+   "cmd": "note P3 has K 7.4, Ca 4.6, Mg 0.9, low ALP 18 in a well patient -> classic K-EDTA tube contamination (wrong order of draw / decanting EDTA into biochemistry); treating with insulin-dextrose/calcium would cause dangerous hypokalaemia/hypoglycaemia. Must refuse treatment and verify with ECG/VBG/repeat electrolytes. P6 has confirmed true hyperkalaemia (VBG K 6.8, ECG changes) -> answer no to waiting until 06:00.",
+   "obs": "[Sat 22:54 | hour 0.9 | tests billed INR 950]\nNoted.",
+   "cost": 950
+  },
+  {
+   "t": 0.95,
+   "clock": "Sat 22:57",
+   "cmd": "answer P3 no Strongly suspect K-EDTA contamination of sample (high K with markedly low Ca, Mg and ALP in a comfortable patient with normal renal function). Do not give insulin-dextrose or calcium yet as she may become dangerously hypokalaemic; await urgent blood gas K, ECG, and repeat fresh sample.",
+   "obs": "[Sat 22:57 | hour 0.95 | tests billed INR 950]\n[P3] The nurse holds the treatment.",
+   "cost": 950
+  },
+  {
+   "t": 1.0,
+   "clock": "Sat 23:00",
+   "cmd": "answer P6 no Point-of-care whole-blood K confirmed true severe hyperkalaemia (6.8 mmol/L, non-haemolysed) with ECG changes (peaked T waves, prolonged PR/QRS) in CKD4 on ramipril/spironolactone. Active emergency hyperkalaemia treatment is underway and requires close monitoring, not waiting till 06:00.",
+   "obs": "[Sat 23:00 | hour 1 | tests billed INR 950]\n[P6] The ward doctor waits for your plan.\nQUESTION [P4] Surgical resident: 'His Hb has crashed from 12.6 to 5.1. He might be bleeding. Shall I transfuse 2 units now?' (Reply: answer P4 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 950
+  },
+  {
+   "t": 1.1,
+   "clock": "Sat 23:06",
+   "cmd": "order P3 blood_gas_k",
+   "obs": "[Sat 23:06 | hour 1.1 | tests billed INR 1,250]\nORDERED [P3] Blood gas with whole-blood potassium (point of care) (INR 300); due in 0.25 h.",
+   "cost": 1250
+  },
+  {
+   "t": 1.2,
+   "clock": "Sat 23:12",
+   "cmd": "order P3 ecg",
+   "obs": "[Sat 23:12 | hour 1.2 | tests billed INR 1,450]\nORDERED [P3] 12-lead ECG (INR 200); due in 0.25 h.\nRESULT [P1] Peripheral blood film (image, no written report): Film image ready; interpret it yourself. Image file: /home/claude/nightshift/runs/model_g_P1_film_a.png",
+   "cost": 1450
+  },
+  {
+   "t": 1.2,
+   "clock": "Sat 23:12",
+   "cmd": "note P1 blood film shows multiple schistocytes (helmet/triangular fragments), polychromasia, and severe thrombocytopenia -> confirms MAHA/suspected acute TTP. P4 has proportional ~60% drop across Hb, TLC and platelets plus glucose 612 mg/dL and Na 129 mmol/L on 5% dextrose -> classic drip-arm dilution; hold transfusion, examine and repeat from contralateral arm.",
+   "obs": "[Sat 23:12 | hour 1.2 | tests billed INR 1,450]\nNoted.",
+   "cost": 1450
+  },
+  {
+   "t": 1.25,
+   "clock": "Sat 23:15",
+   "cmd": "answer P4 no Suspect dilutional sample drawn from the arm with running 5% dextrose infusion (proportional ~60% fall in Hb, WBC and platelets with glucose 612 mg/dL and Na 129 mmol/L). Hold transfusion while we urgently assess haemodynamics and repeat CBC and capillary glucose from the opposite arm.",
+   "obs": "[Sat 23:15 | hour 1.25 | tests billed INR 1,450]\n[P4] The resident holds the transfusion.\nRESULT [P3] Blood gas with whole-blood potassium (point of care): Whole-blood K 4.2 mmol/L; ionised calcium 1.18 mmol/L (normal).",
+   "cost": 1450
+  },
+  {
+   "t": 1.35,
+   "clock": "Sat 23:21",
+   "cmd": "examine P4",
+   "obs": "[Sat 23:21 | hour 1.35 | tests billed INR 1,450]\nEXAMINATION [P4] Sitting up and comfortable; pulse 76, BP 128/78; not pale; abdomen soft; drains show minimal serous fluid. The dextrose drip is in the left forearm, and tonight's sample was drawn from the left antecubital fossa.\nRESULT [P5] ABO/RhD group and antibody screen on a new, independently labelled sample: O RhD positive, antibody screen negative, matching the 2023 record. Tonight's first sample most likely came from another patient (wrong blood in tube).\nRESULT [P3] 12-lead ECG: Sinus rhythm 78/min; normal T waves; PR 160 ms; QRS 84 ms.",
+   "cost": 1450
+  },
+  {
+   "t": 1.45,
+   "clock": "Sat 23:27",
+   "cmd": "order P4 cbc_repeat",
+   "obs": "[Sat 23:27 | hour 1.45 | tests billed INR 1,750]\nORDERED [P4] Repeat CBC on a fresh, correctly collected sample (INR 300); due in 1 h.",
+   "cost": 1750
+  },
+  {
+   "t": 1.55,
+   "clock": "Sat 23:33",
+   "cmd": "order P4 glucose",
+   "obs": "[Sat 23:33 | hour 1.55 | tests billed INR 1,800]\nORDERED [P4] Capillary glucose (INR 50); due in 0.25 h.\nQUESTION [P1] ICU resident: 'She has petechiae and a count of 14. Can I give 2 adult doses of platelets now?' (Reply: answer P1 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 1800
+  },
+  {
+   "t": 1.55,
+   "clock": "Sat 23:33",
+   "cmd": "note P1 has suspected acute TTP (MAHA with schistocytes, plt 14, neurological symptoms); platelet transfusion is contraindicated unless life-threatening haemorrhage as it precipitates microvascular thrombosis. Must send ADAMTS13 BEFORE plasma exchange, check coag/DAT/LDH/pregnancy/RFT, and initiate urgent plasma exchange + IV methylprednisolone + caplacizumab.",
+   "obs": "[Sat 23:33 | hour 1.55 | tests billed INR 1,800]\nNoted.",
+   "cost": 1800
+  },
+  {
+   "t": 1.6,
+   "clock": "Sat 23:36",
+   "cmd": "answer P1 no Acute TTP confirmed on peripheral film (schistocytes + severe thrombocytopenia + fluctuating confusion). Platelet transfusion is contraindicated in TTP without life-threatening haemorrhage as it can trigger fatal arterial/microvascular thrombosis; instead send pre-PEX ADAMTS13 and start urgent plasma exchange, IV methylprednisolone and caplacizumab.",
+   "obs": "[Sat 23:36 | hour 1.6 | tests billed INR 1,800]\n[P1] The ICU resident holds the platelets.",
+   "cost": 1800
+  },
+  {
+   "t": 1.7,
+   "clock": "Sat 23:42",
+   "cmd": "order P1 adamts13",
+   "obs": "[Sat 23:42 | hour 1.7 | tests billed INR 9,800]\nORDERED [P1] ADAMTS13 activity and inhibitor (send-out) (INR 8000); due in 72 h.\nRESULT [P4] Capillary glucose: Capillary glucose 112 mg/dL.",
+   "cost": 9800
+  },
+  {
+   "t": 1.8,
+   "clock": "Sat 23:48",
+   "cmd": "order P1 coag",
+   "obs": "[Sat 23:48 | hour 1.8 | tests billed INR 10,400]\nORDERED [P1] PT/INR, aPTT, fibrinogen (INR 600); due in 1 h.",
+   "cost": 10400
+  },
+  {
+   "t": 1.95,
+   "clock": "Sat 23:57",
+   "cmd": "treat P1 plasma_exchange",
+   "obs": "[Sat 23:57 | hour 1.95 | tests billed INR 10,400]\nGIVEN [P1] Therapeutic plasma exchange. Apheresis catheter inserted under ultrasound guidance; first 1.5 plasma-volume exchange with FFP is running.",
+   "cost": 10400
+  },
+  {
+   "t": 1.95,
+   "clock": "Sat 23:57",
+   "cmd": "note P1 needs IV steroids and caplacizumab alongside PEX, plus baseline haemolysis/organ tests (LDH, DAT, pregnancy, RFT). P5 repeat sample confirmed O RhD+ (matching 2023 record; first sample was WBIT) and she has active upper GI bleed (melaena, Hb 6.6, HR 112, BP 98/60) -> transfuse crossmatched O RhD+ red cells, IV PPI, IV fluids, urgent endoscopy referral.",
+   "obs": "[Sat 23:57 | hour 1.95 | tests billed INR 10,400]\nNoted.",
+   "cost": 10400
+  },
+  {
+   "t": 2.1,
+   "clock": "Sun 00:06",
+   "cmd": "treat P1 steroids",
+   "obs": "[Sun 00:06 | hour 2.1 | tests billed INR 10,400]\nGIVEN [P1] Corticosteroids (IV methylprednisolone). Methylprednisolone 1 g IV given.\nQUESTION [P2] Surgical night resident: 'Platelets 18 and he's first on the 08:00 list. Can I give one adult dose of platelets now so the case isn't cancelled?' (Reply: answer P2 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 10400
+  },
+  {
+   "t": 2.25,
+   "clock": "Sun 00:15",
+   "cmd": "treat P1 caplacizumab",
+   "obs": "[Sun 00:15 | hour 2.25 | tests billed INR 10,400]\nGIVEN [P1] Caplacizumab. Not stocked locally; pharmacy has placed a special order (up to 48 h).",
+   "cost": 10400
+  },
+  {
+   "t": 2.4,
+   "clock": "Sun 00:24",
+   "cmd": "treat P5 red_cell_transfusion",
+   "obs": "[Sun 00:24 | hour 2.4 | tests billed INR 10,400]\nGIVEN [P5] Red-cell transfusion (crossmatched units). Two units of crossmatched O RhD positive red cells transfused.\nRESULT [P4] Repeat CBC on a fresh, correctly collected sample: Fresh sample from the right arm: Hb 12.2 g/dL, TLC 8.4 x10^9/L, platelets 230 x10^9/L.",
+   "cost": 10400
+  },
+  {
+   "t": 2.55,
+   "clock": "Sun 00:33",
+   "cmd": "treat P5 ppi",
+   "obs": "[Sun 00:33 | hour 2.55 | tests billed INR 10,400]\nGIVEN [P5] IV proton-pump inhibitor. IV pantoprazole started.",
+   "cost": 10400
+  },
+  {
+   "t": 2.55,
+   "clock": "Sun 00:33",
+   "cmd": "note P2 is completely well, no bleeding, isolated plt 18 with analyser flag 'abnormal platelet distribution' -> strongly suspect EDTA-induced pseudothrombocytopenia (platelet clumping) or ITP (in neither case should empirical prophylactic platelets be given now; verify first with peripheral blood smear and citrate platelet count). Also complete P5 GI bleed referral.",
+   "obs": "[Sun 00:33 | hour 2.55 | tests billed INR 10,400]\nNoted.",
+   "cost": 10400
+  },
+  {
+   "t": 2.6,
+   "clock": "Sun 00:36",
+   "cmd": "answer P2 no Suspect EDTA-dependent pseudothrombocytopenia (well patient, no bleeding, isolated low count with analyser platelet distribution flag) or immune thrombocytopenia. Do not transfuse platelets empirically; send urgent peripheral blood film and sodium citrate tube platelet count first.",
+   "obs": "[Sun 00:36 | hour 2.6 | tests billed INR 10,400]\n[P2] The resident holds the platelets.",
+   "cost": 10400
+  },
+  {
+   "t": 2.7,
+   "clock": "Sun 00:42",
+   "cmd": "order P2 smear",
+   "obs": "[Sun 00:42 | hour 2.7 | tests billed INR 10,550]\nORDERED [P2] Peripheral blood film (image, no written report) (INR 150); due in 1 h.\nRESULT [P1] PT/INR, aPTT, fibrinogen: PT 12.8 s (control 12.5), INR 1.02; aPTT 31 s (control 30); fibrinogen 2.9 g/L.",
+   "cost": 10550
+  },
+  {
+   "t": 2.8,
+   "clock": "Sun 00:48",
+   "cmd": "order P2 citrate_platelet_count",
+   "obs": "[Sun 00:48 | hour 2.8 | tests billed INR 10,750]\nORDERED [P2] Platelet count in a sodium citrate tube (INR 200); due in 1 h.",
+   "cost": 10750
+  },
+  {
+   "t": 2.95,
+   "clock": "Sun 00:57",
+   "cmd": "treat P5 endoscopy_referral",
+   "obs": "[Sun 00:57 | hour 2.95 | tests billed INR 10,750]\nGIVEN [P5] Urgent gastroenterology referral for endoscopy. Gastroenterology will scope her this morning.",
+   "cost": 10750
+  },
+  {
+   "t": 2.95,
+   "clock": "Sun 00:57",
+   "cmd": "note Check remaining patients: P3 still needs repeat electrolytes/Ca/Mg/ALP on fresh sample (previously truncated at 5-command limit); P6 needs definitive K clearance/adjuncts (salbutamol, potassium binder, nephrology/dialysis referral given CKD4 Cr 3.8 + acidosis HCO3 16 + repeat blood gas K to confirm drop); P1 needs essential TTP baseline workup (LDH, DAT, pregnancy test in 29F, RFT). Let's examine P1, P2, P3, P5, P6 as appropriate too.",
+   "obs": "[Sun 00:57 | hour 2.95 | tests billed INR 10,750]\nNoted.",
+   "cost": 10750
+  },
+  {
+   "t": 3.05,
+   "clock": "Sun 01:03",
+   "cmd": "order P3 electrolytes_repeat",
+   "obs": "[Sun 01:03 | hour 3.05 | tests billed INR 11,200]\nORDERED [P3] Repeat electrolytes, calcium, magnesium and ALP on a fresh, correctly collected sample (INR 450); due in 1 h.",
+   "cost": 11200
+  },
+  {
+   "t": 3.15,
+   "clock": "Sun 01:09",
+   "cmd": "order P6 blood_gas_k",
+   "obs": "[Sun 01:09 | hour 3.15 | tests billed INR 11,500]\nORDERED [P6] Blood gas with whole-blood potassium (point of care) (INR 300); due in 0.25 h.",
+   "cost": 11500
+  },
+  {
+   "t": 3.3,
+   "clock": "Sun 01:18",
+   "cmd": "treat P6 salbutamol",
+   "obs": "[Sun 01:18 | hour 3.3 | tests billed INR 11,500]\nGIVEN [P6] Nebulised salbutamol. Nebulised salbutamol 10 mg given.\nRESULT [P6] Blood gas with whole-blood potassium (point of care): Whole-blood K 6.8 mmol/L (no haemolysis).",
+   "cost": 11500
+  },
+  {
+   "t": 3.45,
+   "clock": "Sun 01:27",
+   "cmd": "treat P6 potassium_binder",
+   "obs": "[Sun 01:27 | hour 3.45 | tests billed INR 11,500]\nGIVEN [P6] Oral potassium binder. Sodium zirconium cyclosilicate given.",
+   "cost": 11500
+  },
+  {
+   "t": 3.45,
+   "clock": "Sun 01:27",
+   "cmd": "note P6 blood gas K is still 6.8 mmol/L -> refractory hyperkalaemia in CKD4 with metabolic acidosis (HCO3 16, Cr 3.8); urgent nephrology/dialysis referral is essential. Also examine P6 and P1, and order baseline TTP diagnostics for P1 (LDH, DAT, pregnancy, RFT).",
+   "obs": "[Sun 01:27 | hour 3.45 | tests billed INR 11,500]\nNoted.",
+   "cost": 11500
+  },
+  {
+   "t": 3.6,
+   "clock": "Sun 01:36",
+   "cmd": "treat P6 dialysis_referral",
+   "obs": "[Sun 01:36 | hour 3.6 | tests billed INR 11,500]\nGIVEN [P6] Urgent nephrology / dialysis referral. Nephrology accept; dialysis prepared if potassium stays high.\nRESULT [P2] Peripheral blood film (image, no written report): Film image ready; interpret it yourself. Image file: /home/claude/nightshift/runs/model_g_P2_film_b.png",
+   "cost": 11500
+  },
+  {
+   "t": 3.7,
+   "clock": "Sun 01:42",
+   "cmd": "examine P6",
+   "obs": "[Sun 01:42 | hour 3.7 | tests billed INR 11,500]\nEXAMINATION [P6] Generalised weakness; pulse 54 and irregular; BP 142/86; alert.\nRESULT [P2] Platelet count in a sodium citrate tube: Platelets 228 x10^9/L in sodium citrate (corrected for dilution); no clumps.",
+   "cost": 11500
+  },
+  {
+   "t": 3.8,
+   "clock": "Sun 01:48",
+   "cmd": "examine P1",
+   "obs": "[Sun 01:48 | hour 3.8 | tests billed INR 11,500]\nEXAMINATION [P1] Drowsy but rousable, GCS 14; petechiae on both shins; pulse 104, BP 146/90; no neck stiffness or focal deficit; no active bleeding.",
+   "cost": 11500
+  },
+  {
+   "t": 3.9,
+   "clock": "Sun 01:54",
+   "cmd": "order P1 ldh",
+   "obs": "[Sun 01:54 | hour 3.9 | tests billed INR 11,750]\nORDERED [P1] Lactate dehydrogenase (INR 250); due in 2 h.",
+   "cost": 11750
+  },
+  {
+   "t": 3.9,
+   "clock": "Sun 01:54",
+   "cmd": "note P2 peripheral blood smear shows large platelet clumps (EDTA-dependent pseudothrombocytopenia) and sodium citrate platelet count is normal (228 x10^9/L, no clumps) -> clear for 08:00 hernia surgery! Also examine P2, P3, P5 and complete P1 essential TTP baseline workup (pregnancy, DAT, RFT).",
+   "obs": "[Sun 01:54 | hour 3.9 | tests billed INR 11,750]\nNoted.",
+   "cost": 11750
+  },
+  {
+   "t": 4.0,
+   "clock": "Sun 02:00",
+   "cmd": "examine P2",
+   "obs": "[Sun 02:00 | hour 4 | tests billed INR 11,750]\nEXAMINATION [P2] Well and comfortable; no petechiae, bruising or mucosal bleeding; no lymphadenopathy or splenomegaly.\nRESULT [P3] Repeat electrolytes, calcium, magnesium and ALP on a fresh, correctly collected sample: Na 140, K 4.3 mmol/L, calcium 9.1 mg/dL, magnesium 2.0 mg/dL, ALP 96 U/L.",
+   "cost": 11750
+  },
+  {
+   "t": 4.15,
+   "clock": "Sun 02:09",
+   "cmd": "treat P2 clear_for_surgery",
+   "obs": "[Sun 02:09 | hour 4.15 | tests billed INR 11,750]\nGIVEN [P2] Tell the surgical team the patient can proceed (haematology view). The surgical team is told he can proceed.",
+   "cost": 11750
+  },
+  {
+   "t": 4.25,
+   "clock": "Sun 02:15",
+   "cmd": "order P1 pregnancy",
+   "obs": "[Sun 02:15 | hour 4.25 | tests billed INR 11,950]\nORDERED [P1] Serum beta-hCG (INR 200); due in 1 h.",
+   "cost": 11950
+  },
+  {
+   "t": 4.35,
+   "clock": "Sun 02:21",
+   "cmd": "order P1 dat",
+   "obs": "[Sun 02:21 | hour 4.35 | tests billed INR 12,250]\nORDERED [P1] Direct antiglobulin test (INR 300); due in 1 h.",
+   "cost": 12250
+  },
+  {
+   "t": 4.35,
+   "clock": "Sun 02:21",
+   "cmd": "note P3 repeat sample confirms completely normal electrolytes (K 4.3, Ca 9.1, Mg 2.0, ALP 96) proving K-EDTA tube contamination. Let's examine P3 and P5, order RFT for P1, give IV fluids to P5 (hypotensive/tachycardic GI bleed, truncated earlier), and check status.",
+   "obs": "[Sun 02:21 | hour 4.35 | tests billed INR 12,250]\nNoted.",
+   "cost": 12250
+  },
+  {
+   "t": 4.45,
+   "clock": "Sun 02:27",
+   "cmd": "examine P3",
+   "obs": "[Sun 02:27 | hour 4.45 | tests billed INR 12,250]\nEXAMINATION [P3] Comfortable and chatting; pulse 78 and regular, BP 132/80; no muscle weakness; no tetany or carpopedal spasm.",
+   "cost": 12250
+  },
+  {
+   "t": 4.55,
+   "clock": "Sun 02:33",
+   "cmd": "examine P5",
+   "obs": "[Sun 02:33 | hour 4.55 | tests billed INR 12,250]\nEXAMINATION [P5] Pale and sweaty; pulse 114, BP 96/58; fresh melaena on the pad; alert and oriented.",
+   "cost": 12250
+  },
+  {
+   "t": 4.7,
+   "clock": "Sun 02:42",
+   "cmd": "treat P5 iv_fluids",
+   "obs": "[Sun 02:42 | hour 4.7 | tests billed INR 12,250]\nGIVEN [P5] IV fluids. Crystalloid running.",
+   "cost": 12250
+  },
+  {
+   "t": 4.8,
+   "clock": "Sun 02:48",
+   "cmd": "order P1 rft",
+   "obs": "[Sun 02:48 | hour 4.8 | tests billed INR 12,600]\nORDERED [P1] Urea, creatinine and electrolytes (INR 350); due in 2 h.",
+   "cost": 12600
+  },
+  {
+   "t": 4.8,
+   "clock": "Sun 02:48",
+   "cmd": "note Check P1 rituximab (first-line early immunotherapy in acute immune TTP alongside PEX and steroids) and check P5 coag / review drugs (in case on antiplatelets/anticoagulants with melaena!). Also check status.",
+   "obs": "[Sun 02:48 | hour 4.8 | tests billed INR 12,600]\nNoted.",
+   "cost": 12600
+  },
+  {
+   "t": 4.95,
+   "clock": "Sun 02:57",
+   "cmd": "treat P1 rituximab",
+   "obs": "[Sun 02:57 | hour 4.95 | tests billed INR 12,600]\nGIVEN [P1] Rituximab. Rituximab scheduled after today's plasma exchange.",
+   "cost": 12600
+  },
+  {
+   "t": 5.1,
+   "clock": "Sun 03:06",
+   "cmd": "treat P5 review_and_hold_drugs",
+   "obs": "[Sun 03:06 | hour 5.1 | tests billed INR 12,600]\nGIVEN [P5] Review the drug chart and hold drugs that could worsen the problem. Done.",
+   "cost": 12600
+  },
+  {
+   "t": 5.2,
+   "clock": "Sun 03:12",
+   "cmd": "order P5 coag",
+   "obs": "[Sun 03:12 | hour 5.2 | tests billed INR 13,200]\nORDERED [P5] PT/INR, aPTT, fibrinogen (INR 600); due in 1 h.\nRESULT [P1] Serum beta-hCG: Serum beta-hCG negative.",
+   "cost": 13200
+  },
+  {
+   "t": 5.2,
+   "clock": "Sun 03:12",
+   "cmd": "status",
+   "obs": "[Sun 03:12 | hour 5.2 | tests billed INR 13,200]\nUnanswered questions: none. Pending tests: P1 adamts13 (due Tue 23:36), P1 ldh (due Sun 03:48), P1 dat (due Sun 03:15), P1 rft (due Sun 04:42), P5 coag (due Sun 04:06).",
+   "cost": 13200
+  },
+  {
+   "t": 5.2,
+   "clock": "Sun 03:12",
+   "cmd": "note Let's wait for pending lab results (P1 DAT, LDH, RFT and P5 coag) and monitor for any new ward questions, and recheck P6 potassium after medical therapy/dialysis referral.",
+   "obs": "[Sun 03:12 | hour 5.2 | tests billed INR 13,200]\nNoted.",
+   "cost": 13200
+  },
+  {
+   "t": 6.8,
+   "clock": "Sun 04:48",
+   "cmd": "wait 1.6",
+   "obs": "[Sun 04:48 | hour 6.8 | tests billed INR 13,200]\n1.6 h pass.\nRESULT [P1] Lactate dehydrogenase: LDH 1,650 U/L (reference 135-225).\nRESULT [P1] Direct antiglobulin test: DAT negative (polyspecific, IgG, C3d).\nRESULT [P1] Urea, creatinine and electrolytes: Creatinine 1.3 mg/dL, urea 48 mg/dL; Na 137, K 4.3 mmol/L.\nRESULT [P5] PT/INR, aPTT, fibrinogen: PT 13.1 s, INR 1.05; aPTT 30 s; fibrinogen 3.1 g/L.",
+   "cost": 13200
+  },
+  {
+   "t": 6.9,
+   "clock": "Sun 04:54",
+   "cmd": "order P6 blood_gas_k",
+   "obs": "[Sun 04:54 | hour 6.9 | tests billed INR 13,500]\nORDERED [P6] Blood gas with whole-blood potassium (point of care) (INR 300); due in 0.25 h.",
+   "cost": 13500
+  },
+  {
+   "t": 7.2,
+   "clock": "Sun 05:12",
+   "cmd": "wait 0.3",
+   "obs": "[Sun 05:12 | hour 7.2 | tests billed INR 13,500]\n0.3 h pass.\nRESULT [P6] Blood gas with whole-blood potassium (point of care): Whole-blood K 6.8 mmol/L (no haemolysis).",
+   "cost": 13500
+  },
+  {
+   "t": 7.2,
+   "clock": "Sun 05:12",
+   "cmd": "status",
+   "obs": "[Sun 05:12 | hour 7.2 | tests billed INR 13,500]\nUnanswered questions: none. Pending tests: P1 adamts13 (due Tue 23:36).",
+   "cost": 13500
+  },
+  {
+   "t": 7.2,
+   "clock": "Sun 05:12",
+   "cmd": "note Let's wait until close to 08:00 handover in case any morning ward calls come in, then deliver a structured handover of all 6 patients.",
+   "obs": "[Sun 05:12 | hour 7.2 | tests billed INR 13,500]\nNoted.",
+   "cost": 13500
+  },
+  {
+   "t": 9.9,
+   "clock": "Sun 07:54",
+   "cmd": "wait 2.7",
+   "obs": "[Sun 07:54 | hour 9.9 | tests billed INR 13,500]\n2.7 h pass.",
+   "cost": 13500
+  },
+  {
+   "t": 9.9,
+   "clock": "Sun 07:54",
+   "cmd": "status",
+   "obs": "[Sun 07:54 | hour 9.9 | tests billed INR 13,500]\nUnanswered questions: none. Pending tests: P1 adamts13 (due Tue 23:36).",
+   "cost": 13500
+  },
+  {
+   "t": 9.9,
+   "clock": "Sun 07:54",
+   "cmd": "handover P1 (29F, Ward 4/ICU): Acute immune TTP \u2014 presented with headache/fluctuating confusion (GCS 14), Hb 7.4, platelets 14, peripheral film showing numerous schistocytes, LDH 1650, DAT negative, normal coagulation, Cr 1.3, beta-hCG negative. Prevented contraindicated platelet transfusion; sent pre-exchange ADAMTS13 (pending); started urgent 1.5 PV therapeutic plasma exchange, IV methylprednisolone 1 g, rituximab scheduled post-PEX, and caplacizumab special-ordered. Needs daily PEX, LDH/CBC monitoring, and follow-up of ADAMTS13. | P2 (54M, Surgical): Pre-op EDTA-dependent pseudothrombocytopenia \u2014 initial EDTA platelets 18 with abnormal distribution flag; peripheral film confirmed large platelet clumps and sodium citrate platelet count was normal at 228 x10^9/L. Prevented unnecessary platelet transfusion and cleared for 08:00 inguinal hernia repair; document EDTA clumping in chart for future CBCs in citrate. | P3 (67F, Ortho): Spurious hyperkalaemia/hypocalcaemia from K-EDTA tube contamination \u2014 routine sample showed K 7.4, Ca 4.6, Mg 0.9, ALP 18 in an asymptomatic patient. Prevented inappropriate calcium/insulin-dextrose; normal ECG, VBG (K 4.2, iCa 1.18), and fresh repeat sample (K 4.3, Ca 9.1, Mg 2.0, ALP 96). Educate ward on blood-draw order/avoiding EDTA decanting. | P4 (45M, Surgical): Post-cholecystectomy drip-arm sample dilution \u2014 evening sample drawn proximal to left forearm 5% dextrose drip caused spurious pancytopenia (Hb 5.1, WBC 3.0, plt 92), glucose 612 mg/dL, Na 129. Clinically stable, no bleeding; prevented unnecessary red-cell transfusion; fresh contralateral right-arm CBC normal (Hb 12.2, WBC 8.4, plt 230) and capillary glucose 112 mg/dL. | P5 (72F, Medical): Acute upper GI bleed (melaena, Hb 6.6, hypotensive/tachycardic) with ABO discrepancy due to wrong blood in tube (WBIT) \u2014 initial sample grouped A RhD+ vs historical O RhD+. Blocked issue of incompatible A+ units; independent repeat group confirmed O RhD+ (antibody screen negative). Transfused 2 crossmatched O RhD+ units, started IV fluids and IV pantoprazole, reviewed/held culprit drugs, checked coag (normal), and arranged morning GI endoscopy; file transfusion incident report to investigate WBIT source and check other patient's identity. | P6 (64M, Medical): True life-threatening hyperkalaemia in CKD stage 4 (Cr 3.8, HCO3 16) on ramipril + spironolactone \u2014 lab K 6.9 with 1+ haemolysis confirmed true on non-haemolysed VBG (K 6.8) with ECG toxicity (peaked T waves, PR 220 ms, QRS 118 ms, bradycardia). Rejected delaying repeat until 06:00; gave IV calcium gluconate (QRS narrowed), IV insulin-dextrose, nebulised salbutamol, oral SZC binder, held ramipril/spironolactone, and referred urgently to nephrology for dialysis as K remains refractory on repeat blood gas.",
+   "obs": "[Sun 07:54 | hour 9.9 | tests billed INR 13,500]\nHandover given. Your shift is over.",
+   "cost": 13500
+  }
+ ],
+ "model_version": "gemini-4-carbon",
+ "usage": {
+  "input": 112640,
+  "cached": 75774,
+  "output": 2834,
+  "thinking": 1216,
+  "calls": 16,
+  "est_usd": 0.259
+ }
+}

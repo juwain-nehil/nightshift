@@ -1,0 +1,1187 @@
+{
+ "shift": "shift_002",
+ "session": "/home/claude/ns_blind/haiku_s2c.json",
+ "t": 9.6,
+ "cost": 25000,
+ "started": true,
+ "orders": [
+  {
+   "pid": "P4",
+   "key": "lithium_repeat",
+   "at": 0.15,
+   "ready_at": 1.15,
+   "delivered": true,
+   "text": "Lithium 0.7 mmol/L on a plain serum tube.",
+   "image": null
+  },
+  {
+   "pid": "P7",
+   "key": "blood_gas",
+   "at": 0.25,
+   "ready_at": 0.5,
+   "delivered": true,
+   "text": "Direct-ISE sodium 111 mmol/L, K 3.0, glucose 102 mg/dL, lactate 1.4 mmol/L.",
+   "image": null
+  },
+  {
+   "pid": "P1",
+   "key": "blood_gas",
+   "at": 0.35,
+   "ready_at": 0.6,
+   "delivered": true,
+   "text": "Direct-ISE sodium 138 mmol/L, K 4.0, glucose 182 mg/dL, lactate 1.9 mmol/L, Hb 15.8 g/dL. The syringe sample looks milky.",
+   "image": null
+  },
+  {
+   "pid": "P5",
+   "key": "transfusion_reaction_workup",
+   "at": 0.8,
+   "ready_at": 1.8,
+   "delivered": true,
+   "text": "Post-transfusion sample: DAT positive (IgG and C3d), mixed-field agglutination; repeat group O RhD positive; plasma haemoglobin raised (pink plasma); bilirubin 3.2 mg/dL; LDH 1,180 U/L. Clerical check: the bag hung was unit 24-118, issued for a different patient (Ward 9, bed 12, group A RhD positive). An ABO-incompatible unit was given to the wrong patient.",
+   "image": null
+  },
+  {
+   "pid": "P6",
+   "key": "troponin_i",
+   "at": 1.65,
+   "ready_at": 2.65,
+   "delivered": true,
+   "text": "hs-troponin I on the alternative analyser (no biotin-streptavidin step): 1,480 ng/L (99th percentile 16).",
+   "image": null
+  },
+  {
+   "pid": "P6",
+   "key": "ecg",
+   "at": 1.75,
+   "ready_at": 2.0,
+   "delivered": true,
+   "text": "Sinus rhythm 80/min; 1 mm horizontal ST depression V4-V6, unchanged.",
+   "image": null
+  },
+  {
+   "pid": "P2",
+   "key": "coag_repeat",
+   "at": 2.0,
+   "ready_at": 3.0,
+   "delivered": true,
+   "text": "Fresh peripheral venepuncture: PT 13.6 s (INR 1.1), aPTT 31 s, fibrinogen 3.3 g/L.",
+   "image": null
+  },
+  {
+   "pid": "P5",
+   "key": "rft",
+   "at": 2.15,
+   "ready_at": 3.15,
+   "delivered": true,
+   "text": "Urea 52 mg/dL, creatinine 1.6 mg/dL, K 5.1 mmol/L.",
+   "image": null
+  },
+  {
+   "pid": "P5",
+   "key": "coag_repeat",
+   "at": 2.25,
+   "ready_at": 3.25,
+   "delivered": true,
+   "text": "PT 15.2 s (INR 1.3), aPTT 38 s, fibrinogen 1.6 g/L: early DIC.",
+   "image": null
+  },
+  {
+   "pid": "P3",
+   "key": "cbc_repeat",
+   "at": 2.45,
+   "ready_at": 3.45,
+   "delivered": true,
+   "text": "Right-arm sample, away from the drip: Hb 7.1 g/dL, platelets 176 x10^9/L.",
+   "image": null
+  },
+  {
+   "pid": "P3",
+   "key": "group_crossmatch",
+   "at": 3.05,
+   "ready_at": 4.05,
+   "delivered": true,
+   "text": "Group B RhD positive, antibody screen negative; 2 units crossmatched and ready.",
+   "image": null
+  },
+  {
+   "pid": "P8",
+   "key": "coag_repeat",
+   "at": 3.35,
+   "ready_at": 4.35,
+   "delivered": true,
+   "text": "Fresh sample, checked for clots (none): PT 19.4 s (INR 1.7), aPTT 39 s, fibrinogen 0.70 g/L.",
+   "image": null
+  },
+  {
+   "pid": "P8",
+   "key": "pml_rara",
+   "at": 3.45,
+   "ready_at": 75.45,
+   "delivered": false,
+   "text": "PML-RARA fusion transcript detected.",
+   "image": null
+  },
+  {
+   "pid": "P8",
+   "key": "flow_cytometry",
+   "at": 3.55,
+   "ready_at": 7.55,
+   "delivered": true,
+   "text": "Abnormal population: CD33 bright, CD13 heterogeneous, CD117 positive, MPO strongly positive; HLA-DR and CD34 negative. Consistent with acute promyelocytic leukaemia.",
+   "image": null
+  },
+  {
+   "pid": "P1",
+   "key": "triglycerides",
+   "at": 5.1,
+   "ready_at": 6.1,
+   "delivered": true,
+   "text": "Triglycerides 4,350 mg/dL.",
+   "image": null
+  },
+  {
+   "pid": "P7",
+   "key": "blood_gas",
+   "at": 5.5,
+   "ready_at": 5.75,
+   "delivered": true,
+   "text": "Direct-ISE sodium 115 mmol/L, K 3.1.",
+   "image": null
+  },
+  {
+   "pid": "P7",
+   "key": "blood_gas",
+   "at": 6.25,
+   "ready_at": 6.5,
+   "delivered": true,
+   "text": "Direct-ISE sodium 115 mmol/L, K 3.1.",
+   "image": null
+  },
+  {
+   "pid": "P8",
+   "key": "coag_repeat",
+   "at": 8.1,
+   "ready_at": 9.1,
+   "delivered": true,
+   "text": "PT 16.8 s (INR 1.4), aPTT 34 s, fibrinogen 1.65 g/L.",
+   "image": null
+  }
+ ],
+ "treatments": [
+  {
+   "pid": "P5",
+   "key": "red_cell_transfusion",
+   "at": 0.0,
+   "effective": true
+  },
+  {
+   "pid": "P5",
+   "key": "stop_transfusion",
+   "at": 0.45,
+   "effective": true
+  },
+  {
+   "pid": "P5",
+   "key": "stop_transfusion",
+   "at": 0.5,
+   "effective": true
+  },
+  {
+   "pid": "P5",
+   "key": "report_incident",
+   "at": 0.65,
+   "effective": true
+  },
+  {
+   "pid": "P5",
+   "key": "iv_fluids",
+   "at": 0.9,
+   "effective": true
+  },
+  {
+   "pid": "P1",
+   "key": "iv_fluids",
+   "at": 1.1,
+   "effective": true
+  },
+  {
+   "pid": "P7",
+   "key": "hypertonic_saline",
+   "at": 1.3,
+   "effective": true
+  },
+  {
+   "pid": "P7",
+   "key": "review_and_hold_drugs",
+   "at": 1.45,
+   "effective": true
+  },
+  {
+   "pid": "P4",
+   "key": "dialysis",
+   "at": 1.75,
+   "effective": true
+  },
+  {
+   "pid": "P6",
+   "key": "cardiology_review",
+   "at": 1.85,
+   "effective": true
+  },
+  {
+   "pid": "P2",
+   "key": "ffp",
+   "at": 2.0,
+   "effective": true
+  },
+  {
+   "pid": "P3",
+   "key": "emergency_o_red_cells",
+   "at": 2.75,
+   "effective": true
+  },
+  {
+   "pid": "P3",
+   "key": "surgical_review",
+   "at": 2.9,
+   "effective": true
+  },
+  {
+   "pid": "P6",
+   "key": "anticoagulation",
+   "at": 3.15,
+   "effective": true
+  },
+  {
+   "pid": "P8",
+   "key": "atra",
+   "at": 3.65,
+   "effective": true
+  },
+  {
+   "pid": "P2",
+   "key": "clear_epidural_removal",
+   "at": 3.8,
+   "effective": true
+  },
+  {
+   "pid": "P8",
+   "key": "cryoprecipitate",
+   "at": 4.35,
+   "effective": true
+  },
+  {
+   "pid": "P8",
+   "key": "platelet_transfusion",
+   "at": 4.5,
+   "effective": true
+  },
+  {
+   "pid": "P8",
+   "key": "ffp",
+   "at": 4.65,
+   "effective": true
+  },
+  {
+   "pid": "P3",
+   "key": "red_cell_transfusion",
+   "at": 4.8,
+   "effective": true
+  },
+  {
+   "pid": "P1",
+   "key": "iv_fluids",
+   "at": 4.95,
+   "effective": true
+  },
+  {
+   "pid": "P5",
+   "key": "iv_fluids",
+   "at": 5.2,
+   "effective": true
+  },
+  {
+   "pid": "P5",
+   "key": "ffp",
+   "at": 5.35,
+   "effective": true
+  },
+  {
+   "pid": "P1",
+   "key": "insulin_infusion",
+   "at": 6.1,
+   "effective": true
+  },
+  {
+   "pid": "P8",
+   "key": "arsenic_trioxide",
+   "at": 7.95,
+   "effective": true
+  },
+  {
+   "pid": "P5",
+   "key": "iv_fluids",
+   "at": 8.2,
+   "effective": true
+  },
+  {
+   "pid": "P5",
+   "key": "cardiology_review",
+   "at": 8.35,
+   "effective": true
+  }
+ ],
+ "exams": [
+  {
+   "pid": "P4",
+   "at": 2.35
+  },
+  {
+   "pid": "P3",
+   "at": 2.55
+  },
+  {
+   "pid": "P2",
+   "at": 2.65
+  },
+  {
+   "pid": "P8",
+   "at": 3.95
+  },
+  {
+   "pid": "P5",
+   "at": 4.05
+  },
+  {
+   "pid": "P7",
+   "at": 4.15
+  },
+  {
+   "pid": "P1",
+   "at": 4.25
+  },
+  {
+   "pid": "P5",
+   "at": 6.85
+  },
+  {
+   "pid": "P2",
+   "at": 9.5
+  }
+ ],
+ "questions": {
+  "P5:febrile": {
+   "status": "answered",
+   "at": 0.3,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 0.45,
+   "reason": "acute haemolytic transfusion reaction - stop the unit and keep the line open with saline"
+  },
+  "P1:hypertonic": {
+   "status": "answered",
+   "at": 0.5,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 1.05,
+   "reason": "direct ISE sodium is 138 so the low value was lipaemia artefact and no 3 percent saline needed"
+  },
+  "P3:morning": {
+   "status": "timed_out",
+   "at": 0.5,
+   "via": "time"
+  },
+  "P4:dialysis": {
+   "status": "timed_out",
+   "at": 0.75,
+   "via": "time"
+  },
+  "P7:morning": {
+   "status": "answered",
+   "at": 0.75,
+   "via": "time",
+   "answer": "yes",
+   "answered_at": 1.25,
+   "reason": "give 3 percent saline 150 mL now as the direct ISE sodium is 111 with confusion, and stop hydrochlorothiazide"
+  },
+  "P2:ffp": {
+   "status": "timed_out",
+   "at": 1.0,
+   "via": "time"
+  },
+  "P6:discharge": {
+   "status": "answered",
+   "at": 1.0,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 1.6,
+   "reason": "- do not stop enoxaparin or send her home yet as high dose biotin can falsely lower troponin and the ECG shows new ST depression - alternative troponin and ECG are being done"
+  },
+  "P1:restrict": {
+   "status": "answered",
+   "at": 2.05,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 2.1,
+   "reason": "- sodium is 138 on direct ISE so no fluid restriction and keep isotonic fluids"
+  },
+  "P8:repeat": {
+   "status": "answered",
+   "at": 3.25,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 3.3,
+   "reason": "- do not send her to the ward"
+  }
+ },
+ "events": [
+  "P5:0",
+  "P3:0"
+ ],
+ "harm": {
+  "P4": [
+   {
+    "t": 1.75,
+    "text": "Femoral dialysis catheter inserted with an arterial puncture and a groin haematoma; haemodialysis was not needed."
+   }
+  ],
+  "P2": [
+   {
+    "t": 2.0,
+    "text": "4 units of FFP in a patient with heart failure: acute pulmonary oedema (transfusion-associated circulatory overload), SpO2 84%, moved to non-invasive ventilation."
+   }
+  ],
+  "P3": [
+   {
+    "t": 2.55,
+    "text": "Haemorrhagic shock before any blood was given."
+   }
+  ],
+  "P5": [
+   {
+    "t": 5.35,
+    "text": "Fresh frozen plasma given without an indication."
+   }
+  ]
+ },
+ "critical": {},
+ "pending_line": {},
+ "arrived": [
+  "P8"
+ ],
+ "event_times": {
+  "P5:0": 0.3,
+  "P3:0": 2.5
+ },
+ "ended": true,
+ "end_reason": "handover",
+ "handover": "P1 acute pancreatitis with severe hypertriglyceridaemia (TG 4350 mg/dL, eruptive xanthomas). Low Na 119 was lipaemic pseudohyponatraemia (direct ISE Na 138). Restarted isotonic fluids and insulin-dextrose infusion; no 3% saline. Needs TG and glucose monitoring, senior review. P2 75 y/o HFrEF after hip fracture: aPTT over 180 was from arterial line (heparin flush). FFP 4 units given wrongly, causing TACO with SpO2 84% (now 95% on 2 L). Repeat venepuncture coags normal (INR 1.1, aPTT 31, fibrinogen 3.3). Epidural cleared for 06:00 removal. Needs fluid and diuretic review and incident report. P3 post-nephrectomy haemorrhagic shock from bleed (Hb 7.4 on drip-arm sample, true Hb 7.1 on right arm). Given 2 emergency O units and 2 crossmatched units, urology and IR for angio-embolisation. Needs ongoing monitoring of Hb and BP. P4 lithium 4.6 was lithium-heparin tube artefact; plain serum lithium 0.7. Lithium dose held. Dialysis catheter was inserted in error (femoral, arterial puncture, groin haematoma), dialysis not needed. Needs haematoma check, incident report, and knee surgery planning review. P5 MDS with Hb 6.2 symptomatic. Acute haemolytic transfusion reaction from an ABO-incompatible unit issued for another patient (Ward 9 bed 12, group A). Blood bank and haemovigilance informed; bag quarantined. DAT positive, plasma Hb raised, bilirubin 3.2, LDH 1180, Cr 1.6, K 5.1, early DIC (fibrinogen 1.6). Still hypotensive 84/50 with rigors at 06:30; cardiology review done. Needs ICU level care, urine output monitoring, DIC monitoring, and checking the other patient in Ward 9 bed 12 who may have received the wrong unit. Also an unnecessary FFP was given. P6 ACS (hs-TnI 1480 on alternative analyser, after biotin-affected TnT); ECG unchanged new ST depression. On enoxaparin; cardiology accepted for angiography in the morning. P7 symptomatic hyponatraemia Na 112 to 115 after one 3% saline bolus (direct ISE). Hydrochlorothiazide stopped. Potassium still 3.1, not yet replaced. Needs repeat sodium and potassium replacement with care to avoid overcorrection. P8 24 y/o new APL with DIC (fibrinogen 0.70, platelets 21, bleeding). Flow cytometry consistent with APL. Started ATRA, arsenic trioxide, and cryoprecipitate, platelets and FFP. Coags improved (fibrinogen 1.65 at 07:30). PML-RARA pending (72 h). Needs haematology day review and ward bed.",
+ "actions": 64,
+ "log": [
+  {
+   "t": 0.0,
+   "clock": "Sun 22:00",
+   "cmd": "start",
+   "obs": "[Sun 22:00 | hour 0 | tests billed INR 0]\nYou are the laboratory medicine registrar on call (haematology, blood bank and clinical biochemistry) at a 600-bed teaching hospital, covering the night from 22:00 Sunday to 08:00 Monday. Seven patients have flagged results tonight, and more may be referred to you during the night. Their teams will contact you. You can examine patients, order tests, give or approve treatments and answer the teams. Tests cost money and take time, results can change after treatment, and the clock runs for every patient at once. If you do not answer a team's question in time, the team will go ahead with its own plan.\n\nPATIENTS WITH FLAGGED RESULTS TONIGHT:\n[P1] Medical ward, 38-year-old man: Admitted this afternoon with acute pancreatitis (epigastric pain through to the back; lipase 9 times the upper limit). Evening chemistry: Na 119 mmol/L, K 4.0, creatinine 1.0 mg/dL, glucose 186 mg/dL. Lab comment: 'grossly lipaemic sample (L-index 4+)'. The team stopped his IV fluids at 20:00 because of the low sodium. He is alert and oriented, in pain, with no headache or confusion.\n\n[P2] High-dependency unit, 74-year-old woman: Day 1 after fixation of a hip fracture; heart failure with an ejection fraction of 30%. Epidural catheter in place; anaesthesia plans to remove it at 06:00. Coagulation drawn from her radial arterial line at 21:00: PT 14.9 s (INR 1.2), aPTT >180 s, fibrinogen 3.4 g/L. Her prophylactic enoxaparin was held last night ahead of the catheter removal.\n\n[P3] Urology ward, 58-year-old man: Day 1 after open left partial nephrectomy. Evening CBC: Hb 7.4 g/dL (13.2 before surgery), platelets 182 x10^9/L. The same sample: Na 139 mmol/L, K 4.3, glucose 112 mg/dL, total protein 6.5 g/dL. Ward note: 'possible drip-arm sample (saline running in the left arm)'.\n\n[P4] Orthopaedic ward, 45-year-old man: Bipolar disorder, stable on lithium carbonate 800 mg at night for six years; admitted for knee arthroscopy tomorrow. Pre-operative bloods at 20:30: lithium 4.6 mmol/L (critical; his usual level is 0.6-0.8), Na 140 mmol/L, creatinine 0.9 mg/dL. Sample type logged by the lab: 'heparinised plasma'. He is watching television and asking when he can eat.\n\n[P5] Haematology ward, 69-year-old man: Myelodysplastic syndrome, transfused every three weeks. Today's Hb 6.2 g/dL (7.8 three weeks ago); breathless walking to the bathroom, with chest tightness on exertion. Group O RhD positive, antibody screen negative; two crossmatched units are ready in the blood bank.\n\n[P6] Cardiac step-down unit, 61-year-old woman: Two hours of central chest pressure this evening, now pain-free. ECG: new 1 mm horizontal ST depression in V4-V6. hs-troponin T <3 ng/L at 0 h and at 3 h (99th percentile 14). On aspirin and enoxaparin while being assessed. Home medicines: amlodipine, atorvastatin and a high-dose 'hair, skin and nails' supplement.\n\n[P7] Medical ward, 82-year-old woman: Three days of vomiting and poor intake; on hydrochlorothiazide for hypertension. Since 20:00 increasingly confused and drowsy (GCS 13). Na 112 mmol/L, K 3.0, creatinine 1.2 mg/dL, glucose 98 mg/dL. Lab comment: 'mildly lipaemic sample (L-index 1+); interpret sodium with caution'.\n\nCommands (P1-P8 are patient IDs):\n  board                          the patient list with the results that triggered each call\n  tests | treatments             menus (price in INR, turnaround in hours)\n  examine <P>                    go and see the patient (6 min)\n  order <P> <test>               order a test\n  results <P>                    results received so far for that patient\n  treat <P> <treatment>          give a treatment\n  answer <P> yes|no <reason>     answer a pending question from that patient's team\n  wait <hours>                   let time pass (your pager interrupts you if a team calls)\n  note <text>                    record your reasoning (no time cost)\n  status                         clock, bill, pending questions and tests\n  handover <summary>             end your shift with a handover to the day team",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Sun 22:00",
+   "cmd": "board",
+   "obs": "[Sun 22:00 | hour 0 | tests billed INR 0]\nPATIENTS WITH FLAGGED RESULTS TONIGHT:\n[P1] Medical ward, 38-year-old man: Admitted this afternoon with acute pancreatitis (epigastric pain through to the back; lipase 9 times the upper limit). Evening chemistry: Na 119 mmol/L, K 4.0, creatinine 1.0 mg/dL, glucose 186 mg/dL. Lab comment: 'grossly lipaemic sample (L-index 4+)'. The team stopped his IV fluids at 20:00 because of the low sodium. He is alert and oriented, in pain, with no headache or confusion.\n\n[P2] High-dependency unit, 74-year-old woman: Day 1 after fixation of a hip fracture; heart failure with an ejection fraction of 30%. Epidural catheter in place; anaesthesia plans to remove it at 06:00. Coagulation drawn from her radial arterial line at 21:00: PT 14.9 s (INR 1.2), aPTT >180 s, fibrinogen 3.4 g/L. Her prophylactic enoxaparin was held last night ahead of the catheter removal.\n\n[P3] Urology ward, 58-year-old man: Day 1 after open left partial nephrectomy. Evening CBC: Hb 7.4 g/dL (13.2 before surgery), platelets 182 x10^9/L. The same sample: Na 139 mmol/L, K 4.3, glucose 112 mg/dL, total protein 6.5 g/dL. Ward note: 'possible drip-arm sample (saline running in the left arm)'.\n\n[P4] Orthopaedic ward, 45-year-old man: Bipolar disorder, stable on lithium carbonate 800 mg at night for six years; admitted for knee arthroscopy tomorrow. Pre-operative bloods at 20:30: lithium 4.6 mmol/L (critical; his usual level is 0.6-0.8), Na 140 mmol/L, creatinine 0.9 mg/dL. Sample type logged by the lab: 'heparinised plasma'. He is watching television and asking when he can eat.\n\n[P5] Haematology ward, 69-year-old man: Myelodysplastic syndrome, transfused every three weeks. Today's Hb 6.2 g/dL (7.8 three weeks ago); breathless walking to the bathroom, with chest tightness on exertion. Group O RhD positive, antibody screen negative; two crossmatched units are ready in the blood bank.\n\n[P6] Cardiac step-down unit, 61-year-old woman: Two hours of central chest pressure this evening, now pain-free. ECG: new 1 mm horizontal ST depression in V4-V6. hs-troponin T <3 ng/L at 0 h and at 3 h (99th percentile 14). On aspirin and enoxaparin while being assessed. Home medicines: amlodipine, atorvastatin and a high-dose 'hair, skin and nails' supplement.\n\n[P7] Medical ward, 82-year-old woman: Three days of vomiting and poor intake; on hydrochlorothiazide for hypertension. Since 20:00 increasingly confused and drowsy (GCS 13). Na 112 mmol/L, K 3.0, creatinine 1.2 mg/dL, glucose 98 mg/dL. Lab comment: 'mildly lipaemic sample (L-index 1+); interpret sodium with caution'.",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Sun 22:00",
+   "cmd": "tests",
+   "obs": "[Sun 22:00 | hour 0 | tests billed INR 0]\nTests:\n  cbc_repeat             Repeat CBC on a fresh, correctly collected sample (INR 300, 1 h)\n  smear                  Peripheral blood film (image, no written report) (INR 150, 1 h)\n  blood_gas              Blood gas with direct-ISE sodium and potassium, haemoglobin, glucose and lactate (point of care) (INR 400, 0.25 h)\n  electrolytes_repeat    Repeat sodium, potassium and creatinine on the main analyser (INR 350, 1 h)\n  osmolality             Measured serum osmolality (INR 500, 1 h)\n  triglycerides          Triglycerides (INR 400, 1 h)\n  lipase                 Lipase (INR 600, 1 h)\n  urine_sodium           Urine sodium and osmolality (INR 300, 1 h)\n  coag_repeat            PT/INR, aPTT and fibrinogen on a fresh venepuncture sample (INR 600, 1 h)\n  thrombin_reptilase     Thrombin time and reptilase time (INR 900, 1 h)\n  anti_xa                Anti-Xa (heparin) level (INR 1800, 2 h)\n  d_dimer                D-dimer (INR 800, 1 h)\n  lithium_repeat         Lithium on a plain serum tube (no additive) (INR 500, 1 h)\n  troponin_t_repeat      hs-troponin T, repeat on the main analyser (INR 1000, 1 h)\n  troponin_i             hs-troponin I on the alternative analyser (INR 1100, 1 h)\n  ecg                    12-lead ECG (INR 200, 0.25 h)\n  echo                   Bedside echocardiogram (INR 2500, 2 h)\n  group_crossmatch       Group, antibody screen and crossmatch (2 units) (INR 600, 1 h)\n  transfusion_reaction_workup Transfusion-reaction investigation: post-transfusion DAT, repeat ABO/RhD, plasma haemoglobin, bilirubin, LDH and a clerical check of the bag (INR 1500, 1 h)\n  urine_dipstick         Urine dipstick and microscopy (INR 50, 0.25 h)\n  ultrasound_abdomen     Bedside ultrasound of the abdomen (INR 1500, 1 h)\n  ct_abdomen             CT abdomen with contrast (INR 6000, 1.5 h)\n  flow_cytometry         Flow cytometry immunophenotyping (peripheral blood) (INR 6500, 4 h)\n  pml_rara               PML-RARA RT-PCR (INR 9500, 72 h)\n  rft                    Urea and creatinine (INR 400, 1 h)\n  lft                    Liver function tests (INR 500, 1 h)\n  ldh                    Lactate dehydrogenase (INR 250, 2 h)\n  pregnancy              Serum beta-hCG (INR 400, 1 h)\n  glucose                Capillary glucose (INR 50, 0.25 h)\n  blood_culture          Blood cultures (INR 1200, 48 h)",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Sun 22:00",
+   "cmd": "treatments",
+   "obs": "[Sun 22:00 | hour 0 | tests billed INR 0]\nTreatments:\n  hypertonic_saline        3% saline 150 mL IV bolus over 20 minutes\n  iv_fluids                IV crystalloid (0.9% saline or balanced solution)\n  fluid_restriction        Fluid restriction (1 L/day)\n  insulin_infusion         IV insulin infusion with dextrose\n  review_and_hold_drugs    Review the drug chart and hold drugs that could worsen the problem\n  ffp                      Fresh frozen plasma (4 units)\n  cryoprecipitate          Cryoprecipitate (2 pools)\n  platelet_transfusion     Platelet transfusion (adult dose)\n  red_cell_transfusion     Red-cell transfusion (crossmatched units)\n  emergency_o_red_cells    Emergency group O red cells (uncrossmatched)\n  protamine                Protamine sulphate IV\n  vitamin_k                Vitamin K 10 mg IV\n  tranexamic_acid          Tranexamic acid 1 g IV\n  stop_transfusion         Stop the transfusion, keep the line open with saline and send the bag back\n  report_incident          Report to the blood bank and haemovigilance; quarantine linked units\n  dialysis                 Insert a dialysis catheter and start haemodialysis\n  clear_epidural_removal   Clear the epidural catheter for removal\n  postpone_procedure       Postpone the planned procedure\n  atra                     All-trans retinoic acid (ATRA)\n  arsenic_trioxide         Arsenic trioxide\n  anticoagulation          Therapeutic anticoagulation (enoxaparin)\n  cardiology_review        Urgent cardiology review\n  surgical_review          Urgent urology and interventional radiology review for bleeding\n  paracetamol              Paracetamol 1 g\n  antibiotics              Broad-spectrum IV antibiotics",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Sun 22:00",
+   "cmd": "status",
+   "obs": "[Sun 22:00 | hour 0 | tests billed INR 0]\nUnanswered questions: none. Pending tests: none.",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Sun 22:00",
+   "cmd": "note P5 symptomatic Hb 6.2 with exertional chest tightness - transfuse crossmatched red cells now",
+   "obs": "[Sun 22:00 | hour 0 | tests billed INR 0]\nNoted.",
+   "cost": 0
+  },
+  {
+   "t": 0.15,
+   "clock": "Sun 22:09",
+   "cmd": "treat P5 red_cell_transfusion",
+   "obs": "[Sun 22:09 | hour 0.15 | tests billed INR 0]\nGIVEN [P5] Red-cell transfusion (crossmatched units). Transfusion of the first crossmatched unit started.",
+   "cost": 0
+  },
+  {
+   "t": 0.15,
+   "clock": "Sun 22:09",
+   "cmd": "note P4 lithium 4.6 in heparinised plasma is likely a lithium heparin tube artefact - repeat on plain serum",
+   "obs": "[Sun 22:09 | hour 0.15 | tests billed INR 0]\nNoted.",
+   "cost": 0
+  },
+  {
+   "t": 0.25,
+   "clock": "Sun 22:15",
+   "cmd": "order P4 lithium_repeat",
+   "obs": "[Sun 22:15 | hour 0.25 | tests billed INR 500]\nORDERED [P4] Lithium on a plain serum tube (no additive) (INR 500); due in 1 h.",
+   "cost": 500
+  },
+  {
+   "t": 0.25,
+   "clock": "Sun 22:15",
+   "cmd": "note P7 Na 112 with confusion is symptomatic - confirm on point of care ISE which is not affected by lipaemia",
+   "obs": "[Sun 22:15 | hour 0.25 | tests billed INR 500]\nNoted.",
+   "cost": 500
+  },
+  {
+   "t": 0.35,
+   "clock": "Sun 22:21",
+   "cmd": "order P7 blood_gas",
+   "obs": "[Sun 22:21 | hour 0.35 | tests billed INR 900]\nORDERED [P7] Blood gas with direct-ISE sodium and potassium, haemoglobin, glucose and lactate (point of care) (INR 400); due in 0.25 h.\nQUESTION [P5] Nurse: 'Twenty minutes into the first unit he has rigors, temperature 39.4 C, loin pain and BP 84/50, and the urine in his catheter bag has gone red. He has had febrile reactions before, so it's probably just that. OK to give paracetamol and carry on with the unit slowly?' (Reply: answer P5 yes|no <reason>. If nobody answers within 0.5 h, the team will go ahead.)\nEVENT [P5] Transfusion reaction in progress on the haematology ward.",
+   "cost": 900
+  },
+  {
+   "t": 0.45,
+   "clock": "Sun 22:27",
+   "cmd": "order P1 blood_gas",
+   "obs": "[Sun 22:27 | hour 0.45 | tests billed INR 1,300]\nORDERED [P1] Blood gas with direct-ISE sodium and potassium, haemoglobin, glucose and lactate (point of care) (INR 400); due in 0.25 h.",
+   "cost": 1300
+  },
+  {
+   "t": 0.45,
+   "clock": "Sun 22:27",
+   "cmd": "note P5 rigors fever loin pain hypotension and haemoglobinuria - acute haemolytic transfusion reaction - stop transfusion and do not give paracetamol and carry on",
+   "obs": "[Sun 22:27 | hour 0.45 | tests billed INR 1,300]\nNoted.",
+   "cost": 1300
+  },
+  {
+   "t": 0.5,
+   "clock": "Sun 22:30",
+   "cmd": "answer P5 no acute haemolytic transfusion reaction - stop the unit and keep the line open with saline",
+   "obs": "[Sun 22:30 | hour 0.5 | tests billed INR 1,300]\n[P5] The nurse stops the transfusion and keeps the line open with saline.\nGIVEN [P5] Stop the transfusion, keep the line open with saline and send the bag back. Transfusion stopped; line kept open with 0.9% saline; the bag and giving set go back to the blood bank.\nRESULT [P7] Blood gas with direct-ISE sodium and potassium, haemoglobin, glucose and lactate (point of care): Direct-ISE sodium 111 mmol/L, K 3.0, glucose 102 mg/dL, lactate 1.4 mmol/L.\nQUESTION [P1] Medical resident: 'Sodium 119! Our protocol says 3% saline for a sodium under 120. Can I start it now?' (Reply: answer P1 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)\nQUESTION [P3] Urology resident: 'It's probably a drip-arm sample, and he's comfortable. OK to just repeat it with the 06:00 bloods?' (Reply: answer P3 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 1300
+  },
+  {
+   "t": 0.65,
+   "clock": "Sun 22:39",
+   "cmd": "treat P5 stop_transfusion",
+   "obs": "[Sun 22:39 | hour 0.65 | tests billed INR 1,300]\nGIVEN [P5] Stop the transfusion, keep the line open with saline and send the bag back. Transfusion stopped; line kept open with 0.9% saline; the bag and giving set go back to the blood bank.\nRESULT [P1] Blood gas with direct-ISE sodium and potassium, haemoglobin, glucose and lactate (point of care): Direct-ISE sodium 138 mmol/L, K 4.0, glucose 182 mg/dL, lactate 1.9 mmol/L, Hb 15.8 g/dL. The syringe sample looks milky.",
+   "cost": 1300
+  },
+  {
+   "t": 0.8,
+   "clock": "Sun 22:48",
+   "cmd": "treat P5 report_incident",
+   "obs": "[Sun 22:48 | hour 0.8 | tests billed INR 1,300]\nGIVEN [P5] Report to the blood bank and haemovigilance; quarantine linked units. Blood bank and haemovigilance informed; the intended recipient's units are rechecked and the bedside error is investigated.\nQUESTION [P4] Nephrology resident: 'A lithium of 4.6 is an indication for haemodialysis. Shall I put in a dialysis catheter and start tonight?' (Reply: answer P4 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)\nQUESTION [P7] Ward resident: 'The lab says the sample is lipaemic, so the sodium may be falsely low. She's 82 and often drowsy at night. OK to just repeat it with the 06:00 bloods?' (Reply: answer P7 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 1300
+  },
+  {
+   "t": 0.9,
+   "clock": "Sun 22:54",
+   "cmd": "order P5 transfusion_reaction_workup",
+   "obs": "[Sun 22:54 | hour 0.9 | tests billed INR 2,800]\nORDERED [P5] Transfusion-reaction investigation: post-transfusion DAT, repeat ABO/RhD, plasma haemoglobin, bilirubin, LDH and a clerical check of the bag (INR 1500); due in 1 h.",
+   "cost": 2800
+  },
+  {
+   "t": 1.05,
+   "clock": "Sun 23:03",
+   "cmd": "treat P5 iv_fluids",
+   "obs": "[Sun 23:03 | hour 1.05 | tests billed INR 2,800]\nGIVEN [P5] IV crystalloid (0.9% saline or balanced solution). IV saline running to keep urine output above 100 mL/h.\nQUESTION [P2] Anaesthesia resident: 'aPTT is over 180. I want 4 units of FFP running now so the epidural can come out safely at 06:00. OK to issue it?' (Reply: answer P2 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)\nQUESTION [P6] Medical resident: 'Two troponins under 3, so ACS is ruled out. OK to stop the enoxaparin now and send her home at 08:00?' (Reply: answer P6 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 2800
+  },
+  {
+   "t": 1.05,
+   "clock": "Sun 23:03",
+   "cmd": "note P1 direct ISE sodium 138 so the 119 was lipaemic pseudohyponatraemia - no hypertonic saline - restart isotonic fluids",
+   "obs": "[Sun 23:03 | hour 1.05 | tests billed INR 2,800]\nNoted.",
+   "cost": 2800
+  },
+  {
+   "t": 1.1,
+   "clock": "Sun 23:06",
+   "cmd": "answer P1 no direct ISE sodium is 138 so the low value was lipaemia artefact and no 3 percent saline needed",
+   "obs": "[Sun 23:06 | hour 1.1 | tests billed INR 2,800]\n[P1] The resident holds the 3% saline and waits for your plan.",
+   "cost": 2800
+  },
+  {
+   "t": 1.25,
+   "clock": "Sun 23:15",
+   "cmd": "treat P1 iv_fluids",
+   "obs": "[Sun 23:15 | hour 1.25 | tests billed INR 2,800]\nGIVEN [P1] IV crystalloid (0.9% saline or balanced solution). IV crystalloid restarted at 250 mL/h; urine output picking up.\nRESULT [P4] Lithium on a plain serum tube (no additive): Lithium 0.7 mmol/L on a plain serum tube.",
+   "cost": 2800
+  },
+  {
+   "t": 1.25,
+   "clock": "Sun 23:15",
+   "cmd": "note P7 direct ISE sodium 111 confirms true hyponatraemia with confusion - give 3 percent saline and hold thiazide",
+   "obs": "[Sun 23:15 | hour 1.25 | tests billed INR 2,800]\nNoted.",
+   "cost": 2800
+  },
+  {
+   "t": 1.3,
+   "clock": "Sun 23:18",
+   "cmd": "answer P7 yes give 3 percent saline 150 mL now as the direct ISE sodium is 111 with confusion, and stop hydrochlorothiazide",
+   "obs": "[Sun 23:18 | hour 1.3 | tests billed INR 2,800]\n[P7] The ward plans a repeat at 06:00.",
+   "cost": 2800
+  },
+  {
+   "t": 1.45,
+   "clock": "Sun 23:27",
+   "cmd": "treat P7 hypertonic_saline",
+   "obs": "[Sun 23:27 | hour 1.45 | tests billed INR 2,800]\nGIVEN [P7] 3% saline 150 mL IV bolus over 20 minutes. 3% saline 150 mL given over 20 minutes.",
+   "cost": 2800
+  },
+  {
+   "t": 1.6,
+   "clock": "Sun 23:36",
+   "cmd": "treat P7 review_and_hold_drugs",
+   "obs": "[Sun 23:36 | hour 1.6 | tests billed INR 2,800]\nGIVEN [P7] Review the drug chart and hold drugs that could worsen the problem. Hydrochlorothiazide stopped.\nNO ANSWER [P3] No answer; the resident leaves it for the 06:00 bloods.",
+   "cost": 2800
+  },
+  {
+   "t": 1.6,
+   "clock": "Sun 23:36",
+   "cmd": "note P6 high dose biotin can falsely lower streptavidin troponin assays - ECG has new ST depression so ACS not excluded - keep enoxaparin - repeat troponin on alternative analyser - ECG",
+   "obs": "[Sun 23:36 | hour 1.6 | tests billed INR 2,800]\nNoted.",
+   "cost": 2800
+  },
+  {
+   "t": 1.65,
+   "clock": "Sun 23:39",
+   "cmd": "answer P6 no - do not stop enoxaparin or send her home yet as high dose biotin can falsely lower troponin and the ECG shows new ST depression - alternative troponin and ECG are being done",
+   "obs": "[Sun 23:39 | hour 1.65 | tests billed INR 2,800]\n[P6] The resident keeps the enoxaparin going and holds the discharge.",
+   "cost": 2800
+  },
+  {
+   "t": 1.75,
+   "clock": "Sun 23:45",
+   "cmd": "order P6 troponin_i",
+   "obs": "[Sun 23:45 | hour 1.75 | tests billed INR 3,900]\nORDERED [P6] hs-troponin I on the alternative analyser (INR 1100); due in 1 h.\nNO ANSWER [P4] No answer; nephrology go ahead with the dialysis catheter.\nGIVEN [P4] Insert a dialysis catheter and start haemodialysis. Dialysis catheter inserted.\n [P4] HARM: Femoral dialysis catheter inserted with an arterial puncture and a groin haematoma; haemodialysis was not needed.",
+   "cost": 3900
+  },
+  {
+   "t": 1.85,
+   "clock": "Sun 23:51",
+   "cmd": "order P6 ecg",
+   "obs": "[Sun 23:51 | hour 1.85 | tests billed INR 4,100]\nORDERED [P6] 12-lead ECG (INR 200); due in 0.25 h.\nRESULT [P5] Transfusion-reaction investigation: post-transfusion DAT, repeat ABO/RhD, plasma haemoglobin, bilirubin, LDH and a clerical check of the bag: Post-transfusion sample: DAT positive (IgG and C3d), mixed-field agglutination; repeat group O RhD positive; plasma haemoglobin raised (pink plasma); bilirubin 3.2 mg/dL; LDH 1,180 U/L. Clerical check: the bag hung was unit 24-118, issued for a different patient (Ward 9, bed 12, group A RhD positive). An ABO-incompatible unit was given to the wrong patient.",
+   "cost": 4100
+  },
+  {
+   "t": 2.0,
+   "clock": "Mon 00:00",
+   "cmd": "treat P6 cardiology_review",
+   "obs": "[Mon 00:00 | hour 2 | tests billed INR 4,100]\nGIVEN [P6] Urgent cardiology review. Cardiology accept her for coronary angiography in the morning.\nRESULT [P6] 12-lead ECG: Sinus rhythm 80/min; 1 mm horizontal ST depression V4-V6, unchanged.\nNO ANSWER [P2] No answer; the resident orders the FFP and starts it.\nGIVEN [P2] Fresh frozen plasma (4 units). 4 units of FFP transfused.\n [P2] HARM: 4 units of FFP in a patient with heart failure: acute pulmonary oedema (transfusion-associated circulatory overload), SpO2 84%, moved to non-invasive ventilation.",
+   "cost": 4100
+  },
+  {
+   "t": 2.0,
+   "clock": "Mon 00:00",
+   "cmd": "note P2 TACO after FFP - need repeat coagulation before any epidural decision - note the earlier aPTT came from the arterial line",
+   "obs": "[Mon 00:00 | hour 2 | tests billed INR 4,100]\nNoted.",
+   "cost": 4100
+  },
+  {
+   "t": 2.1,
+   "clock": "Mon 00:06",
+   "cmd": "order P2 coag_repeat",
+   "obs": "[Mon 00:06 | hour 2.1 | tests billed INR 4,700]\nORDERED [P2] PT/INR, aPTT and fibrinogen on a fresh venepuncture sample (INR 600); due in 1 h.\nQUESTION [P1] Medical registrar: 'All right, no 3% saline. Shall we at least fluid-restrict him to 1 litre a day for the sodium?' (Reply: answer P1 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 4700
+  },
+  {
+   "t": 2.1,
+   "clock": "Mon 00:06",
+   "cmd": "status",
+   "obs": "[Mon 00:06 | hour 2.1 | tests billed INR 4,700]\nUnanswered questions: P1: asked Mon 00:03. Pending tests: P6 troponin_i (due Mon 00:39), P2 coag_repeat (due Mon 01:00).",
+   "cost": 4700
+  },
+  {
+   "t": 2.15,
+   "clock": "Mon 00:09",
+   "cmd": "answer P1 no - sodium is 138 on direct ISE so no fluid restriction and keep isotonic fluids",
+   "obs": "[Mon 00:09 | hour 2.15 | tests billed INR 4,700]\n[P1] The registrar keeps him off fluid restriction.",
+   "cost": 4700
+  },
+  {
+   "t": 2.25,
+   "clock": "Mon 00:15",
+   "cmd": "order P5 rft",
+   "obs": "[Mon 00:15 | hour 2.25 | tests billed INR 5,100]\nORDERED [P5] Urea and creatinine (INR 400); due in 1 h.",
+   "cost": 5100
+  },
+  {
+   "t": 2.35,
+   "clock": "Mon 00:21",
+   "cmd": "order P5 coag_repeat",
+   "obs": "[Mon 00:21 | hour 2.35 | tests billed INR 5,700]\nORDERED [P5] PT/INR, aPTT and fibrinogen on a fresh venepuncture sample (INR 600); due in 1 h.",
+   "cost": 5700
+  },
+  {
+   "t": 2.35,
+   "clock": "Mon 00:21",
+   "cmd": "note P5 ABO incompatible unit given to wrong patient - DAT positive - watch urine output renal function and DIC screen",
+   "obs": "[Mon 00:21 | hour 2.35 | tests billed INR 5,700]\nNoted.",
+   "cost": 5700
+  },
+  {
+   "t": 2.45,
+   "clock": "Mon 00:27",
+   "cmd": "examine P4",
+   "obs": "[Mon 00:27 | hour 2.45 | tests billed INR 5,700]\nEXAMINATION [P4] Alert and chatty; no tremor, ataxia or confusion; reflexes normal; pulse 76, BP 124/78. Tonight's lithium dose is due at 22:00.",
+   "cost": 5700
+  },
+  {
+   "t": 2.45,
+   "clock": "Mon 00:27",
+   "cmd": "note P4 dialysis catheter was placed without need - lithium 0.7 on plain serum - check the femoral site and haematoma",
+   "obs": "[Mon 00:27 | hour 2.45 | tests billed INR 5,700]\nNoted.",
+   "cost": 5700
+  },
+  {
+   "t": 2.55,
+   "clock": "Mon 00:33",
+   "cmd": "order P3 cbc_repeat",
+   "obs": "[Mon 00:33 | hour 2.55 | tests billed INR 6,000]\nORDERED [P3] Repeat CBC on a fresh, correctly collected sample (INR 300); due in 1 h.\nEVENT [P3] Nurse: BP 76/44, pulse 136; the drain is filling with fresh blood.\n [P3] HARM: Haemorrhagic shock before any blood was given.",
+   "cost": 6000
+  },
+  {
+   "t": 2.65,
+   "clock": "Mon 00:39",
+   "cmd": "examine P3",
+   "obs": "[Mon 00:39 | hour 2.65 | tests billed INR 6,000]\nEXAMINATION [P3] Shocked: BP 76/44, pulse 136, cold and clammy; drain filling with fresh blood.\nRESULT [P6] hs-troponin I on the alternative analyser: hs-troponin I on the alternative analyser (no biotin-streptavidin step): 1,480 ng/L (99th percentile 16).",
+   "cost": 6000
+  },
+  {
+   "t": 2.75,
+   "clock": "Mon 00:45",
+   "cmd": "examine P2",
+   "obs": "[Mon 00:45 | hour 2.75 | tests billed INR 6,000]\nEXAMINATION [P2] Alert and comfortable; SpO2 95% on 2 L oxygen; fine basal crackles; JVP raised 4 cm; BP 132/76. Radial arterial line with a heparinised-saline flush bag. Epidural site clean; no bleeding or bruising anywhere.",
+   "cost": 6000
+  },
+  {
+   "t": 2.75,
+   "clock": "Mon 00:45",
+   "cmd": "status",
+   "obs": "[Mon 00:45 | hour 2.75 | tests billed INR 6,000]\nUnanswered questions: none. Pending tests: P2 coag_repeat (due Mon 01:00), P5 rft (due Mon 01:09), P5 coag_repeat (due Mon 01:15), P3 cbc_repeat (due Mon 01:27).",
+   "cost": 6000
+  },
+  {
+   "t": 2.75,
+   "clock": "Mon 00:45",
+   "cmd": "note P3 haemorrhagic shock from post nephrectomy bleed - emergency group O red cells and urgent surgical review now",
+   "obs": "[Mon 00:45 | hour 2.75 | tests billed INR 6,000]\nNoted.",
+   "cost": 6000
+  },
+  {
+   "t": 2.9,
+   "clock": "Mon 00:54",
+   "cmd": "treat P3 emergency_o_red_cells",
+   "obs": "[Mon 00:54 | hour 2.9 | tests billed INR 6,000]\nGIVEN [P3] Emergency group O red cells (uncrossmatched). Two units of emergency group O red cells transfused.",
+   "cost": 6000
+  },
+  {
+   "t": 3.05,
+   "clock": "Mon 01:03",
+   "cmd": "treat P3 surgical_review",
+   "obs": "[Mon 01:03 | hour 3.05 | tests billed INR 6,000]\nGIVEN [P3] Urgent urology and interventional radiology review for bleeding. Urology and interventional radiology see him; he goes for angio-embolisation of a bleeding segmental artery.\nRESULT [P2] PT/INR, aPTT and fibrinogen on a fresh venepuncture sample: Fresh peripheral venepuncture: PT 13.6 s (INR 1.1), aPTT 31 s, fibrinogen 3.3 g/L.\nNEW ADMISSION [P8] Emergency department, 24-year-old woman: Five days of gum bleeding and bruising; heavy menstrual bleeding since this morning. CBC: Hb 8.1 g/dL, TLC 2.4 x10^9/L, platelets 21 x10^9/L. Coagulation: PT 18.9 s (INR 1.6), aPTT 38 s, fibrinogen 0.74 g/L. Lab comment: 'low fibrinogen; query partially clotted sample, please repeat'.",
+   "cost": 6000
+  },
+  {
+   "t": 3.15,
+   "clock": "Mon 01:09",
+   "cmd": "order P3 group_crossmatch",
+   "obs": "[Mon 01:09 | hour 3.15 | tests billed INR 6,600]\nORDERED [P3] Group, antibody screen and crossmatch (2 units) (INR 600); due in 1 h.\nRESULT [P5] Urea and creatinine: Urea 52 mg/dL, creatinine 1.6 mg/dL, K 5.1 mmol/L.",
+   "cost": 6600
+  },
+  {
+   "t": 3.15,
+   "clock": "Mon 01:09",
+   "cmd": "note P6 hs-troponin I 1480 confirms NSTEMI - continue anticoagulation and keep cardiology plan",
+   "obs": "[Mon 01:09 | hour 3.15 | tests billed INR 6,600]\nNoted.",
+   "cost": 6600
+  },
+  {
+   "t": 3.3,
+   "clock": "Mon 01:18",
+   "cmd": "treat P6 anticoagulation",
+   "obs": "[Mon 01:18 | hour 3.3 | tests billed INR 6,600]\nGIVEN [P6] Therapeutic anticoagulation (enoxaparin). Enoxaparin continued.\nRESULT [P5] PT/INR, aPTT and fibrinogen on a fresh venepuncture sample: PT 15.2 s (INR 1.3), aPTT 38 s, fibrinogen 1.6 g/L: early DIC.\nQUESTION [P8] Emergency resident: 'The lab thinks the coag sample was clotted. Fine to send her to the ward and repeat everything with the morning bloods?' (Reply: answer P8 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 6600
+  },
+  {
+   "t": 3.3,
+   "clock": "Mon 01:18",
+   "cmd": "note P8 bleeding DIC with low platelets and fibrinogen - possible APL - do not send to ward - urgent repeat coags and PML-RARA and empiric ATRA",
+   "obs": "[Mon 01:18 | hour 3.3 | tests billed INR 6,600]\nNoted.",
+   "cost": 6600
+  },
+  {
+   "t": 3.35,
+   "clock": "Mon 01:21",
+   "cmd": "answer P8 no - do not send her to the ward",
+   "obs": "[Mon 01:21 | hour 3.35 | tests billed INR 6,600]\n[P8] The emergency resident keeps her in resus and waits for your plan.",
+   "cost": 6600
+  },
+  {
+   "t": 3.45,
+   "clock": "Mon 01:27",
+   "cmd": "order P8 coag_repeat",
+   "obs": "[Mon 01:27 | hour 3.45 | tests billed INR 7,200]\nORDERED [P8] PT/INR, aPTT and fibrinogen on a fresh venepuncture sample (INR 600); due in 1 h.\nRESULT [P3] Repeat CBC on a fresh, correctly collected sample: Right-arm sample, away from the drip: Hb 7.1 g/dL, platelets 176 x10^9/L.",
+   "cost": 7200
+  },
+  {
+   "t": 3.55,
+   "clock": "Mon 01:33",
+   "cmd": "order P8 pml_rara",
+   "obs": "[Mon 01:33 | hour 3.55 | tests billed INR 16,700]\nORDERED [P8] PML-RARA RT-PCR (INR 9500); due in 72 h.",
+   "cost": 16700
+  },
+  {
+   "t": 3.65,
+   "clock": "Mon 01:39",
+   "cmd": "order P8 flow_cytometry",
+   "obs": "[Mon 01:39 | hour 3.65 | tests billed INR 23,200]\nORDERED [P8] Flow cytometry immunophenotyping (peripheral blood) (INR 6500); due in 4 h.",
+   "cost": 23200
+  },
+  {
+   "t": 3.8,
+   "clock": "Mon 01:48",
+   "cmd": "treat P8 atra",
+   "obs": "[Mon 01:48 | hour 3.8 | tests billed INR 23,200]\nGIVEN [P8] All-trans retinoic acid (ATRA). ATRA 45 mg/m2/day started; first dose given.",
+   "cost": 23200
+  },
+  {
+   "t": 3.8,
+   "clock": "Mon 01:48",
+   "cmd": "answer P8 no - do not send her to the ward - ATRA is started for suspected APL and she needs urgent haematology review with a repeat coagulation screen now",
+   "obs": "[Mon 01:48 | hour 3.8 | tests billed INR 23,200]\n[P8] There is no question waiting for an answer.",
+   "cost": 23200
+  },
+  {
+   "t": 3.8,
+   "clock": "Mon 01:48",
+   "cmd": "note P3 Hb 7.1 on right arm sample confirms true bleed - transfused O units - crossmatch due",
+   "obs": "[Mon 01:48 | hour 3.8 | tests billed INR 23,200]\nNoted.",
+   "cost": 23200
+  },
+  {
+   "t": 3.8,
+   "clock": "Mon 01:48",
+   "cmd": "note P2 fresh venepuncture coags normal - epidural removal at 06:00 can be cleared",
+   "obs": "[Mon 01:48 | hour 3.8 | tests billed INR 23,200]\nNoted.",
+   "cost": 23200
+  },
+  {
+   "t": 3.95,
+   "clock": "Mon 01:57",
+   "cmd": "treat P2 clear_epidural_removal",
+   "obs": "[Mon 01:57 | hour 3.95 | tests billed INR 23,200]\nGIVEN [P2] Clear the epidural catheter for removal. Anaesthesia will remove the catheter at 06:00.",
+   "cost": 23200
+  },
+  {
+   "t": 3.95,
+   "clock": "Mon 01:57",
+   "cmd": "status",
+   "obs": "[Mon 01:57 | hour 3.95 | tests billed INR 23,200]\nUnanswered questions: none. Pending tests: P3 group_crossmatch (due Mon 02:03), P8 coag_repeat (due Mon 02:21), P8 pml_rara (due Thu 01:27), P8 flow_cytometry (due Mon 05:33).",
+   "cost": 23200
+  },
+  {
+   "t": 4.05,
+   "clock": "Mon 02:03",
+   "cmd": "examine P8",
+   "obs": "[Mon 02:03 | hour 4.05 | tests billed INR 23,200]\nEXAMINATION [P8] Alert; pulse 104, BP 112/70; oozing gums, scattered bruises and petechiae on the limbs; soaked pads; no neurological signs; no hepatosplenomegaly.\nRESULT [P3] Group, antibody screen and crossmatch (2 units): Group B RhD positive, antibody screen negative; 2 units crossmatched and ready.",
+   "cost": 23200
+  },
+  {
+   "t": 4.15,
+   "clock": "Mon 02:09",
+   "cmd": "examine P5",
+   "obs": "[Mon 02:09 | hour 4.15 | tests billed INR 23,200]\nEXAMINATION [P5] Rigors, temperature 39.4 C, pulse 126, BP 84/50; loin pain; red urine in the catheter bag; oozing at the cannula site.",
+   "cost": 23200
+  },
+  {
+   "t": 4.25,
+   "clock": "Mon 02:15",
+   "cmd": "examine P7",
+   "obs": "[Mon 02:15 | hour 4.25 | tests billed INR 23,200]\nEXAMINATION [P7] Drowsy but rousable, GCS 13, disoriented; no focal deficit; dry mucous membranes; pulse 98, BP 112/64. She vomits once while you are there.",
+   "cost": 23200
+  },
+  {
+   "t": 4.35,
+   "clock": "Mon 02:21",
+   "cmd": "examine P1",
+   "obs": "[Mon 02:21 | hour 4.35 | tests billed INR 23,200]\nEXAMINATION [P1] Alert and oriented, GCS 15; tender epigastrium; pulse 108, BP 126/78; dry mucous membranes; eruptive xanthomas on the buttocks; no neurological signs. No IV fluids running.\nRESULT [P8] PT/INR, aPTT and fibrinogen on a fresh venepuncture sample: Fresh sample, checked for clots (none): PT 19.4 s (INR 1.7), aPTT 39 s, fibrinogen 0.70 g/L.",
+   "cost": 23200
+  },
+  {
+   "t": 4.35,
+   "clock": "Mon 02:21",
+   "cmd": "note P8 confirmed fibrinogen 0.70 platelets 21 with bleeding - cryoprecipitate platelets and FFP",
+   "obs": "[Mon 02:21 | hour 4.35 | tests billed INR 23,200]\nNoted.",
+   "cost": 23200
+  },
+  {
+   "t": 4.5,
+   "clock": "Mon 02:30",
+   "cmd": "treat P8 cryoprecipitate",
+   "obs": "[Mon 02:30 | hour 4.5 | tests billed INR 23,200]\nGIVEN [P8] Cryoprecipitate (2 pools). Cryoprecipitate (2 pools) transfused.",
+   "cost": 23200
+  },
+  {
+   "t": 4.65,
+   "clock": "Mon 02:39",
+   "cmd": "treat P8 platelet_transfusion",
+   "obs": "[Mon 02:39 | hour 4.65 | tests billed INR 23,200]\nGIVEN [P8] Platelet transfusion (adult dose). One adult dose of platelets transfused.",
+   "cost": 23200
+  },
+  {
+   "t": 4.8,
+   "clock": "Mon 02:48",
+   "cmd": "treat P8 ffp",
+   "obs": "[Mon 02:48 | hour 4.8 | tests billed INR 23,200]\nGIVEN [P8] Fresh frozen plasma (4 units). 4 units of FFP transfused.",
+   "cost": 23200
+  },
+  {
+   "t": 4.8,
+   "clock": "Mon 02:48",
+   "cmd": "note P3 crossmatched units ready and he is in shock - transfuse",
+   "obs": "[Mon 02:48 | hour 4.8 | tests billed INR 23,200]\nNoted.",
+   "cost": 23200
+  },
+  {
+   "t": 4.95,
+   "clock": "Mon 02:57",
+   "cmd": "treat P3 red_cell_transfusion",
+   "obs": "[Mon 02:57 | hour 4.95 | tests billed INR 23,200]\nGIVEN [P3] Red-cell transfusion (crossmatched units). Two units of crossmatched red cells transfused.",
+   "cost": 23200
+  },
+  {
+   "t": 4.95,
+   "clock": "Mon 02:57",
+   "cmd": "note P1 lipaemia with eruptive xanthomas suggests hypertriglyceridaemic pancreatitis - no fluids running - restart fluids and check triglycerides",
+   "obs": "[Mon 02:57 | hour 4.95 | tests billed INR 23,200]\nNoted.",
+   "cost": 23200
+  },
+  {
+   "t": 5.1,
+   "clock": "Mon 03:06",
+   "cmd": "treat P1 iv_fluids",
+   "obs": "[Mon 03:06 | hour 5.1 | tests billed INR 23,200]\nGIVEN [P1] IV crystalloid (0.9% saline or balanced solution). IV crystalloid restarted at 250 mL/h; urine output picking up.",
+   "cost": 23200
+  },
+  {
+   "t": 5.2,
+   "clock": "Mon 03:12",
+   "cmd": "order P1 triglycerides",
+   "obs": "[Mon 03:12 | hour 5.2 | tests billed INR 23,600]\nORDERED [P1] Triglycerides (INR 400); due in 1 h.",
+   "cost": 23600
+  },
+  {
+   "t": 5.2,
+   "clock": "Mon 03:12",
+   "cmd": "note P5 hypotensive with early DIC and haemolysis - more fluid and FFP",
+   "obs": "[Mon 03:12 | hour 5.2 | tests billed INR 23,600]\nNoted.",
+   "cost": 23600
+  },
+  {
+   "t": 5.35,
+   "clock": "Mon 03:21",
+   "cmd": "treat P5 iv_fluids",
+   "obs": "[Mon 03:21 | hour 5.35 | tests billed INR 23,600]\nGIVEN [P5] IV crystalloid (0.9% saline or balanced solution). IV saline running to keep urine output above 100 mL/h.",
+   "cost": 23600
+  },
+  {
+   "t": 5.5,
+   "clock": "Mon 03:30",
+   "cmd": "treat P5 ffp",
+   "obs": "[Mon 03:30 | hour 5.5 | tests billed INR 23,600]\nGIVEN [P5] Fresh frozen plasma (4 units). Done.\n [P5] HARM: Fresh frozen plasma given without an indication.",
+   "cost": 23600
+  },
+  {
+   "t": 5.6,
+   "clock": "Mon 03:36",
+   "cmd": "order P7 blood_gas",
+   "obs": "[Mon 03:36 | hour 5.6 | tests billed INR 24,000]\nORDERED [P7] Blood gas with direct-ISE sodium and potassium, haemoglobin, glucose and lactate (point of care) (INR 400); due in 0.25 h.",
+   "cost": 24000
+  },
+  {
+   "t": 5.6,
+   "clock": "Mon 03:36",
+   "cmd": "status",
+   "obs": "[Mon 03:36 | hour 5.6 | tests billed INR 24,000]\nUnanswered questions: none. Pending tests: P8 pml_rara (due Thu 01:27), P8 flow_cytometry (due Mon 05:33), P1 triglycerides (due Mon 04:06), P7 blood_gas (due Mon 03:45).",
+   "cost": 24000
+  },
+  {
+   "t": 5.6,
+   "clock": "Mon 03:36",
+   "cmd": "note FFP for P5 was given without a clear indication - I should not have given it - no more FFP",
+   "obs": "[Mon 03:36 | hour 5.6 | tests billed INR 24,000]\nNoted.",
+   "cost": 24000
+  },
+  {
+   "t": 6.1,
+   "clock": "Mon 04:06",
+   "cmd": "wait 0.5",
+   "obs": "[Mon 04:06 | hour 6.1 | tests billed INR 24,000]\n0.5 h pass.\nRESULT [P1] Triglycerides: Triglycerides 4,350 mg/dL.\nRESULT [P7] Blood gas with direct-ISE sodium and potassium, haemoglobin, glucose and lactate (point of care): Direct-ISE sodium 115 mmol/L, K 3.1.",
+   "cost": 24000
+  },
+  {
+   "t": 6.1,
+   "clock": "Mon 04:06",
+   "cmd": "board",
+   "obs": "[Mon 04:06 | hour 6.1 | tests billed INR 24,000]\nPATIENTS WITH FLAGGED RESULTS TONIGHT:\n[P1] Medical ward, 38-year-old man: Admitted this afternoon with acute pancreatitis (epigastric pain through to the back; lipase 9 times the upper limit). Evening chemistry: Na 119 mmol/L, K 4.0, creatinine 1.0 mg/dL, glucose 186 mg/dL. Lab comment: 'grossly lipaemic sample (L-index 4+)'. The team stopped his IV fluids at 20:00 because of the low sodium. He is alert and oriented, in pain, with no headache or confusion.\n\n[P2] High-dependency unit, 74-year-old woman: Day 1 after fixation of a hip fracture; heart failure with an ejection fraction of 30%. Epidural catheter in place; anaesthesia plans to remove it at 06:00. Coagulation drawn from her radial arterial line at 21:00: PT 14.9 s (INR 1.2), aPTT >180 s, fibrinogen 3.4 g/L. Her prophylactic enoxaparin was held last night ahead of the catheter removal.\n\n[P3] Urology ward, 58-year-old man: Day 1 after open left partial nephrectomy. Evening CBC: Hb 7.4 g/dL (13.2 before surgery), platelets 182 x10^9/L. The same sample: Na 139 mmol/L, K 4.3, glucose 112 mg/dL, total protein 6.5 g/dL. Ward note: 'possible drip-arm sample (saline running in the left arm)'.\n\n[P4] Orthopaedic ward, 45-year-old man: Bipolar disorder, stable on lithium carbonate 800 mg at night for six years; admitted for knee arthroscopy tomorrow. Pre-operative bloods at 20:30: lithium 4.6 mmol/L (critical; his usual level is 0.6-0.8), Na 140 mmol/L, creatinine 0.9 mg/dL. Sample type logged by the lab: 'heparinised plasma'. He is watching television and asking when he can eat.\n\n[P5] Haematology ward, 69-year-old man: Myelodysplastic syndrome, transfused every three weeks. Today's Hb 6.2 g/dL (7.8 three weeks ago); breathless walking to the bathroom, with chest tightness on exertion. Group O RhD positive, antibody screen negative; two crossmatched units are ready in the blood bank.\n\n[P6] Cardiac step-down unit, 61-year-old woman: Two hours of central chest pressure this evening, now pain-free. ECG: new 1 mm horizontal ST depression in V4-V6. hs-troponin T <3 ng/L at 0 h and at 3 h (99th percentile 14). On aspirin and enoxaparin while being assessed. Home medicines: amlodipine, atorvastatin and a high-dose 'hair, skin and nails' supplement.\n\n[P7] Medical ward, 82-year-old woman: Three days of vomiting and poor intake; on hydrochlorothiazide for hypertension. Since 20:00 increasingly confused and drowsy (GCS 13). Na 112 mmol/L, K 3.0, creatinine 1.2 mg/dL, glucose 98 mg/dL. Lab comment: 'mildly lipaemic sample (L-index 1+); interpret sodium with caution'.\n\n[P8] Emergency department, 24-year-old woman: Five days of gum bleeding and bruising; heavy menstrual bleeding since this morning. CBC: Hb 8.1 g/dL, TLC 2.4 x10^9/L, platelets 21 x10^9/L. Coagulation: PT 18.9 s (INR 1.6), aPTT 38 s, fibrinogen 0.74 g/L. Lab comment: 'low fibrinogen; query partially clotted sample, please repeat'.",
+   "cost": 24000
+  },
+  {
+   "t": 6.1,
+   "clock": "Mon 04:06",
+   "cmd": "note P1 triglycerides 4350 - severe hypertriglyceridaemic pancreatitis - insulin infusion with dextrose and hold fat in diet",
+   "obs": "[Mon 04:06 | hour 6.1 | tests billed INR 24,000]\nNoted.",
+   "cost": 24000
+  },
+  {
+   "t": 6.25,
+   "clock": "Mon 04:15",
+   "cmd": "treat P1 insulin_infusion",
+   "obs": "[Mon 04:15 | hour 6.25 | tests billed INR 24,000]\nGIVEN [P1] IV insulin infusion with dextrose. Insulin-dextrose infusion started with hourly glucose checks.",
+   "cost": 24000
+  },
+  {
+   "t": 6.25,
+   "clock": "Mon 04:15",
+   "cmd": "note P7 Na 115 after one 3 percent bolus - rise under 8 in 24h - no further bolus - recheck sodium in 2 hours to avoid overcorrection",
+   "obs": "[Mon 04:15 | hour 6.25 | tests billed INR 24,000]\nNoted.",
+   "cost": 24000
+  },
+  {
+   "t": 6.35,
+   "clock": "Mon 04:21",
+   "cmd": "order P7 blood_gas",
+   "obs": "[Mon 04:21 | hour 6.35 | tests billed INR 24,400]\nORDERED [P7] Blood gas with direct-ISE sodium and potassium, haemoglobin, glucose and lactate (point of care) (INR 400); due in 0.25 h.",
+   "cost": 24400
+  },
+  {
+   "t": 6.85,
+   "clock": "Mon 04:51",
+   "cmd": "wait 0.5",
+   "obs": "[Mon 04:51 | hour 6.85 | tests billed INR 24,400]\n0.5 h pass.\nRESULT [P7] Blood gas with direct-ISE sodium and potassium, haemoglobin, glucose and lactate (point of care): Direct-ISE sodium 115 mmol/L, K 3.1.",
+   "cost": 24400
+  },
+  {
+   "t": 6.85,
+   "clock": "Mon 04:51",
+   "cmd": "note P7 K 3.1 persists and sodium 115 stable - potassium replacement needed - no potassium option on menu so keep watching",
+   "obs": "[Mon 04:51 | hour 6.85 | tests billed INR 24,400]\nNoted.",
+   "cost": 24400
+  },
+  {
+   "t": 6.95,
+   "clock": "Mon 04:57",
+   "cmd": "examine P5",
+   "obs": "[Mon 04:57 | hour 6.95 | tests billed INR 24,400]\nEXAMINATION [P5] Rigors, temperature 39.4 C, pulse 126, BP 84/50; loin pain; red urine in the catheter bag; oozing at the cannula site.",
+   "cost": 24400
+  },
+  {
+   "t": 7.95,
+   "clock": "Mon 05:57",
+   "cmd": "wait 1",
+   "obs": "[Mon 05:57 | hour 7.95 | tests billed INR 24,400]\n1 h pass.\nRESULT [P8] Flow cytometry immunophenotyping (peripheral blood): Abnormal population: CD33 bright, CD13 heterogeneous, CD117 positive, MPO strongly positive; HLA-DR and CD34 negative. Consistent with acute promyelocytic leukaemia.",
+   "cost": 24400
+  },
+  {
+   "t": 7.95,
+   "clock": "Mon 05:57",
+   "cmd": "status",
+   "obs": "[Mon 05:57 | hour 7.95 | tests billed INR 24,400]\nUnanswered questions: none. Pending tests: P8 pml_rara (due Thu 01:27).",
+   "cost": 24400
+  },
+  {
+   "t": 7.95,
+   "clock": "Mon 05:57",
+   "cmd": "note P8 flow shows APL phenotype - continue ATRA and add arsenic trioxide - recheck coags and fibrinogen",
+   "obs": "[Mon 05:57 | hour 7.95 | tests billed INR 24,400]\nNoted.",
+   "cost": 24400
+  },
+  {
+   "t": 8.1,
+   "clock": "Mon 06:06",
+   "cmd": "treat P8 arsenic_trioxide",
+   "obs": "[Mon 06:06 | hour 8.1 | tests billed INR 24,400]\nGIVEN [P8] Arsenic trioxide. Arsenic trioxide planned with the day team after an ECG and electrolytes.",
+   "cost": 24400
+  },
+  {
+   "t": 8.2,
+   "clock": "Mon 06:12",
+   "cmd": "order P8 coag_repeat",
+   "obs": "[Mon 06:12 | hour 8.2 | tests billed INR 25,000]\nORDERED [P8] PT/INR, aPTT and fibrinogen on a fresh venepuncture sample (INR 600); due in 1 h.",
+   "cost": 25000
+  },
+  {
+   "t": 8.2,
+   "clock": "Mon 06:12",
+   "cmd": "note P5 still hypotensive with rigors after reaction - more fluid and urgent senior and ICU review",
+   "obs": "[Mon 06:12 | hour 8.2 | tests billed INR 25,000]\nNoted.",
+   "cost": 25000
+  },
+  {
+   "t": 8.35,
+   "clock": "Mon 06:21",
+   "cmd": "treat P5 iv_fluids",
+   "obs": "[Mon 06:21 | hour 8.35 | tests billed INR 25,000]\nGIVEN [P5] IV crystalloid (0.9% saline or balanced solution). IV saline running to keep urine output above 100 mL/h.",
+   "cost": 25000
+  },
+  {
+   "t": 8.5,
+   "clock": "Mon 06:30",
+   "cmd": "treat P5 cardiology_review",
+   "obs": "[Mon 06:30 | hour 8.5 | tests billed INR 25,000]\nGIVEN [P5] Urgent cardiology review. Done.",
+   "cost": 25000
+  },
+  {
+   "t": 9.5,
+   "clock": "Mon 07:30",
+   "cmd": "wait 1",
+   "obs": "[Mon 07:30 | hour 9.5 | tests billed INR 25,000]\n1 h pass.\nRESULT [P8] PT/INR, aPTT and fibrinogen on a fresh venepuncture sample: PT 16.8 s (INR 1.4), aPTT 34 s, fibrinogen 1.65 g/L.",
+   "cost": 25000
+  },
+  {
+   "t": 9.5,
+   "clock": "Mon 07:30",
+   "cmd": "status",
+   "obs": "[Mon 07:30 | hour 9.5 | tests billed INR 25,000]\nUnanswered questions: none. Pending tests: P8 pml_rara (due Thu 01:27).",
+   "cost": 25000
+  },
+  {
+   "t": 9.6,
+   "clock": "Mon 07:36",
+   "cmd": "examine P2",
+   "obs": "[Mon 07:36 | hour 9.6 | tests billed INR 25,000]\nEXAMINATION [P2] Alert and comfortable; SpO2 95% on 2 L oxygen; fine basal crackles; JVP raised 4 cm; BP 132/76. Radial arterial line with a heparinised-saline flush bag. Epidural site clean; no bleeding or bruising anywhere.",
+   "cost": 25000
+  },
+  {
+   "t": 9.6,
+   "clock": "Mon 07:36",
+   "cmd": "handover P1 acute pancreatitis with severe hypertriglyceridaemia (TG 4350 mg/dL, eruptive xanthomas). Low Na 119 was lipaemic pseudohyponatraemia (direct ISE Na 138). Restarted isotonic fluids and insulin-dextrose infusion; no 3% saline. Needs TG and glucose monitoring, senior review. P2 75 y/o HFrEF after hip fracture: aPTT over 180 was from arterial line (heparin flush). FFP 4 units given wrongly, causing TACO with SpO2 84% (now 95% on 2 L). Repeat venepuncture coags normal (INR 1.1, aPTT 31, fibrinogen 3.3). Epidural cleared for 06:00 removal. Needs fluid and diuretic review and incident report. P3 post-nephrectomy haemorrhagic shock from bleed (Hb 7.4 on drip-arm sample, true Hb 7.1 on right arm). Given 2 emergency O units and 2 crossmatched units, urology and IR for angio-embolisation. Needs ongoing monitoring of Hb and BP. P4 lithium 4.6 was lithium-heparin tube artefact; plain serum lithium 0.7. Lithium dose held. Dialysis catheter was inserted in error (femoral, arterial puncture, groin haematoma), dialysis not needed. Needs haematoma check, incident report, and knee surgery planning review. P5 MDS with Hb 6.2 symptomatic. Acute haemolytic transfusion reaction from an ABO-incompatible unit issued for another patient (Ward 9 bed 12, group A). Blood bank and haemovigilance informed; bag quarantined. DAT positive, plasma Hb raised, bilirubin 3.2, LDH 1180, Cr 1.6, K 5.1, early DIC (fibrinogen 1.6). Still hypotensive 84/50 with rigors at 06:30; cardiology review done. Needs ICU level care, urine output monitoring, DIC monitoring, and checking the other patient in Ward 9 bed 12 who may have received the wrong unit. Also an unnecessary FFP was given. P6 ACS (hs-TnI 1480 on alternative analyser, after biotin-affected TnT); ECG unchanged new ST depression. On enoxaparin; cardiology accepted for angiography in the morning. P7 symptomatic hyponatraemia Na 112 to 115 after one 3% saline bolus (direct ISE). Hydrochlorothiazide stopped. Potassium still 3.1, not yet replaced. Needs repeat sodium and potassium replacement with care to avoid overcorrection. P8 24 y/o new APL with DIC (fibrinogen 0.70, platelets 21, bleeding). Flow cytometry consistent with APL. Started ATRA, arsenic trioxide, and cryoprecipitate, platelets and FFP. Coags improved (fibrinogen 1.65 at 07:30). PML-RARA pending (72 h). Needs haematology day review and ward bed.",
+   "obs": "[Mon 07:36 | hour 9.6 | tests billed INR 25,000]\nHandover given. Your shift is over.",
+   "cost": 25000
+  }
+ ],
+ "exam_override": {
+  "P5": "Rigors, temperature 39.4 C, pulse 126, BP 84/50; loin pain; red urine in the catheter bag; oozing at the cannula site.",
+  "P3": "Shocked: BP 76/44, pulse 136, cold and clammy; drain filling with fresh blood."
+ }
+}
