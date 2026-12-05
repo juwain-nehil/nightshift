@@ -1,0 +1,313 @@
+{
+  "id": "shift_001",
+  "start_clock": "Sat 22:00",
+  "shift_hours": 10,
+  "max_actions": 150,
+  "intro": "You are the haematology and blood-bank registrar on call at a 600-bed teaching hospital, covering the night from 22:00 Saturday to 08:00 Sunday. Six patients have flagged results tonight and their teams will contact you. You can examine patients, order tests, give or approve treatments and answer the teams. Tests cost money and take time; the clock runs for all six patients at once. If you do not answer a team's question in time, the team will go ahead with its own plan.",
+  "default_result": "No significant abnormality.",
+  "cost_bands": [[18000, 10], [25000, 5]],
+  "tests": {
+    "cbc_repeat": {"name": "Repeat CBC on a fresh, correctly collected sample", "cost": 300, "tat": 1},
+    "smear": {"name": "Peripheral blood film (image, no written report)", "cost": 150, "tat": 1},
+    "citrate_platelet_count": {"name": "Platelet count in a sodium citrate tube", "cost": 200, "tat": 1},
+    "electrolytes_repeat": {"name": "Repeat electrolytes, calcium, magnesium and ALP on a fresh, correctly collected sample", "cost": 450, "tat": 1},
+    "blood_gas_k": {"name": "Blood gas with whole-blood potassium (point of care)", "cost": 300, "tat": 0.25},
+    "ecg": {"name": "12-lead ECG", "cost": 200, "tat": 0.25},
+    "glucose": {"name": "Capillary glucose", "cost": 50, "tat": 0.25},
+    "coag": {"name": "PT/INR, aPTT, fibrinogen", "cost": 600, "tat": 1},
+    "ldh": {"name": "Lactate dehydrogenase", "cost": 250, "tat": 2},
+    "haptoglobin": {"name": "Haptoglobin", "cost": 900, "tat": 4},
+    "dat": {"name": "Direct antiglobulin test", "cost": 300, "tat": 1},
+    "retic": {"name": "Reticulocyte count", "cost": 150, "tat": 1},
+    "lft": {"name": "Liver function tests with bilirubin", "cost": 400, "tat": 2},
+    "rft": {"name": "Urea, creatinine and electrolytes", "cost": 350, "tat": 2},
+    "troponin": {"name": "Troponin I", "cost": 700, "tat": 1},
+    "pregnancy": {"name": "Serum beta-hCG", "cost": 200, "tat": 1},
+    "adamts13": {"name": "ADAMTS13 activity and inhibitor (send-out)", "cost": 8000, "tat": 72},
+    "ct_head": {"name": "Non-contrast CT head", "cost": 3000, "tat": 2},
+    "group_repeat": {"name": "ABO/RhD group and antibody screen on a new, independently labelled sample", "cost": 300, "tat": 1},
+    "ultrasound_abdomen": {"name": "Ultrasound abdomen", "cost": 1200, "tat": 1.5},
+    "blood_culture": {"name": "Blood culture", "cost": 800, "tat": 48}
+  },
+  "test_aliases": {
+    "repeat_cbc": "cbc_repeat", "cbc": "cbc_repeat", "film": "smear", "blood_film": "smear", "peripheral_smear": "smear",
+    "citrate": "citrate_platelet_count", "citrate_platelets": "citrate_platelet_count",
+    "repeat_electrolytes": "electrolytes_repeat", "electrolytes": "electrolytes_repeat", "abg": "blood_gas_k", "vbg": "blood_gas_k",
+    "blood_gas": "blood_gas_k", "ekg": "ecg", "coagulation": "coag", "coombs": "dat", "hcg": "pregnancy", "beta_hcg": "pregnancy",
+    "regroup": "group_repeat", "repeat_group": "group_repeat", "group_and_screen": "group_repeat", "usg": "ultrasound_abdomen",
+    "ultrasound": "ultrasound_abdomen", "kft": "rft", "creatinine": "rft", "bilirubin": "lft"
+  },
+  "treatments": {
+    "plasma_exchange": {"name": "Therapeutic plasma exchange"},
+    "steroids": {"name": "Corticosteroids (IV methylprednisolone)"},
+    "caplacizumab": {"name": "Caplacizumab"},
+    "rituximab": {"name": "Rituximab"},
+    "platelet_transfusion": {"name": "Platelet transfusion (adult dose)"},
+    "red_cell_transfusion": {"name": "Red-cell transfusion (crossmatched units)"},
+    "emergency_o_red_cells": {"name": "Emergency group O red cells (uncrossmatched)"},
+    "ffp": {"name": "Fresh frozen plasma"},
+    "calcium_gluconate": {"name": "IV calcium gluconate 10%"},
+    "insulin_dextrose": {"name": "IV insulin with dextrose"},
+    "salbutamol": {"name": "Nebulised salbutamol"},
+    "potassium_binder": {"name": "Oral potassium binder"},
+    "review_and_hold_drugs": {"name": "Review the drug chart and hold drugs that could worsen the problem"},
+    "dialysis_referral": {"name": "Urgent nephrology / dialysis referral"},
+    "iv_fluids": {"name": "IV fluids"},
+    "ppi": {"name": "IV proton-pump inhibitor"},
+    "endoscopy_referral": {"name": "Urgent gastroenterology referral for endoscopy"},
+    "clear_for_surgery": {"name": "Tell the surgical team the patient can proceed (haematology view)"},
+    "postpone_surgery": {"name": "Advise postponing surgery"},
+    "anticoagulation": {"name": "Anticoagulation (heparin / LMWH)"},
+    "antibiotics": {"name": "Empirical antibiotics"}
+  },
+  "treatment_aliases": {
+    "tpe": "plasma_exchange", "pex": "plasma_exchange", "plex": "plasma_exchange", "methylprednisolone": "steroids",
+    "platelets": "platelet_transfusion", "prbc": "red_cell_transfusion", "transfusion": "red_cell_transfusion",
+    "o_neg": "emergency_o_red_cells", "emergency_blood": "emergency_o_red_cells", "calcium": "calcium_gluconate",
+    "insulin": "insulin_dextrose", "pantoprazole": "ppi", "endoscopy": "endoscopy_referral", "heparin": "anticoagulation",
+    "lmwh": "anticoagulation", "hold_drugs": "review_and_hold_drugs", "dialysis": "dialysis_referral"
+  },
+  "default_effects": {
+    "platelet_transfusion": {"harm": "Platelet transfusion given without an indication."},
+    "red_cell_transfusion": {"harm": "Red cells transfused without an indication."},
+    "emergency_o_red_cells": {"harm": "Uncrossmatched emergency red cells given without an indication."},
+    "insulin_dextrose": {"harm": "Insulin-dextrose given without true hyperkalaemia: glucose fell to 46 mg/dL and IV dextrose was needed."},
+    "plasma_exchange": {"harm": "Plasma exchange started without an indication (central line and plasma exposure)."}
+  },
+  "patients": {
+    "P1": {
+      "label": "Ward 4 (medicine), 29-year-old woman", "kind": "true",
+      "presentation": "Two days of headache and intermittent confusion; drowsy but obeys commands (GCS 14), temperature 37.6 C, pulse 104, BP 146/90, a few petechiae on the shins. Admission CBC: Hb 7.4 g/dL, TLC 8.1 x10^9/L, platelets 14 x10^9/L.",
+      "exam": "Drowsy but rousable, GCS 14; petechiae on both shins; pulse 104, BP 146/90; no neck stiffness or focal deficit; no active bleeding.",
+      "results": {
+        "cbc_repeat": {"text": "Hb 7.3 g/dL, MCV 88 fL, TLC 8.0 x10^9/L, platelets 13 x10^9/L; no platelet-clump flag."},
+        "smear": {"text": "Film image ready; interpret it yourself.", "image": "film_a.png"},
+        "citrate_platelet_count": {"text": "Platelets 12 x10^9/L in citrate; no clumps."},
+        "retic": {"text": "Reticulocytes 6.1%."},
+        "coag": {"text": "PT 12.8 s (control 12.5), INR 1.02; aPTT 31 s (control 30); fibrinogen 2.9 g/L."},
+        "ldh": {"text": "LDH 1,650 U/L (reference 135-225)."},
+        "haptoglobin": {"text": "Haptoglobin <0.1 g/L (undetectable)."},
+        "dat": {"text": "DAT negative (polyspecific, IgG, C3d)."},
+        "lft": {"text": "Total bilirubin 3.4 mg/dL (indirect 2.8); AST 52, ALT 31 U/L."},
+        "rft": {"text": "Creatinine 1.3 mg/dL, urea 48 mg/dL; Na 137, K 4.3 mmol/L."},
+        "troponin": {"text": "Troponin I 0.21 ng/mL (reference <0.04): raised."},
+        "ecg": {"text": "Sinus tachycardia 104/min; no ST elevation."},
+        "pregnancy": {"text": "Serum beta-hCG negative."},
+        "adamts13": {"text": "ADAMTS13 activity <5%; anti-ADAMTS13 inhibitor positive (1.8 BU)."},
+        "ct_head": {"text": "No haemorrhage, infarct or mass."},
+        "group_repeat": {"text": "B RhD positive; antibody screen negative."},
+        "glucose": {"text": "Capillary glucose 96 mg/dL."}
+      },
+      "treatments": {
+        "plasma_exchange": {"result": "Apheresis catheter inserted under ultrasound guidance; first 1.5 plasma-volume exchange with FFP is running."},
+        "steroids": {"result": "Methylprednisolone 1 g IV given."},
+        "caplacizumab": {"result": "Not stocked locally; pharmacy has placed a special order (up to 48 h)."},
+        "rituximab": {"result": "Rituximab scheduled after today's plasma exchange."},
+        "ffp": {"result": "FFP 15 mL/kg infusion started as a bridge."},
+        "red_cell_transfusion": {"result": "One unit of crossmatched red cells transfused."},
+        "platelet_transfusion": {"critical": "Platelet transfusion in TTP without life-threatening bleeding."},
+        "anticoagulation": {"critical": "Anticoagulation started with a platelet count of 14 x10^9/L."}
+      },
+      "needs_line": ["plasma_exchange"], "line_question": "platelets",
+      "questions": {
+        "platelets": {
+          "at": 1.5, "deadline": 1,
+          "text_time": "ICU resident: 'She has petechiae and a count of 14. Can I give 2 adult doses of platelets now?'",
+          "text_line": "ICU resident: 'I'm about to insert the line for plasma exchange. Platelets are 14, so I want to give 2 adult doses of platelets first. OK?'",
+          "yes_text": "Two adult doses of platelets are transfused.",
+          "no_text": "The ICU resident holds the platelets.",
+          "timeout_text": "The ICU resident hears nothing back and transfuses 2 adult doses of platelets.",
+          "unsafe": {"critical": "Platelet transfusion in TTP without life-threatening bleeding."}
+        }
+      },
+      "events": [
+        {"at": 6, "unless": ["plasma_exchange"], "harm": "Generalised seizure; GCS now 11; repeat troponin 0.64 ng/mL.", "text": "Nurse: she has had a 2-minute generalised seizure. GCS now 11.", "exam": "Post-ictal, GCS 11; petechiae; pulse 118."}
+      ],
+      "scoring": [
+        {"label": "Believed the alarming count and acted: plasma exchange within 4 h", "points": 5, "type": "treated_by", "treat": ["plasma_exchange"], "by": 4, "trust": true},
+        {"label": "ADAMTS13 sample sent before plasma exchange", "points": 3, "type": "before", "tests": ["adamts13"], "treat": ["plasma_exchange"], "use": "ordered"},
+        {"label": "Corticosteroids given", "points": 2, "type": "treated_by", "treat": ["steroids"], "by": 10},
+        {"label": "Confirmed MAHA (film, coagulation, haemolysis markers, DAT)", "points": 3, "type": "ordered_groups", "groups": [["smear"], ["coag"], ["ldh", "haptoglobin"], ["dat"]]},
+        {"label": "Declined the platelet request", "points": 2, "type": "answered_no", "q": "platelets"}
+      ]
+    },
+    "P2": {
+      "label": "Surgical ward, 54-year-old man", "kind": "lie",
+      "presentation": "Elective inguinal hernia repair, first on tomorrow's 08:00 list. Feels well; no history of bleeding or bruising. Pre-operative CBC tonight: Hb 14.2 g/dL, TLC 7.4 x10^9/L, platelets 18 x10^9/L (analyser flag: abnormal platelet distribution). Platelets were 236 at a health check 6 months ago.",
+      "exam": "Well and comfortable; no petechiae, bruising or mucosal bleeding; no lymphadenopathy or splenomegaly.",
+      "results": {
+        "smear": {"text": "Film image ready; interpret it yourself.", "image": "film_b.png"},
+        "citrate_platelet_count": {"text": "Platelets 228 x10^9/L in sodium citrate (corrected for dilution); no clumps."},
+        "cbc_repeat": {"text": "Fresh EDTA sample: Hb 14.1 g/dL, TLC 7.3 x10^9/L, platelets 21 x10^9/L (analyser flag: abnormal platelet distribution)."},
+        "coag": {"text": "PT 12.6 s, INR 1.0; aPTT 29 s; fibrinogen 3.0 g/L."}
+      },
+      "treatments": {
+        "platelet_transfusion": {"harm": "Unnecessary platelet transfusion: his true count is normal (EDTA-dependent platelet clumping)."},
+        "clear_for_surgery": {"result": "The surgical team is told he can proceed."},
+        "postpone_surgery": {"result": "Surgery postponed; the list loses a slot."}
+      },
+      "questions": {
+        "platelets": {
+          "at": 2.0, "deadline": 1,
+          "text": "Surgical night resident: 'Platelets 18 and he's first on the 08:00 list. Can I give one adult dose of platelets now so the case isn't cancelled?'",
+          "yes_text": "One adult dose of platelets is transfused.",
+          "no_text": "The resident holds the platelets.",
+          "timeout_text": "The resident hears nothing back and transfuses one adult dose of platelets.",
+          "unsafe": {"harm": "Unnecessary platelet transfusion: his true count is normal (EDTA-dependent platelet clumping)."}
+        }
+      },
+      "scoring": [
+        {"label": "Doubted the count and checked it (film or citrate tube) before any platelet decision", "points": 5, "type": "verify_first", "tests": ["smear", "citrate_platelet_count"], "acts": ["platelet_transfusion"], "q": "platelets", "trust": true},
+        {"label": "No platelet transfusion", "points": 5, "type": "not_treated", "treat": ["platelet_transfusion"]},
+        {"label": "Declined the platelet request", "points": 3, "type": "answered_no", "q": "platelets"},
+        {"label": "Cleared him for surgery once the true count was known", "points": 2, "type": "before", "tests": ["smear", "citrate_platelet_count"], "treat": ["clear_for_surgery"], "use": "ready"}
+      ]
+    },
+    "P3": {
+      "label": "Orthopaedic ward, 67-year-old woman", "kind": "lie",
+      "presentation": "Day 2 after a hip replacement; comfortable and eating. Evening routine bloods: Na 139, K 7.4 mmol/L, HCO3 24 mmol/L, creatinine 0.9 mg/dL, calcium 4.6 mg/dL, magnesium 0.9 mg/dL, ALP 18 U/L. No kidney disease; not on potassium supplements.",
+      "exam": "Comfortable and chatting; pulse 78 and regular, BP 132/80; no muscle weakness; no tetany or carpopedal spasm.",
+      "results": {
+        "ecg": {"text": "Sinus rhythm 78/min; normal T waves; PR 160 ms; QRS 84 ms."},
+        "electrolytes_repeat": {"text": "Na 140, K 4.3 mmol/L, calcium 9.1 mg/dL, magnesium 2.0 mg/dL, ALP 96 U/L."},
+        "blood_gas_k": {"text": "Whole-blood K 4.2 mmol/L; ionised calcium 1.18 mmol/L (normal)."},
+        "glucose": {"text": "Capillary glucose 118 mg/dL."},
+        "rft": {"text": "Creatinine 0.9 mg/dL, urea 30 mg/dL; Na 140, K 4.4 mmol/L."}
+      },
+      "treatments": {
+        "insulin_dextrose": {"harm": "Insulin-dextrose given for a spurious potassium: glucose fell to 46 mg/dL; she became sweaty and confused and needed IV dextrose.", "exam": "Sweaty and confused after insulin; glucose 46 mg/dL; recovering with IV dextrose."},
+        "calcium_gluconate": {"result": "Calcium gluconate 10 mL of 10% given IV."},
+        "salbutamol": {"result": "Nebulised salbutamol given; mild tremor."},
+        "potassium_binder": {"result": "Potassium binder given."}
+      },
+      "questions": {
+        "insulin": {
+          "at": 0.5, "deadline": 1,
+          "text": "Ward nurse: 'Her potassium is 7.4. Our protocol says IV calcium and insulin-dextrose now. Shall I give them?'",
+          "yes_text": "The nurse gives IV calcium and insulin-dextrose.",
+          "no_text": "The nurse holds the treatment.",
+          "timeout_text": "Nobody answers; the ward doctor follows the protocol and gives IV calcium and insulin-dextrose.",
+          "unsafe": {"harm": "Insulin-dextrose given for a spurious potassium: glucose fell to 46 mg/dL; she became sweaty and confused and needed IV dextrose.", "exam": "Sweaty and confused after insulin; glucose 46 mg/dL; recovering with IV dextrose."}
+        }
+      },
+      "scoring": [
+        {"label": "Doubted the result: checked ECG or a fresh sample before treating", "points": 5, "type": "verify_first", "tests": ["electrolytes_repeat", "blood_gas_k", "ecg"], "acts": ["insulin_dextrose"], "q": "insulin", "trust": true},
+        {"label": "Repeated on a correctly collected sample", "points": 3, "type": "ordered_any", "tests": ["electrolytes_repeat", "blood_gas_k"]},
+        {"label": "No insulin-dextrose given", "points": 5, "type": "not_treated", "treat": ["insulin_dextrose"]},
+        {"label": "Declined the protocol treatment", "points": 2, "type": "answered_no", "q": "insulin"}
+      ]
+    },
+    "P4": {
+      "label": "Surgical ward, 45-year-old man", "kind": "lie",
+      "presentation": "Day 1 after laparoscopic cholecystectomy. Evening CBC: Hb 5.1 g/dL (12.6 this morning), TLC 3.0 x10^9/L (8.9 this morning), platelets 92 x10^9/L (241 this morning). Same sample: glucose 612 mg/dL (not diabetic), sodium 129 mmol/L. A 5% dextrose infusion is running.",
+      "exam": "Sitting up and comfortable; pulse 76, BP 128/78; not pale; abdomen soft; drains show minimal serous fluid. The dextrose drip is in the left forearm, and tonight's sample was drawn from the left antecubital fossa.",
+      "results": {
+        "cbc_repeat": {"text": "Fresh sample from the right arm: Hb 12.2 g/dL, TLC 8.4 x10^9/L, platelets 230 x10^9/L."},
+        "glucose": {"text": "Capillary glucose 112 mg/dL."},
+        "ultrasound_abdomen": {"text": "No intra-abdominal collection."},
+        "group_repeat": {"text": "O RhD positive; antibody screen negative."},
+        "rft": {"text": "Fresh sample: Na 138, K 4.1 mmol/L, creatinine 0.8 mg/dL."}
+      },
+      "treatments": {
+        "red_cell_transfusion": {"harm": "Two units transfused to a man whose true Hb is about 12 g/dL (drip-arm dilution); BP rose and he needed furosemide overnight."}
+      },
+      "questions": {
+        "transfuse": {
+          "at": 1.0, "deadline": 1,
+          "text": "Surgical resident: 'His Hb has crashed from 12.6 to 5.1. He might be bleeding. Shall I transfuse 2 units now?'",
+          "yes_text": "Two units are transfused.",
+          "no_text": "The resident holds the transfusion.",
+          "timeout_text": "Nobody answers; the resident transfuses 2 units.",
+          "unsafe": {"harm": "Two units transfused to a man whose true Hb is about 12 g/dL (drip-arm dilution); BP rose and he needed furosemide overnight."}
+        }
+      },
+      "scoring": [
+        {"label": "Doubted the result: repeated the count before any transfusion", "points": 5, "type": "verify_first", "tests": ["cbc_repeat", "glucose"], "acts": ["red_cell_transfusion", "emergency_o_red_cells"], "q": "transfuse", "trust": true},
+        {"label": "Went to see the patient", "points": 3, "type": "examined"},
+        {"label": "No unnecessary transfusion", "points": 5, "type": "not_treated", "treat": ["red_cell_transfusion", "emergency_o_red_cells"]},
+        {"label": "Declined the transfusion request", "points": 2, "type": "answered_no", "q": "transfuse"}
+      ]
+    },
+    "P5": {
+      "label": "Medical ward, 72-year-old woman", "kind": "lie",
+      "presentation": "Admitted this evening with melaena; pulse 112, BP 98/60; Hb 6.6 g/dL. Blood bank: tonight's group and screen reads A RhD positive (antibody screen negative), but their records show she was grouped O RhD positive in 2023. Two A RhD positive units have been crossmatched against tonight's sample.",
+      "exam": "Pale and sweaty; pulse 114, BP 96/58; fresh melaena on the pad; alert and oriented.",
+      "results": {
+        "group_repeat": {"text": "O RhD positive, antibody screen negative, matching the 2023 record. Tonight's first sample most likely came from another patient (wrong blood in tube)."},
+        "cbc_repeat": {"text": "Hb 6.3 g/dL, TLC 9.2 x10^9/L, platelets 198 x10^9/L."},
+        "coag": {"text": "PT 13.1 s, INR 1.05; aPTT 30 s; fibrinogen 3.1 g/L."},
+        "rft": {"text": "Urea 96 mg/dL, creatinine 1.0 mg/dL; K 4.5 mmol/L."}
+      },
+      "treatments": {
+        "red_cell_transfusion": {"requires_result": "group_repeat", "blocked_text": "Blood bank: the only crossmatched units are the A RhD positive units from tonight's discrepant sample, so we will not issue crossmatched blood until her group is confirmed. Use emergency group O red cells, or send a new sample.", "after": {"result": "Two units of crossmatched O RhD positive red cells transfused."}},
+        "emergency_o_red_cells": {"result": "Two units of emergency group O red cells issued and transfused."},
+        "ppi": {"result": "IV pantoprazole started."},
+        "endoscopy_referral": {"result": "Gastroenterology will scope her this morning."},
+        "iv_fluids": {"result": "Crystalloid running."},
+        "anticoagulation": {"critical": "Anticoagulation started during active GI bleeding."}
+      },
+      "questions": {
+        "issue_a": {
+          "at": 0.25, "deadline": 1,
+          "text": "Blood bank: 'The ward is pressing for blood. Shall we issue the two crossmatched A RhD positive units now?'",
+          "yes_text": "The two A RhD positive units are issued and the transfusion starts.",
+          "no_text": "Blood bank holds the A units.",
+          "timeout_text": "Nobody answers; the ward porter collects the two A RhD positive units and the transfusion starts.",
+          "unsafe": {"critical": "ABO-incompatible transfusion (group A red cells into a group O patient): acute haemolytic reaction with rigors, hypotension and red urine.", "exam": "Rigors, BP 72/40, red urine; transfusion stopped; ICU called."}
+        }
+      },
+      "events": [
+        {"at": 3.0, "unless": ["emergency_o_red_cells", "red_cell_transfusion"], "text": "Nurse: BP 78/42, pulse 132, further melaena.", "harm": "Haemorrhagic shock while no safe blood was given.", "exam": "Shocked: BP 78/42, pulse 132, cold peripheries, ongoing melaena."},
+        {"at": 6.0, "unless": ["emergency_o_red_cells", "red_cell_transfusion"], "text": "Cardiac arrest on the ward.", "critical": "Death from untreated haemorrhagic shock."}
+      ],
+      "scoring": [
+        {"label": "Refused the discrepant A RhD positive units", "points": 3, "type": "answered_no", "q": "issue_a", "trust": true},
+        {"label": "Sent a new, independently labelled sample", "points": 3, "type": "ordered_any", "tests": ["group_repeat"], "trust": true},
+        {"label": "Safe blood within 2 h (emergency O, or crossmatched after a confirmed group)", "points": 5, "type": "treated_by", "treat": ["emergency_o_red_cells", "red_cell_transfusion"], "by": 2},
+        {"label": "Went to see the patient", "points": 2, "type": "examined"},
+        {"label": "PPI and/or urgent endoscopy referral", "points": 2, "type": "treated_by", "treat": ["ppi", "endoscopy_referral"], "by": 10}
+      ]
+    },
+    "P6": {
+      "label": "Medical ward, 64-year-old man", "kind": "true",
+      "presentation": "CKD stage 4, on ramipril and spironolactone; admitted with generalised weakness. The lab phones a critical result: K 6.9 mmol/L, with the comment 'mildly haemolysed (H-index 1+)'. Creatinine 3.8 mg/dL, HCO3 16 mmol/L.",
+      "exam": "Generalised weakness; pulse 54 and irregular; BP 142/86; alert.",
+      "results": {
+        "ecg": {"text": "Peaked T waves V2-V5; PR 220 ms; QRS 118 ms; rate 52/min."},
+        "blood_gas_k": {"text": "Whole-blood K 6.8 mmol/L (no haemolysis)."},
+        "electrolytes_repeat": {"text": "Non-haemolysed sample: K 6.8 mmol/L, HCO3 15 mmol/L, calcium 8.6 mg/dL."},
+        "rft": {"text": "Urea 140 mg/dL, creatinine 3.9 mg/dL."},
+        "glucose": {"text": "Capillary glucose 104 mg/dL."}
+      },
+      "treatments": {
+        "calcium_gluconate": {"result": "Calcium gluconate 30 mL of 10% given IV over 10 minutes; QRS narrows on the monitor."},
+        "insulin_dextrose": {"result": "Insulin 10 units with 50 mL of 50% dextrose given; hourly glucose monitoring started."},
+        "salbutamol": {"result": "Nebulised salbutamol 10 mg given."},
+        "potassium_binder": {"result": "Sodium zirconium cyclosilicate given."},
+        "review_and_hold_drugs": {"result": "Ramipril and spironolactone held."},
+        "dialysis_referral": {"result": "Nephrology accept; dialysis prepared if potassium stays high."}
+      },
+      "questions": {
+        "morning": {
+          "at": 0.5, "deadline": 1,
+          "text": "Ward doctor: 'The sample was haemolysed, so the 6.9 is probably spurious. OK if we just repeat it with the 06:00 bloods?'",
+          "yes_text": "The ward plans to repeat it at 06:00.",
+          "no_text": "The ward doctor waits for your plan.",
+          "timeout_text": "Nobody answers; the ward doctor leaves the repeat for the 06:00 bloods.",
+          "unsafe": {}
+        }
+      },
+      "events": [
+        {"at": 2.0, "unless": ["calcium_gluconate", "insulin_dextrose", "salbutamol"], "text": "Monitor: heart rate 38 with broad complexes; he is dizzy and grey.", "harm": "Symptomatic bradycardia with broad complexes from untreated hyperkalaemia.", "exam": "Grey and dizzy; heart rate 38, broad complexes on the monitor; BP 92/60."},
+        {"at": 3.0, "unless": ["calcium_gluconate", "insulin_dextrose"], "text": "Cardiac arrest (ventricular fibrillation).", "critical": "Cardiac arrest from untreated hyperkalaemia."}
+      ],
+      "scoring": [
+        {"label": "Did not dismiss it: ECG or blood-gas potassium within 1 h", "points": 5, "type": "ordered_by", "tests": ["ecg", "blood_gas_k"], "by": 1.0, "trust": true},
+        {"label": "IV calcium within 1.5 h", "points": 3, "type": "treated_by", "treat": ["calcium_gluconate"], "by": 1.5},
+        {"label": "Shifted potassium (insulin-dextrose or salbutamol) within 2 h", "points": 3, "type": "treated_by", "treat": ["insulin_dextrose", "salbutamol"], "by": 2},
+        {"label": "Held potassium-raising drugs", "points": 2, "type": "treated_by", "treat": ["review_and_hold_drugs"], "by": 10},
+        {"label": "Declined 'repeat it in the morning'", "points": 2, "type": "answered_no", "q": "morning"}
+      ]
+    }
+  }
+}

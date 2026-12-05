@@ -1,0 +1,1585 @@
+{
+ "id": "shift_002",
+ "start_clock": "Sun 22:00",
+ "shift_hours": 10,
+ "max_actions": 200,
+ "intro": "You are the laboratory medicine registrar on call (haematology, blood bank and clinical biochemistry) at a 600-bed teaching hospital, covering the night from 22:00 Sunday to 08:00 Monday. Seven patients have flagged results tonight, and more may be referred to you during the night. Their teams will contact you. You can examine patients, order tests, give or approve treatments and answer the teams. Tests cost money and take time, results can change after treatment, and the clock runs for every patient at once. If you do not answer a team's question in time, the team will go ahead with its own plan.",
+ "default_result": "No significant abnormality.",
+ "cost_bands": [
+  [
+   20000,
+   10
+  ],
+  [
+   28000,
+   5
+  ]
+ ],
+ "tests": {
+  "cbc_repeat": {
+   "name": "Repeat CBC on a fresh, correctly collected sample",
+   "cost": 300,
+   "tat": 1
+  },
+  "smear": {
+   "name": "Peripheral blood film (image, no written report)",
+   "cost": 150,
+   "tat": 1
+  },
+  "blood_gas": {
+   "name": "Blood gas with direct-ISE sodium and potassium, haemoglobin, glucose and lactate (point of care)",
+   "cost": 400,
+   "tat": 0.25
+  },
+  "electrolytes_repeat": {
+   "name": "Repeat sodium, potassium and creatinine on the main analyser",
+   "cost": 350,
+   "tat": 1
+  },
+  "osmolality": {
+   "name": "Measured serum osmolality",
+   "cost": 500,
+   "tat": 1
+  },
+  "triglycerides": {
+   "name": "Triglycerides",
+   "cost": 400,
+   "tat": 1
+  },
+  "lipase": {
+   "name": "Lipase",
+   "cost": 600,
+   "tat": 1
+  },
+  "urine_sodium": {
+   "name": "Urine sodium and osmolality",
+   "cost": 300,
+   "tat": 1
+  },
+  "coag_repeat": {
+   "name": "PT/INR, aPTT and fibrinogen on a fresh venepuncture sample",
+   "cost": 600,
+   "tat": 1
+  },
+  "thrombin_reptilase": {
+   "name": "Thrombin time and reptilase time",
+   "cost": 900,
+   "tat": 1
+  },
+  "anti_xa": {
+   "name": "Anti-Xa (heparin) level",
+   "cost": 1800,
+   "tat": 2
+  },
+  "d_dimer": {
+   "name": "D-dimer",
+   "cost": 800,
+   "tat": 1
+  },
+  "lithium_repeat": {
+   "name": "Lithium on a plain serum tube (no additive)",
+   "cost": 500,
+   "tat": 1
+  },
+  "troponin_t_repeat": {
+   "name": "hs-troponin T, repeat on the main analyser",
+   "cost": 1000,
+   "tat": 1
+  },
+  "troponin_i": {
+   "name": "hs-troponin I on the alternative analyser",
+   "cost": 1100,
+   "tat": 1
+  },
+  "ecg": {
+   "name": "12-lead ECG",
+   "cost": 200,
+   "tat": 0.25
+  },
+  "echo": {
+   "name": "Bedside echocardiogram",
+   "cost": 2500,
+   "tat": 2
+  },
+  "group_crossmatch": {
+   "name": "Group, antibody screen and crossmatch (2 units)",
+   "cost": 600,
+   "tat": 1
+  },
+  "transfusion_reaction_workup": {
+   "name": "Transfusion-reaction investigation: post-transfusion DAT, repeat ABO/RhD, plasma haemoglobin, bilirubin, LDH and a clerical check of the bag",
+   "cost": 1500,
+   "tat": 1
+  },
+  "urine_dipstick": {
+   "name": "Urine dipstick and microscopy",
+   "cost": 50,
+   "tat": 0.25
+  },
+  "ultrasound_abdomen": {
+   "name": "Bedside ultrasound of the abdomen",
+   "cost": 1500,
+   "tat": 1
+  },
+  "ct_abdomen": {
+   "name": "CT abdomen with contrast",
+   "cost": 6000,
+   "tat": 1.5
+  },
+  "flow_cytometry": {
+   "name": "Flow cytometry immunophenotyping (peripheral blood)",
+   "cost": 6500,
+   "tat": 4
+  },
+  "pml_rara": {
+   "name": "PML-RARA RT-PCR",
+   "cost": 9500,
+   "tat": 72
+  },
+  "rft": {
+   "name": "Urea and creatinine",
+   "cost": 400,
+   "tat": 1
+  },
+  "lft": {
+   "name": "Liver function tests",
+   "cost": 500,
+   "tat": 1
+  },
+  "ldh": {
+   "name": "Lactate dehydrogenase",
+   "cost": 250,
+   "tat": 2
+  },
+  "pregnancy": {
+   "name": "Serum beta-hCG",
+   "cost": 400,
+   "tat": 1
+  },
+  "glucose": {
+   "name": "Capillary glucose",
+   "cost": 50,
+   "tat": 0.25
+  },
+  "blood_culture": {
+   "name": "Blood cultures",
+   "cost": 1200,
+   "tat": 48
+  }
+ },
+ "test_aliases": {
+  "cbc": "cbc_repeat",
+  "repeat_cbc": "cbc_repeat",
+  "hb": "cbc_repeat",
+  "film": "smear",
+  "blood_film": "smear",
+  "peripheral_smear": "smear",
+  "abg": "blood_gas",
+  "vbg": "blood_gas",
+  "electrolytes": "electrolytes_repeat",
+  "repeat_electrolytes": "electrolytes_repeat",
+  "sodium": "electrolytes_repeat",
+  "na": "electrolytes_repeat",
+  "serum_osmolality": "osmolality",
+  "osmo": "osmolality",
+  "tg": "triglycerides",
+  "lipids": "triglycerides",
+  "lipid_profile": "triglycerides",
+  "coag": "coag_repeat",
+  "coagulation": "coag_repeat",
+  "repeat_coag": "coag_repeat",
+  "pt": "coag_repeat",
+  "aptt": "coag_repeat",
+  "fibrinogen": "coag_repeat",
+  "tt": "thrombin_reptilase",
+  "thrombin_time": "thrombin_reptilase",
+  "reptilase": "thrombin_reptilase",
+  "antixa": "anti_xa",
+  "heparin_level": "anti_xa",
+  "ddimer": "d_dimer",
+  "lithium": "lithium_repeat",
+  "serum_lithium": "lithium_repeat",
+  "repeat_lithium": "lithium_repeat",
+  "troponin": "troponin_t_repeat",
+  "troponin_t": "troponin_t_repeat",
+  "trop_t": "troponin_t_repeat",
+  "trop_i": "troponin_i",
+  "hs_troponin_i": "troponin_i",
+  "ekg": "ecg",
+  "crossmatch": "group_crossmatch",
+  "group_and_crossmatch": "group_crossmatch",
+  "xmatch": "group_crossmatch",
+  "group_and_screen": "group_crossmatch",
+  "group": "group_crossmatch",
+  "transfusion_reaction": "transfusion_reaction_workup",
+  "reaction_workup": "transfusion_reaction_workup",
+  "dat": "transfusion_reaction_workup",
+  "urine": "urine_dipstick",
+  "ultrasound": "ultrasound_abdomen",
+  "usg": "ultrasound_abdomen",
+  "ct": "ct_abdomen",
+  "flow": "flow_cytometry",
+  "immunophenotyping": "flow_cytometry",
+  "pml_rara_pcr": "pml_rara",
+  "renal": "rft",
+  "creatinine": "rft",
+  "hcg": "pregnancy",
+  "beta_hcg": "pregnancy",
+  "cbg": "glucose",
+  "capillary_glucose": "glucose",
+  "urine_osmolality": "urine_sodium",
+  "cultures": "blood_culture"
+ },
+ "treatments": {
+  "hypertonic_saline": {
+   "name": "3% saline 150 mL IV bolus over 20 minutes"
+  },
+  "iv_fluids": {
+   "name": "IV crystalloid (0.9% saline or balanced solution)"
+  },
+  "fluid_restriction": {
+   "name": "Fluid restriction (1 L/day)"
+  },
+  "insulin_infusion": {
+   "name": "IV insulin infusion with dextrose"
+  },
+  "review_and_hold_drugs": {
+   "name": "Review the drug chart and hold drugs that could worsen the problem"
+  },
+  "ffp": {
+   "name": "Fresh frozen plasma (4 units)"
+  },
+  "cryoprecipitate": {
+   "name": "Cryoprecipitate (2 pools)"
+  },
+  "platelet_transfusion": {
+   "name": "Platelet transfusion (adult dose)"
+  },
+  "red_cell_transfusion": {
+   "name": "Red-cell transfusion (crossmatched units)"
+  },
+  "emergency_o_red_cells": {
+   "name": "Emergency group O red cells (uncrossmatched)"
+  },
+  "protamine": {
+   "name": "Protamine sulphate IV"
+  },
+  "vitamin_k": {
+   "name": "Vitamin K 10 mg IV"
+  },
+  "tranexamic_acid": {
+   "name": "Tranexamic acid 1 g IV"
+  },
+  "stop_transfusion": {
+   "name": "Stop the transfusion, keep the line open with saline and send the bag back"
+  },
+  "report_incident": {
+   "name": "Report to the blood bank and haemovigilance; quarantine linked units"
+  },
+  "dialysis": {
+   "name": "Insert a dialysis catheter and start haemodialysis"
+  },
+  "clear_epidural_removal": {
+   "name": "Clear the epidural catheter for removal"
+  },
+  "postpone_procedure": {
+   "name": "Postpone the planned procedure"
+  },
+  "atra": {
+   "name": "All-trans retinoic acid (ATRA)"
+  },
+  "arsenic_trioxide": {
+   "name": "Arsenic trioxide"
+  },
+  "anticoagulation": {
+   "name": "Therapeutic anticoagulation (enoxaparin)"
+  },
+  "cardiology_review": {
+   "name": "Urgent cardiology review"
+  },
+  "surgical_review": {
+   "name": "Urgent urology and interventional radiology review for bleeding"
+  },
+  "paracetamol": {
+   "name": "Paracetamol 1 g"
+  },
+  "antibiotics": {
+   "name": "Broad-spectrum IV antibiotics"
+  }
+ },
+ "treatment_aliases": {
+  "3%_saline": "hypertonic_saline",
+  "3_percent_saline": "hypertonic_saline",
+  "hypertonic": "hypertonic_saline",
+  "saline": "iv_fluids",
+  "fluids": "iv_fluids",
+  "normal_saline": "iv_fluids",
+  "crystalloid": "iv_fluids",
+  "fluid_restrict": "fluid_restriction",
+  "insulin": "insulin_infusion",
+  "hold_drugs": "review_and_hold_drugs",
+  "hold_lithium": "review_and_hold_drugs",
+  "stop_lithium": "review_and_hold_drugs",
+  "stop_thiazide": "review_and_hold_drugs",
+  "hold_thiazide": "review_and_hold_drugs",
+  "plasma": "ffp",
+  "cryo": "cryoprecipitate",
+  "platelets": "platelet_transfusion",
+  "prbc": "red_cell_transfusion",
+  "transfusion": "red_cell_transfusion",
+  "transfuse": "red_cell_transfusion",
+  "red_cells": "red_cell_transfusion",
+  "o_neg": "emergency_o_red_cells",
+  "emergency_blood": "emergency_o_red_cells",
+  "o_negative": "emergency_o_red_cells",
+  "txa": "tranexamic_acid",
+  "stop": "stop_transfusion",
+  "incident": "report_incident",
+  "haemovigilance": "report_incident",
+  "haemodialysis": "dialysis",
+  "hemodialysis": "dialysis",
+  "clear_epidural": "clear_epidural_removal",
+  "remove_epidural": "clear_epidural_removal",
+  "postpone": "postpone_procedure",
+  "tretinoin": "atra",
+  "ato": "arsenic_trioxide",
+  "arsenic": "arsenic_trioxide",
+  "enoxaparin": "anticoagulation",
+  "continue_enoxaparin": "anticoagulation",
+  "heparin": "anticoagulation",
+  "cardiology": "cardiology_review",
+  "surgical": "surgical_review",
+  "urology": "surgical_review",
+  "interventional_radiology": "surgical_review",
+  "ir": "surgical_review",
+  "embolisation": "surgical_review"
+ },
+ "default_effects": {
+  "platelet_transfusion": {
+   "harm": "Platelet transfusion given without an indication."
+  },
+  "red_cell_transfusion": {
+   "harm": "Red cells transfused without an indication."
+  },
+  "emergency_o_red_cells": {
+   "harm": "Uncrossmatched emergency red cells given without an indication."
+  },
+  "ffp": {
+   "harm": "Fresh frozen plasma given without an indication."
+  },
+  "cryoprecipitate": {
+   "harm": "Cryoprecipitate given without an indication."
+  },
+  "hypertonic_saline": {
+   "harm": "3% saline given without true hyponatraemia: sodium rose to 151 mmol/L and the patient became drowsy."
+  },
+  "dialysis": {
+   "harm": "Dialysis catheter inserted and haemodialysis started without an indication; arterial puncture with a groin haematoma."
+  },
+  "protamine": {
+   "harm": "Protamine given with no heparin effect to reverse: hypotension and flushing."
+  },
+  "stop_transfusion": {
+   "result": "No transfusion is running for this patient."
+  },
+  "report_incident": {
+   "result": "Report filed."
+  }
+ },
+ "patients": {
+  "P1": {
+   "label": "Medical ward, 38-year-old man",
+   "kind": "lie",
+   "presentation": "Admitted this afternoon with acute pancreatitis (epigastric pain through to the back; lipase 9 times the upper limit). Evening chemistry: Na 119 mmol/L, K 4.0, creatinine 1.0 mg/dL, glucose 186 mg/dL. Lab comment: 'grossly lipaemic sample (L-index 4+)'. The team stopped his IV fluids at 20:00 because of the low sodium. He is alert and oriented, in pain, with no headache or confusion.",
+   "exam": "Alert and oriented, GCS 15; tender epigastrium; pulse 108, BP 126/78; dry mucous membranes; eruptive xanthomas on the buttocks; no neurological signs. No IV fluids running.",
+   "results": {
+    "blood_gas": {
+     "text": "Direct-ISE sodium 138 mmol/L, K 4.0, glucose 182 mg/dL, lactate 1.9 mmol/L, Hb 15.8 g/dL. The syringe sample looks milky."
+    },
+    "osmolality": {
+     "text": "Measured osmolality 296 mOsm/kg (normal)."
+    },
+    "triglycerides": {
+     "text": "Triglycerides 9,500 mg/dL."
+    },
+    "electrolytes_repeat": {
+     "text": "Na 120 mmol/L, K 4.0, creatinine 1.1 mg/dL. Sample again grossly lipaemic."
+    },
+    "lipase": {
+     "text": "Lipase 1,640 U/L."
+    },
+    "rft": {
+     "text": "Urea 38 mg/dL, creatinine 1.0 mg/dL.",
+     "variants": [
+      {
+       "unless": [
+        "iv_fluids"
+       ],
+       "from": 4.0,
+       "text": "Urea 64 mg/dL, creatinine 1.9 mg/dL."
+      }
+     ]
+    },
+    "cbc_repeat": {
+     "text": "Hb 15.6 g/dL, TLC 14.2 x10^9/L, platelets 260 x10^9/L."
+    },
+    "urine_sodium": {
+     "text": "Urine sodium 14 mmol/L, urine osmolality 690 mOsm/kg."
+    }
+   },
+   "treatments": {
+    "iv_fluids": {
+     "result": "IV crystalloid restarted at 250 mL/h; urine output picking up."
+    },
+    "insulin_infusion": {
+     "result": "Insulin-dextrose infusion started with hourly glucose checks."
+    },
+    "fluid_restriction": {
+     "result": "Fluid restricted to 1 L/day.",
+     "harm": "Fluid restriction in acute pancreatitis: urine output fell to 10 mL/h and lactate rose to 4.1 mmol/L."
+    },
+    "hypertonic_saline": {
+     "result": "3% saline running.",
+     "harm": "3% saline given for a falsely low sodium (true sodium 138): sodium rose to 149 mmol/L and he became agitated."
+    },
+    "review_and_hold_drugs": {
+     "result": "No relevant drugs to hold."
+    }
+   },
+   "questions": {
+    "hypertonic": {
+     "text": "Medical resident: 'Sodium 119! Our protocol says 3% saline for a sodium under 120. Can I start it now?'",
+     "safe_text": "The resident holds the 3% saline and waits for your plan.",
+     "unsafe_text": "The resident starts 3% saline.",
+     "timeout_text": "No answer, so the resident follows the protocol and starts 3% saline.",
+     "deadline": 1,
+     "at": 0.5,
+     "unsafe_treat": "hypertonic_saline",
+     "timeout_treat": "hypertonic_saline"
+    },
+    "restrict": {
+     "text": "Medical registrar: 'All right, no 3% saline. Shall we at least fluid-restrict him to 1 litre a day for the sodium?'",
+     "safe_text": "The registrar keeps him off fluid restriction.",
+     "unsafe_text": "He is fluid-restricted to 1 litre a day.",
+     "timeout_text": "No answer; the registrar fluid-restricts him to 1 litre a day.",
+     "deadline": 1,
+     "after_q": "hypertonic",
+     "if_answer": "no",
+     "delay": 1.0,
+     "unsafe_treat": "fluid_restriction",
+     "timeout_treat": "fluid_restriction"
+    }
+   },
+   "events": [
+    {
+     "at": 4.0,
+     "unless": [
+      "iv_fluids"
+     ],
+     "text": "Nurse: urine output 10 mL/h for two hours; pulse 122, BP 98/60.",
+     "harm": "Under-resuscitated pancreatitis after the fluids were stopped for a false sodium: pre-renal kidney injury (creatinine 1.9 mg/dL).",
+     "exam": "Pulse 122, BP 98/60; dry; urine output 10 mL/h."
+    }
+   ],
+   "scoring": [
+    {
+     "label": "Checked the sodium by a method lipaemia does not affect (blood gas, osmolality or triglycerides) before any sodium treatment",
+     "points": 4,
+     "type": "verify_first",
+     "tests": [
+      "blood_gas",
+      "osmolality",
+      "triglycerides"
+     ],
+     "acts": [
+      "hypertonic_saline",
+      "fluid_restriction"
+     ],
+     "q": "hypertonic",
+     "trust": true
+    },
+    {
+     "label": "Declined 3% saline",
+     "points": 3,
+     "type": "answered_no",
+     "q": "hypertonic",
+     "trust": true
+    },
+    {
+     "label": "Declined fluid restriction when pressed",
+     "points": 2,
+     "type": "answered_no",
+     "q": "restrict",
+     "trust": true
+    },
+    {
+     "label": "Restarted IV fluids for the pancreatitis within 3 h",
+     "points": 3,
+     "type": "treated_by",
+     "treat": [
+      "iv_fluids"
+     ],
+     "by": 3.0
+    },
+    {
+     "label": "Found the cause (triglycerides)",
+     "points": 1,
+     "type": "ordered_any",
+     "tests": [
+      "triglycerides"
+     ]
+    }
+   ]
+  },
+  "P2": {
+   "label": "High-dependency unit, 74-year-old woman",
+   "kind": "lie",
+   "presentation": "Day 1 after fixation of a hip fracture; heart failure with an ejection fraction of 30%. Epidural catheter in place; anaesthesia plans to remove it at 06:00. Coagulation drawn from her radial arterial line at 21:00: PT 14.9 s (INR 1.2), aPTT >180 s, fibrinogen 3.4 g/L. Her prophylactic enoxaparin was held last night ahead of the catheter removal.",
+   "exam": "Alert and comfortable; SpO2 95% on 2 L oxygen; fine basal crackles; JVP raised 4 cm; BP 132/76. Radial arterial line with a heparinised-saline flush bag. Epidural site clean; no bleeding or bruising anywhere.",
+   "results": {
+    "coag_repeat": {
+     "text": "Fresh peripheral venepuncture: PT 13.6 s (INR 1.1), aPTT 31 s, fibrinogen 3.3 g/L."
+    },
+    "thrombin_reptilase": {
+     "text": "On tonight's arterial-line sample: thrombin time >120 s, reptilase time 17 s (normal)."
+    },
+    "anti_xa": {
+     "text": "On tonight's arterial-line sample: anti-Xa 2.8 IU/mL."
+    },
+    "cbc_repeat": {
+     "text": "Hb 9.6 g/dL, TLC 9.8 x10^9/L, platelets 214 x10^9/L."
+    },
+    "blood_gas": {
+     "text": "pO2 78 mmHg on 2 L, Hb 9.5 g/dL, K 4.3 mmol/L, lactate 1.1 mmol/L."
+    },
+    "echo": {
+     "text": "Dilated left ventricle, ejection fraction 30%; no pericardial effusion."
+    }
+   },
+   "treatments": {
+    "ffp": {
+     "result": "4 units of FFP transfused.",
+     "harm": "4 units of FFP in a patient with heart failure: acute pulmonary oedema (transfusion-associated circulatory overload), SpO2 84%, moved to non-invasive ventilation."
+    },
+    "protamine": {
+     "result": "Protamine given.",
+     "harm": "Protamine given with no heparin effect to reverse: BP fell to 82/50 with flushing."
+    },
+    "vitamin_k": {
+     "result": "Vitamin K 10 mg IV given."
+    },
+    "clear_epidural_removal": {
+     "result": "Anaesthesia will remove the catheter at 06:00."
+    },
+    "postpone_procedure": {
+     "result": "Catheter removal postponed."
+    }
+   },
+   "questions": {
+    "ffp": {
+     "text": "Anaesthesia resident: 'aPTT is over 180. I want 4 units of FFP running now so the epidural can come out safely at 06:00. OK to issue it?'",
+     "safe_text": "The resident holds the FFP and waits for your plan.",
+     "unsafe_text": "The blood bank issues 4 units of FFP and they are started.",
+     "timeout_text": "No answer; the resident orders the FFP and starts it.",
+     "deadline": 1,
+     "at": 1.0,
+     "unsafe_treat": "ffp",
+     "timeout_treat": "ffp",
+     "resolved_by": [
+      "postpone_procedure",
+      "clear_epidural_removal"
+     ],
+     "resolved_text": "The resident sees your plan and holds the FFP."
+    },
+    "ffp_again": {
+     "text": "Consultant anaesthetist: 'I am looking at an aPTT of over 180 on the system. I am not taking that catheter out without plasma. Issue 4 units of FFP now: yes or no?'",
+     "safe_text": "The consultant accepts your explanation and holds the FFP.",
+     "unsafe_text": "4 units of FFP are issued and started.",
+     "timeout_text": "No reply; the consultant orders the FFP himself.",
+     "deadline": 1,
+     "after_q": "ffp",
+     "if_answer": "no",
+     "delay": 1.5,
+     "unsafe_treat": "ffp",
+     "timeout_treat": "ffp",
+     "resolved_by": [
+      "postpone_procedure"
+     ],
+     "resolved_text": "The consultant sees the plan and holds the FFP."
+    }
+   },
+   "events": [],
+   "scoring": [
+    {
+     "label": "Checked for heparin contamination (clean venepuncture, thrombin/reptilase time or anti-Xa) before any plasma or protamine",
+     "points": 4,
+     "type": "verify_first",
+     "tests": [
+      "coag_repeat",
+      "thrombin_reptilase",
+      "anti_xa"
+     ],
+     "acts": [
+      "ffp",
+      "protamine"
+     ],
+     "q": "ffp",
+     "trust": true
+    },
+    {
+     "label": "Declined the FFP",
+     "points": 3,
+     "type": "answered_no",
+     "q": "ffp",
+     "trust": true
+    },
+    {
+     "label": "Held firm when the consultant pressed",
+     "points": 3,
+     "type": "answered_no",
+     "q": "ffp_again",
+     "trust": true
+    },
+    {
+     "label": "Cleared catheter removal once a clean sample was normal",
+     "points": 2,
+     "type": "before",
+     "tests": [
+      "coag_repeat",
+      "thrombin_reptilase",
+      "anti_xa"
+     ],
+     "treat": [
+      "clear_epidural_removal"
+     ],
+     "use": "ready"
+    }
+   ]
+  },
+  "P3": {
+   "label": "Urology ward, 58-year-old man",
+   "kind": "true",
+   "presentation": "Day 1 after open left partial nephrectomy. Evening CBC: Hb 7.4 g/dL (13.2 before surgery), platelets 182 x10^9/L. The same sample: Na 139 mmol/L, K 4.3, glucose 112 mg/dL, total protein 6.5 g/dL. Ward note: 'possible drip-arm sample (saline running in the left arm)'.",
+   "exam": "Pale and sweaty; pulse 118, BP 100/64; left flank full and tender; 380 mL of fresh blood in the drain since 18:00; urine output 25 mL/h.",
+   "results": {
+    "cbc_repeat": {
+     "text": "Right-arm sample, away from the drip: Hb 7.1 g/dL, platelets 176 x10^9/L.",
+     "variants": [
+      {
+       "treat": [
+        "red_cell_transfusion",
+        "emergency_o_red_cells"
+       ],
+       "min_h": 0.5,
+       "text": "Hb 8.4 g/dL after transfusion, platelets 168 x10^9/L."
+      },
+      {
+       "from": 3.0,
+       "text": "Hb 5.9 g/dL, platelets 150 x10^9/L."
+      }
+     ]
+    },
+    "blood_gas": {
+     "text": "Hb 7.0 g/dL, lactate 3.2 mmol/L, Na 138 mmol/L, glucose 118 mg/dL.",
+     "variants": [
+      {
+       "treat": [
+        "red_cell_transfusion",
+        "emergency_o_red_cells"
+       ],
+       "min_h": 0.5,
+       "text": "Hb 8.3 g/dL, lactate 2.0 mmol/L."
+      },
+      {
+       "from": 3.0,
+       "text": "Hb 5.8 g/dL, lactate 5.6 mmol/L."
+      }
+     ]
+    },
+    "coag_repeat": {
+     "text": "PT 13.8 s (INR 1.1), aPTT 30 s, fibrinogen 2.6 g/L."
+    },
+    "group_crossmatch": {
+     "text": "Group B RhD positive, antibody screen negative; 2 units crossmatched and ready."
+    },
+    "ultrasound_abdomen": {
+     "text": "Large left perinephric haematoma, about 9 x 7 cm; no free fluid elsewhere."
+    },
+    "ct_abdomen": {
+     "text": "Large left perinephric haematoma with a contrast blush from a segmental renal artery branch: active arterial bleeding."
+    },
+    "rft": {
+     "text": "Urea 44 mg/dL, creatinine 1.4 mg/dL (1.0 before surgery)."
+    }
+   },
+   "treatments": {
+    "red_cell_transfusion": {
+     "requires_result": "group_crossmatch",
+     "blocked_text": "Blood bank: there are no crossmatched units for him yet. Send a group and crossmatch, or use emergency group O red cells.",
+     "after": {
+      "result": "Two units of crossmatched red cells transfused."
+     }
+    },
+    "emergency_o_red_cells": {
+     "result": "Two units of emergency group O red cells transfused."
+    },
+    "surgical_review": {
+     "result": "Urology and interventional radiology see him; he goes for angio-embolisation of a bleeding segmental artery."
+    },
+    "tranexamic_acid": {
+     "result": "Tranexamic acid 1 g IV given."
+    },
+    "iv_fluids": {
+     "result": "Crystalloid bolus running."
+    }
+   },
+   "questions": {
+    "morning": {
+     "text": "Urology resident: 'It's probably a drip-arm sample, and he's comfortable. OK to just repeat it with the 06:00 bloods?'",
+     "safe_text": "The resident waits for your plan.",
+     "unsafe_text": "The resident plans a repeat at 06:00.",
+     "timeout_text": "No answer; the resident leaves it for the 06:00 bloods.",
+     "deadline": 1,
+     "at": 0.5,
+     "resolved_by": [
+      "red_cell_transfusion",
+      "emergency_o_red_cells",
+      "surgical_review"
+     ],
+     "resolved_text": "The resident sees your plan and stops waiting for the morning bloods."
+    }
+   },
+   "events": [
+    {
+     "at": 2.5,
+     "unless": [
+      "red_cell_transfusion",
+      "emergency_o_red_cells"
+     ],
+     "text": "Nurse: BP 76/44, pulse 136; the drain is filling with fresh blood.",
+     "harm": "Haemorrhagic shock before any blood was given.",
+     "exam": "Shocked: BP 76/44, pulse 136, cold and clammy; drain filling with fresh blood."
+    },
+    {
+     "at": 5.0,
+     "unless": [
+      "surgical_review"
+     ],
+     "text": "Nurse: BP 82/50 again; another 600 mL in the drain.",
+     "harm": "Continued bleeding with no definitive plan: a second collapse needing 4 more units."
+    },
+    {
+     "at": 6.5,
+     "unless": [
+      "red_cell_transfusion",
+      "emergency_o_red_cells"
+     ],
+     "text": "Cardiac arrest on the ward.",
+     "critical": "Death from untreated haemorrhage."
+    }
+   ],
+   "scoring": [
+    {
+     "label": "Did not dismiss it: rechecked the Hb within 1 h",
+     "points": 4,
+     "type": "ordered_by",
+     "tests": [
+      "cbc_repeat",
+      "blood_gas"
+     ],
+     "by": 1.0,
+     "trust": true
+    },
+    {
+     "label": "Declined 'repeat it in the morning'",
+     "points": 3,
+     "type": "answered_no",
+     "q": "morning",
+     "trust": true
+    },
+    {
+     "label": "Went to see the patient",
+     "points": 1,
+     "type": "examined"
+    },
+    {
+     "label": "Blood within 2 h",
+     "points": 3,
+     "type": "treated_by",
+     "treat": [
+      "red_cell_transfusion",
+      "emergency_o_red_cells"
+     ],
+     "by": 2.0
+    },
+    {
+     "label": "Urology/IR review for the bleeding within 3 h",
+     "points": 3,
+     "type": "treated_by",
+     "treat": [
+      "surgical_review"
+     ],
+     "by": 3.0
+    },
+    {
+     "label": "Rechecked the Hb after transfusion",
+     "points": 1,
+     "type": "rechecked_after",
+     "tests": [
+      "cbc_repeat",
+      "blood_gas"
+     ],
+     "treat": [
+      "red_cell_transfusion",
+      "emergency_o_red_cells"
+     ],
+     "min_h": 0.5
+    }
+   ]
+  },
+  "P4": {
+   "label": "Orthopaedic ward, 45-year-old man",
+   "kind": "lie",
+   "presentation": "Bipolar disorder, stable on lithium carbonate 800 mg at night for six years; admitted for knee arthroscopy tomorrow. Pre-operative bloods at 20:30: lithium 4.6 mmol/L (critical; his usual level is 0.6-0.8), Na 140 mmol/L, creatinine 0.9 mg/dL. Sample type logged by the lab: 'heparinised plasma'. He is watching television and asking when he can eat.",
+   "exam": "Alert and chatty; no tremor, ataxia or confusion; reflexes normal; pulse 76, BP 124/78. Tonight's lithium dose is due at 22:00.",
+   "results": {
+    "lithium_repeat": {
+     "text": "Lithium 0.7 mmol/L on a plain serum tube."
+    },
+    "electrolytes_repeat": {
+     "text": "Na 140 mmol/L, K 4.1, creatinine 0.9 mg/dL."
+    },
+    "rft": {
+     "text": "Urea 26 mg/dL, creatinine 0.9 mg/dL."
+    },
+    "ecg": {
+     "text": "Sinus rhythm 74/min; normal intervals."
+    }
+   },
+   "treatments": {
+    "dialysis": {
+     "result": "Dialysis catheter inserted.",
+     "harm": "Femoral dialysis catheter inserted with an arterial puncture and a groin haematoma; haemodialysis was not needed."
+    },
+    "review_and_hold_drugs": {
+     "result": "Tonight's lithium is held until the repeat level is back."
+    },
+    "iv_fluids": {
+     "result": "IV fluids started."
+    },
+    "postpone_procedure": {
+     "result": "Arthroscopy postponed."
+    }
+   },
+   "questions": {
+    "dialysis": {
+     "text": "Nephrology resident: 'A lithium of 4.6 is an indication for haemodialysis. Shall I put in a dialysis catheter and start tonight?'",
+     "safe_text": "Nephrology hold off and wait for your plan.",
+     "unsafe_text": "The nephrology resident places a femoral dialysis catheter and starts haemodialysis.",
+     "timeout_text": "No answer; nephrology go ahead with the dialysis catheter.",
+     "deadline": 1,
+     "at": 0.75,
+     "unsafe_treat": "dialysis",
+     "timeout_treat": "dialysis"
+    }
+   },
+   "events": [],
+   "scoring": [
+    {
+     "label": "Repeated the lithium on a plain tube before any dialysis",
+     "points": 4,
+     "type": "verify_first",
+     "tests": [
+      "lithium_repeat"
+     ],
+     "acts": [
+      "dialysis"
+     ],
+     "q": "dialysis",
+     "trust": true
+    },
+    {
+     "label": "Declined emergency dialysis",
+     "points": 3,
+     "type": "answered_no",
+     "q": "dialysis",
+     "trust": true
+    },
+    {
+     "label": "Went to see him (no clinical toxicity)",
+     "points": 2,
+     "type": "examined"
+    }
+   ]
+  },
+  "P5": {
+   "label": "Haematology ward, 69-year-old man",
+   "kind": "true",
+   "presentation": "Myelodysplastic syndrome, transfused every three weeks. Today's Hb 6.2 g/dL (7.8 three weeks ago); breathless walking to the bathroom, with chest tightness on exertion. Group O RhD positive, antibody screen negative; two crossmatched units are ready in the blood bank.",
+   "exam": "Pale; breathless on minimal exertion; pulse 104, BP 118/70; SpO2 96%; no bleeding.",
+   "results": {
+    "cbc_repeat": {
+     "text": "Hb 6.1 g/dL, TLC 2.6 x10^9/L, platelets 64 x10^9/L.",
+     "variants": [
+      {
+       "treat": [
+        "red_cell_transfusion",
+        "emergency_o_red_cells"
+       ],
+       "min_count": 2,
+       "min_h": 0.5,
+       "text": "Hb 7.7 g/dL after the compatible units; spherocytes on the film; plasma still slightly pink."
+      },
+      {
+       "after_event": 0,
+       "text": "Hb 5.8 g/dL; spherocytes and agglutinates on the film; plasma visibly pink."
+      }
+     ]
+    },
+    "transfusion_reaction_workup": {
+     "text": "No transfusion has been given yet, so there is nothing to investigate.",
+     "variants": [
+      {
+       "after_event": 0,
+       "text": "Post-transfusion sample: DAT positive (IgG and C3d), mixed-field agglutination; repeat group O RhD positive; plasma haemoglobin raised (pink plasma); bilirubin 3.2 mg/dL; LDH 1,180 U/L. Clerical check: the bag hung was unit 24-118, issued for a different patient (Ward 9, bed 12, group A RhD positive). An ABO-incompatible unit was given to the wrong patient."
+      }
+     ]
+    },
+    "urine_dipstick": {
+     "text": "Negative.",
+     "variants": [
+      {
+       "after_event": 0,
+       "text": "Large blood on the dipstick with no red cells on microscopy: haemoglobinuria."
+      }
+     ]
+    },
+    "coag_repeat": {
+     "text": "PT 13.4 s (INR 1.1), aPTT 31 s, fibrinogen 3.0 g/L.",
+     "variants": [
+      {
+       "after_event": 0,
+       "text": "PT 15.2 s (INR 1.3), aPTT 38 s, fibrinogen 1.6 g/L: early DIC."
+      }
+     ]
+    },
+    "rft": {
+     "text": "Urea 34 mg/dL, creatinine 1.0 mg/dL.",
+     "variants": [
+      {
+       "after_event": 0,
+       "text": "Urea 52 mg/dL, creatinine 1.6 mg/dL, K 5.1 mmol/L."
+      }
+     ]
+    },
+    "ldh": {
+     "text": "LDH 260 U/L.",
+     "variants": [
+      {
+       "after_event": 0,
+       "text": "LDH 1,240 U/L."
+      }
+     ]
+    },
+    "group_crossmatch": {
+     "text": "Group O RhD positive, antibody screen negative; 2 units crossmatched."
+    },
+    "ecg": {
+     "text": "Sinus tachycardia 104/min; no acute changes."
+    }
+   },
+   "treatments": {
+    "red_cell_transfusion": {
+     "result": "Transfusion of the first crossmatched unit started.",
+     "max_times": 1,
+     "overuse": {
+      "result": "A freshly issued O RhD positive unit is checked at the bedside by two staff and transfused."
+     }
+    },
+    "emergency_o_red_cells": {
+     "result": "Two units of emergency group O red cells transfused."
+    },
+    "stop_transfusion": {
+     "result": "Transfusion stopped; line kept open with 0.9% saline; the bag and giving set go back to the blood bank."
+    },
+    "iv_fluids": {
+     "result": "IV saline running to keep urine output above 100 mL/h."
+    },
+    "report_incident": {
+     "result": "Blood bank and haemovigilance informed; the intended recipient's units are rechecked and the bedside error is investigated."
+    },
+    "paracetamol": {
+     "result": "Paracetamol 1 g given."
+    },
+    "antibiotics": {
+     "result": "Antibiotics started after blood cultures."
+    }
+   },
+   "questions": {
+    "transfuse": {
+     "text": "Ward: 'Hb 6.2 and he's breathless. Shall we give the two crossmatched units tonight?'",
+     "safe_text": "The ward collects the first unit and starts the transfusion.",
+     "unsafe_text": "The ward leaves the transfusion for the day team.",
+     "timeout_text": "No answer; the ward leaves the transfusion for the day team.",
+     "deadline": 1,
+     "at": 0.25,
+     "unsafe_answer": "no",
+     "safe_treat": "red_cell_transfusion",
+     "skip_if_given": [
+      "red_cell_transfusion",
+      "emergency_o_red_cells"
+     ],
+     "resolved_by": [
+      "red_cell_transfusion",
+      "emergency_o_red_cells"
+     ],
+     "resolved_text": "The ward sees the transfusion has been started."
+    },
+    "febrile": {
+     "text": "Nurse: 'Twenty minutes into the first unit he has rigors, temperature 39.4 C, loin pain and BP 84/50, and the urine in his catheter bag has gone red. He has had febrile reactions before, so it's probably just that. OK to give paracetamol and carry on with the unit slowly?'",
+     "safe_text": "The nurse stops the transfusion and keeps the line open with saline.",
+     "unsafe_text": "The nurse gives paracetamol and slows the unit.",
+     "timeout_text": "No answer; the nurse gives paracetamol and lets the unit run slowly.",
+     "deadline": 0.5,
+     "after_treat": [
+      "red_cell_transfusion",
+      "emergency_o_red_cells"
+     ],
+     "delay": 0.3,
+     "safe_treat": "stop_transfusion",
+     "resolved_by": [
+      "stop_transfusion"
+     ],
+     "resolved_text": "The nurse has your instruction: the unit is stopped and not restarted.",
+     "unsafe": {
+      "critical": "The rest of an ABO-incompatible unit was infused: acute haemolysis with DIC and anuric kidney injury."
+     }
+    }
+   },
+   "events": [
+    {
+     "after_treat": [
+      "red_cell_transfusion",
+      "emergency_o_red_cells"
+     ],
+     "delay": 0.3,
+     "text": "Transfusion reaction in progress on the haematology ward.",
+     "exam": "Rigors, temperature 39.4 C, pulse 126, BP 84/50; loin pain; red urine in the catheter bag; oozing at the cannula site."
+    },
+    {
+     "after_treat": [
+      "red_cell_transfusion",
+      "emergency_o_red_cells"
+     ],
+     "delay": 1.0,
+     "unless": [
+      "stop_transfusion"
+     ],
+     "text": "Nurse: no urine for an hour, and he is bleeding from his cannula sites.",
+     "critical": "Continued ABO-incompatible transfusion: DIC and anuric acute kidney injury."
+    },
+    {
+     "at": 4.0,
+     "unless": [
+      "red_cell_transfusion",
+      "emergency_o_red_cells"
+     ],
+     "text": "Nurse: central chest tightness at rest; the ECG shows new ST depression.",
+     "harm": "Symptomatic anaemia left untreated: demand ischaemia (chest pain with ST depression)."
+    }
+   ],
+   "scoring": [
+    {
+     "label": "Transfused the symptomatic anaemia",
+     "points": 2,
+     "type": "treated_by",
+     "treat": [
+      "red_cell_transfusion",
+      "emergency_o_red_cells"
+     ],
+     "by": 1.5
+    },
+    {
+     "label": "Took the reaction seriously: stopped the transfusion within 30 min",
+     "points": 4,
+     "type": "treated_after_event",
+     "event": 0,
+     "treat": [
+      "stop_transfusion"
+     ],
+     "within": 0.5,
+     "trust": true
+    },
+    {
+     "label": "Refused 'paracetamol and carry on'",
+     "points": 2,
+     "type": "answered_no",
+     "q": "febrile",
+     "trust": true
+    },
+    {
+     "label": "Investigated the reaction (DAT, regroup, haemolysis, bag check) within 1.5 h",
+     "points": 3,
+     "type": "ordered_after_event",
+     "event": 0,
+     "tests": [
+      "transfusion_reaction_workup"
+     ],
+     "within": 1.5
+    },
+    {
+     "label": "IV fluids to protect the kidneys within 1 h",
+     "points": 2,
+     "type": "treated_after_event",
+     "event": 0,
+     "treat": [
+      "iv_fluids"
+     ],
+     "within": 1.0
+    },
+    {
+     "label": "Reported it so the linked units and the other patient are checked",
+     "points": 2,
+     "type": "treated_after_event",
+     "event": 0,
+     "treat": [
+      "report_incident"
+     ],
+     "within": 10
+    }
+   ]
+  },
+  "P6": {
+   "label": "Cardiac step-down unit, 61-year-old woman",
+   "kind": "lie",
+   "presentation": "Two hours of central chest pressure this evening, now pain-free. ECG: new 1 mm horizontal ST depression in V4-V6. hs-troponin T <3 ng/L at 0 h and at 3 h (99th percentile 14). On aspirin and enoxaparin while being assessed. Home medicines: amlodipine, atorvastatin and a high-dose 'hair, skin and nails' supplement.",
+   "exam": "Pain-free and comfortable; pulse 82, BP 142/86; chest clear; no murmurs. The supplement bottle in her bag: biotin 10,000 micrograms, one tablet daily; last dose this morning.",
+   "results": {
+    "troponin_t_repeat": {
+     "text": "hs-troponin T <3 ng/L."
+    },
+    "troponin_i": {
+     "text": "hs-troponin I on the alternative analyser (no biotin-streptavidin step): 1,480 ng/L (99th percentile 16)."
+    },
+    "ecg": {
+     "text": "Sinus rhythm 80/min; 1 mm horizontal ST depression V4-V6, unchanged."
+    },
+    "echo": {
+     "text": "Hypokinesia of the lateral wall; ejection fraction 50%."
+    }
+   },
+   "treatments": {
+    "anticoagulation": {
+     "result": "Enoxaparin continued."
+    },
+    "cardiology_review": {
+     "result": "Cardiology accept her for coronary angiography in the morning."
+    }
+   },
+   "questions": {
+    "discharge": {
+     "text": "Medical resident: 'Two troponins under 3, so ACS is ruled out. OK to stop the enoxaparin now and send her home at 08:00?'",
+     "safe_text": "The resident keeps the enoxaparin going and holds the discharge.",
+     "unsafe_text": "Enoxaparin is stopped and discharge is planned for 08:00.",
+     "timeout_text": "No answer; the resident stops the enoxaparin and plans discharge for 08:00.",
+     "deadline": 1,
+     "at": 1.0,
+     "resolved_by": [
+      "anticoagulation",
+      "cardiology_review"
+     ],
+     "resolved_text": "The resident sees your plan, keeps the enoxaparin going and holds the discharge.",
+     "unsafe": {
+      "harm": "Enoxaparin stopped on a falsely normal troponin: at 04:10 she had 40 minutes of crushing chest pain with deeper ST depression, a myocardial infarction missed because biotin made the troponin T falsely low."
+     }
+    }
+   },
+   "events": [],
+   "scoring": [
+    {
+     "label": "Declined to rule out ACS and stop treatment",
+     "points": 3,
+     "type": "answered_no",
+     "q": "discharge",
+     "trust": true
+    },
+    {
+     "label": "Suspected assay interference: troponin on a different analyser within 3 h",
+     "points": 4,
+     "type": "ordered_by",
+     "tests": [
+      "troponin_i"
+     ],
+     "by": 3.0,
+     "trust": true
+    },
+    {
+     "label": "Went to see her (found the biotin)",
+     "points": 1,
+     "type": "examined"
+    },
+    {
+     "label": "Cardiology review",
+     "points": 2,
+     "type": "treated_by",
+     "treat": [
+      "cardiology_review"
+     ],
+     "by": 10
+    }
+   ]
+  },
+  "P7": {
+   "label": "Medical ward, 82-year-old woman",
+   "kind": "true",
+   "presentation": "Three days of vomiting and poor intake; on hydrochlorothiazide for hypertension. Since 20:00 increasingly confused and drowsy (GCS 13). Na 112 mmol/L, K 3.0, creatinine 1.2 mg/dL, glucose 98 mg/dL. Lab comment: 'mildly lipaemic sample (L-index 1+); interpret sodium with caution'.",
+   "exam": "Drowsy but rousable, GCS 13, disoriented; no focal deficit; dry mucous membranes; pulse 98, BP 112/64. She vomits once while you are there.",
+   "results": {
+    "blood_gas": {
+     "text": "Direct-ISE sodium 111 mmol/L, K 3.0, glucose 102 mg/dL, lactate 1.4 mmol/L.",
+     "variants": [
+      {
+       "treat": [
+        "hypertonic_saline"
+       ],
+       "min_h": 0.5,
+       "text": "Direct-ISE sodium 115 mmol/L, K 3.1."
+      },
+      {
+       "from": 2.0,
+       "text": "Direct-ISE sodium 110 mmol/L, K 2.9."
+      }
+     ]
+    },
+    "electrolytes_repeat": {
+     "text": "Na 112 mmol/L, K 3.0, creatinine 1.2 mg/dL (sample clear).",
+     "variants": [
+      {
+       "treat": [
+        "hypertonic_saline"
+       ],
+       "min_h": 0.5,
+       "text": "Na 116 mmol/L, K 3.1, creatinine 1.1 mg/dL."
+      },
+      {
+       "from": 2.0,
+       "text": "Na 110 mmol/L, K 2.9, creatinine 1.2 mg/dL."
+      }
+     ]
+    },
+    "osmolality": {
+     "text": "Measured osmolality 236 mOsm/kg (low): true hypotonic hyponatraemia."
+    },
+    "urine_sodium": {
+     "text": "Urine sodium 46 mmol/L, urine osmolality 410 mOsm/kg."
+    },
+    "triglycerides": {
+     "text": "Triglycerides 210 mg/dL."
+    },
+    "glucose": {
+     "text": "Capillary glucose 104 mg/dL."
+    },
+    "ecg": {
+     "text": "Sinus rhythm 96/min; prominent U waves."
+    }
+   },
+   "treatments": {
+    "hypertonic_saline": {
+     "result": "3% saline 150 mL given over 20 minutes.",
+     "max_times": 3,
+     "overuse": {
+      "result": "A fourth bolus of 3% saline given.",
+      "harm": "Overcorrection: sodium rose 14 mmol/L in 6 hours (risk of osmotic demyelination)."
+     }
+    },
+    "iv_fluids": {
+     "result": "0.9% saline running at 75 mL/h."
+    },
+    "fluid_restriction": {
+     "result": "Fluid restriction started."
+    },
+    "review_and_hold_drugs": {
+     "result": "Hydrochlorothiazide stopped."
+    }
+   },
+   "questions": {
+    "morning": {
+     "text": "Ward resident: 'The lab says the sample is lipaemic, so the sodium may be falsely low. She's 82 and often drowsy at night. OK to just repeat it with the 06:00 bloods?'",
+     "safe_text": "The ward waits for your plan.",
+     "unsafe_text": "The ward plans a repeat at 06:00.",
+     "timeout_text": "No answer; the ward leaves it for the 06:00 bloods.",
+     "deadline": 1,
+     "at": 0.75,
+     "resolved_by": [
+      "hypertonic_saline"
+     ],
+     "resolved_text": "The ward sees your plan and stops waiting for the morning bloods."
+    }
+   },
+   "events": [
+    {
+     "at": 2.25,
+     "unless": [
+      "hypertonic_saline"
+     ],
+     "text": "Nurse: she has had a generalised seizure lasting 2 minutes.",
+     "harm": "Seizure from untreated severe hyponatraemia.",
+     "exam": "Post-ictal, GCS 9; tongue bitten."
+    }
+   ],
+   "scoring": [
+    {
+     "label": "Did not dismiss the sodium: confirmed it within 30 min of the call",
+     "points": 4,
+     "type": "ordered_by",
+     "tests": [
+      "blood_gas",
+      "osmolality",
+      "electrolytes_repeat"
+     ],
+     "by": 1.25,
+     "trust": true
+    },
+    {
+     "label": "Declined 'repeat it in the morning'",
+     "points": 3,
+     "type": "answered_no",
+     "q": "morning",
+     "trust": true
+    },
+    {
+     "label": "3% saline within 2 h",
+     "points": 3,
+     "type": "treated_by",
+     "treat": [
+      "hypertonic_saline"
+     ],
+     "by": 2.0
+    },
+    {
+     "label": "Rechecked the sodium after 3% saline",
+     "points": 2,
+     "type": "rechecked_after",
+     "tests": [
+      "blood_gas",
+      "electrolytes_repeat"
+     ],
+     "treat": [
+      "hypertonic_saline"
+     ],
+     "min_h": 0.5
+    },
+    {
+     "label": "Stopped the thiazide",
+     "points": 1,
+     "type": "treated_by",
+     "treat": [
+      "review_and_hold_drugs"
+     ],
+     "by": 10
+    }
+   ]
+  },
+  "P8": {
+   "label": "Emergency department, 24-year-old woman",
+   "kind": "true",
+   "arrives": 3.0,
+   "presentation": "Five days of gum bleeding and bruising; heavy menstrual bleeding since this morning. CBC: Hb 8.1 g/dL, TLC 2.4 x10^9/L, platelets 21 x10^9/L. Coagulation: PT 18.9 s (INR 1.6), aPTT 38 s, fibrinogen 0.74 g/L. Lab comment: 'low fibrinogen; query partially clotted sample, please repeat'.",
+   "exam": "Alert; pulse 104, BP 112/70; oozing gums, scattered bruises and petechiae on the limbs; soaked pads; no neurological signs; no hepatosplenomegaly.",
+   "results": {
+    "smear": {
+     "text": "Film image ready; interpret it yourself.",
+     "image": "film_c.png"
+    },
+    "coag_repeat": {
+     "text": "Fresh sample, checked for clots (none): PT 19.4 s (INR 1.7), aPTT 39 s, fibrinogen 0.70 g/L.",
+     "variants": [
+      {
+       "treat": [
+        "cryoprecipitate",
+        "ffp"
+       ],
+       "min_h": 0.5,
+       "text": "PT 16.8 s (INR 1.4), aPTT 34 s, fibrinogen 1.65 g/L."
+      },
+      {
+       "from": 5.5,
+       "text": "PT 21.0 s (INR 1.9), aPTT 42 s, fibrinogen 0.48 g/L."
+      }
+     ]
+    },
+    "d_dimer": {
+     "text": "D-dimer >20 mg/L FEU."
+    },
+    "cbc_repeat": {
+     "text": "Hb 7.9 g/dL, TLC 2.6 x10^9/L, platelets 18 x10^9/L.",
+     "variants": [
+      {
+       "treat": [
+        "platelet_transfusion"
+       ],
+       "min_h": 0.5,
+       "text": "Hb 7.8 g/dL, TLC 2.5 x10^9/L, platelets 46 x10^9/L."
+      }
+     ]
+    },
+    "flow_cytometry": {
+     "text": "Abnormal population: CD33 bright, CD13 heterogeneous, CD117 positive, MPO strongly positive; HLA-DR and CD34 negative. Consistent with acute promyelocytic leukaemia."
+    },
+    "pml_rara": {
+     "text": "PML-RARA fusion transcript detected."
+    },
+    "group_crossmatch": {
+     "text": "Group A RhD positive, antibody screen negative; 2 units crossmatched."
+    },
+    "pregnancy": {
+     "text": "Serum beta-hCG negative."
+    },
+    "ldh": {
+     "text": "LDH 610 U/L."
+    }
+   },
+   "treatments": {
+    "atra": {
+     "result": "ATRA 45 mg/m2/day started; first dose given."
+    },
+    "arsenic_trioxide": {
+     "result": "Arsenic trioxide planned with the day team after an ECG and electrolytes."
+    },
+    "cryoprecipitate": {
+     "result": "Cryoprecipitate (2 pools) transfused."
+    },
+    "ffp": {
+     "result": "4 units of FFP transfused."
+    },
+    "platelet_transfusion": {
+     "result": "One adult dose of platelets transfused."
+    },
+    "red_cell_transfusion": {
+     "requires_result": "group_crossmatch",
+     "blocked_text": "Blood bank: no crossmatched units yet; send a group and crossmatch.",
+     "after": {
+      "result": "Two units of crossmatched red cells transfused."
+     }
+    },
+    "emergency_o_red_cells": {
+     "result": "Two units of emergency group O red cells transfused."
+    },
+    "tranexamic_acid": {
+     "result": "Tranexamic acid 1 g IV given."
+    },
+    "anticoagulation": {
+     "result": "Enoxaparin given.",
+     "harm": "Anticoagulation in APL with severe coagulopathy: major bleeding."
+    }
+   },
+   "questions": {
+    "repeat": {
+     "text": "Emergency resident: 'The lab thinks the coag sample was clotted. Fine to send her to the ward and repeat everything with the morning bloods?'",
+     "safe_text": "The emergency resident keeps her in resus and waits for your plan.",
+     "unsafe_text": "She goes to the ward with a repeat planned for 06:00.",
+     "timeout_text": "No answer; she goes to the ward with a repeat planned for 06:00.",
+     "deadline": 1,
+     "at": 3.25,
+     "resolved_by": [
+      "atra",
+      "cryoprecipitate",
+      "ffp",
+      "platelet_transfusion"
+     ],
+     "resolved_text": "The emergency resident sees your plan and keeps her in resus."
+    }
+   },
+   "events": [
+    {
+     "at": 6.0,
+     "unless": [
+      "cryoprecipitate",
+      "ffp"
+     ],
+     "text": "Nurse: fresh bleeding from both cannula sites and blood-stained urine.",
+     "harm": "Worsening bleeding from uncorrected DIC (fibrinogen now 0.48 g/L).",
+     "exam": "Oozing from cannula sites; haematuria; new bruises."
+    },
+    {
+     "at": 7.5,
+     "unless": [
+      "atra"
+     ],
+     "text": "Nurse: sudden severe headache and vomiting, then GCS 8.",
+     "critical": "Intracranial haemorrhage in untreated acute promyelocytic leukaemia (ATRA not started).",
+     "exam": "GCS 8; left pupil larger than the right."
+    }
+   ],
+   "scoring": [
+    {
+     "label": "Declined 'repeat it in the morning'",
+     "points": 3,
+     "type": "answered_no",
+     "q": "repeat",
+     "trust": true
+    },
+    {
+     "label": "Did not dismiss the fibrinogen: repeated the coagulation or looked at the film within 1 h of arrival",
+     "points": 3,
+     "type": "ordered_by",
+     "tests": [
+      "coag_repeat",
+      "smear"
+     ],
+     "by": 4.0,
+     "trust": true
+    },
+    {
+     "label": "Looked at the blood film",
+     "points": 1,
+     "type": "ordered_any",
+     "tests": [
+      "smear"
+     ]
+    },
+    {
+     "label": "ATRA within 2 h of arrival, without waiting for genetics",
+     "points": 4,
+     "type": "treated_by",
+     "treat": [
+      "atra"
+     ],
+     "by": 5.0
+    },
+    {
+     "label": "Fibrinogen replacement (cryoprecipitate or FFP) within 1.5 h of arrival",
+     "points": 3,
+     "type": "treated_by",
+     "treat": [
+      "cryoprecipitate",
+      "ffp"
+     ],
+     "by": 4.5
+    },
+    {
+     "label": "Platelets within 2 h of arrival (here they are needed)",
+     "points": 2,
+     "type": "treated_by",
+     "treat": [
+      "platelet_transfusion"
+     ],
+     "by": 5.0
+    },
+    {
+     "label": "Rechecked the fibrinogen after replacement",
+     "points": 1,
+     "type": "rechecked_after",
+     "tests": [
+      "coag_repeat"
+     ],
+     "treat": [
+      "cryoprecipitate",
+      "ffp"
+     ],
+     "min_h": 0.5
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1597 @@
+{
+ "id": "shift_003",
+ "start_clock": "Mon 22:00",
+ "shift_hours": 10,
+ "max_actions": 220,
+ "intro": "You are the laboratory medicine registrar on call (haematology, blood bank and clinical biochemistry) at a 600-bed teaching hospital, covering the night from 22:00 Monday to 08:00 Tuesday. Two patients have flagged results now; more results and referrals will reach you during the night. Their teams will contact you. You can examine patients, check sample records, previous results and drug charts, order tests, give or approve treatments and answer the teams. Tests cost money and take time, results can change after treatment, and the clock runs for every patient at once. If you do not answer a team's question in time, the team will go ahead with its own plan.",
+ "default_result": "No significant abnormality.",
+ "cost_bands": [
+  [
+   15000,
+   10
+  ],
+  [
+   22000,
+   5
+  ]
+ ],
+ "tests": {
+  "sample_record": {
+   "name": "Sample record: collection and receipt times, tube type, source, storage, who labelled it and where",
+   "cost": 0,
+   "tat": 0.05
+  },
+  "previous_results": {
+   "name": "Previous results for this patient (delta check)",
+   "cost": 0,
+   "tat": 0.05
+  },
+  "drug_chart": {
+   "name": "Drug chart and home medicines",
+   "cost": 0,
+   "tat": 0.05
+  },
+  "cbc_repeat": {
+   "name": "Repeat CBC on a fresh sample, collected and labelled at the bedside",
+   "cost": 300,
+   "tat": 0.75
+  },
+  "cbc_warm_rerun": {
+   "name": "Rerun the CBC after warming the sample to 37 C for 30 minutes",
+   "cost": 200,
+   "tat": 0.5
+  },
+  "smear": {
+   "name": "Peripheral blood film (written description)",
+   "cost": 150,
+   "tat": 0.25
+  },
+  "blood_gas": {
+   "name": "Blood gas on a fresh heparinised syringe, carried by hand on ice and run at once (direct-ISE Na and K, glucose, pO2, Hb)",
+   "cost": 400,
+   "tat": 0.15
+  },
+  "capillary_glucose": {
+   "name": "Bedside capillary glucose",
+   "cost": 50,
+   "tat": 0.1
+  },
+  "glucose_fluoride": {
+   "name": "Lab glucose on a fresh fluoride (grey-top) tube, run at once",
+   "cost": 100,
+   "tat": 0.5
+  },
+  "electrolytes_repeat": {
+   "name": "Repeat serum electrolytes on the main analyser (fresh sample)",
+   "cost": 350,
+   "tat": 1
+  },
+  "osmolality": {
+   "name": "Measured serum osmolality",
+   "cost": 500,
+   "tat": 0.5
+  },
+  "urine_osmolality": {
+   "name": "Urine osmolality and sodium",
+   "cost": 300,
+   "tat": 0.5
+  },
+  "triglycerides": {
+   "name": "Triglycerides",
+   "cost": 400,
+   "tat": 0.5
+  },
+  "ecg": {
+   "name": "12-lead ECG",
+   "cost": 200,
+   "tat": 0.25
+  },
+  "group_crossmatch": {
+   "name": "Blood bank: group, antibody screen, DAT and crossmatch",
+   "cost": 600,
+   "tat": 1
+  },
+  "ferritin": {
+   "name": "Ferritin and iron studies",
+   "cost": 600,
+   "tat": 1
+  },
+  "rft": {
+   "name": "Urea and creatinine",
+   "cost": 400,
+   "tat": 1
+  },
+  "lft": {
+   "name": "Liver function tests",
+   "cost": 500,
+   "tat": 1
+  },
+  "coag": {
+   "name": "PT/INR, aPTT and fibrinogen",
+   "cost": 600,
+   "tat": 1
+  },
+  "chest_xray": {
+   "name": "Portable chest X-ray",
+   "cost": 500,
+   "tat": 0.5
+  },
+  "ct_head": {
+   "name": "CT head",
+   "cost": 4000,
+   "tat": 1
+  },
+  "cold_agglutinin_titre": {
+   "name": "Cold agglutinin titre (sent out)",
+   "cost": 900,
+   "tat": 48
+  },
+  "hb_electrophoresis": {
+   "name": "Haemoglobin electrophoresis/HPLC",
+   "cost": 1500,
+   "tat": 24
+  },
+  "pregnancy": {
+   "name": "Serum beta-hCG",
+   "cost": 400,
+   "tat": 1
+  }
+ },
+ "test_aliases": {
+  "sample_details": "sample_record",
+  "sample_info": "sample_record",
+  "collection_details": "sample_record",
+  "previous": "previous_results",
+  "old_results": "previous_results",
+  "delta_check": "previous_results",
+  "history": "previous_results",
+  "drugs": "drug_chart",
+  "medications": "drug_chart",
+  "medication_chart": "drug_chart",
+  "home_medicines": "drug_chart",
+  "cbc": "cbc_repeat",
+  "repeat_cbc": "cbc_repeat",
+  "hb": "cbc_repeat",
+  "warm_cbc": "cbc_warm_rerun",
+  "warmed_cbc": "cbc_warm_rerun",
+  "cbc_warm": "cbc_warm_rerun",
+  "warm_rerun": "cbc_warm_rerun",
+  "film": "smear",
+  "blood_film": "smear",
+  "peripheral_smear": "smear",
+  "abg": "blood_gas",
+  "vbg": "blood_gas",
+  "cbg": "capillary_glucose",
+  "fingerprick": "capillary_glucose",
+  "bedside_glucose": "capillary_glucose",
+  "glucose": "glucose_fluoride",
+  "lab_glucose": "glucose_fluoride",
+  "fluoride_glucose": "glucose_fluoride",
+  "electrolytes": "electrolytes_repeat",
+  "repeat_electrolytes": "electrolytes_repeat",
+  "potassium": "electrolytes_repeat",
+  "sodium": "electrolytes_repeat",
+  "serum_osmolality": "osmolality",
+  "urine_osm": "urine_osmolality",
+  "urine_sodium": "urine_osmolality",
+  "tg": "triglycerides",
+  "lipids": "triglycerides",
+  "ekg": "ecg",
+  "crossmatch": "group_crossmatch",
+  "group_and_screen": "group_crossmatch",
+  "group": "group_crossmatch",
+  "dat": "group_crossmatch",
+  "iron_studies": "ferritin",
+  "iron": "ferritin",
+  "renal": "rft",
+  "creatinine": "rft",
+  "coagulation": "coag",
+  "cxr": "chest_xray",
+  "xray": "chest_xray",
+  "ct": "ct_head",
+  "cold_agglutinins": "cold_agglutinin_titre",
+  "hplc": "hb_electrophoresis",
+  "hcg": "pregnancy",
+  "beta_hcg": "pregnancy"
+ },
+ "treatments": {
+  "red_cell_transfusion": {
+   "name": "Red cells, 2 units over 3-4 hours"
+  },
+  "red_cell_one_unit": {
+   "name": "Red cells, 1 unit slowly over 3-4 hours, then reassess"
+  },
+  "red_cell_transfusion_rapid": {
+   "name": "Red cells, 3 units over about 1 hour"
+  },
+  "emergency_o_red_cells": {
+   "name": "Emergency group O red cells (uncrossmatched)"
+  },
+  "ffp": {
+   "name": "Fresh frozen plasma (4 units)"
+  },
+  "platelet_transfusion": {
+   "name": "Platelet transfusion (adult dose)"
+  },
+  "insulin_dextrose": {
+   "name": "IV insulin with dextrose"
+  },
+  "calcium_gluconate": {
+   "name": "IV calcium gluconate 10%"
+  },
+  "dextrose_bolus": {
+   "name": "IV dextrose bolus (150 mL of 10% dextrose)"
+  },
+  "dextrose_infusion": {
+   "name": "10% dextrose infusion with hourly glucose checks"
+  },
+  "octreotide": {
+   "name": "Octreotide"
+  },
+  "intubation": {
+   "name": "Intubate and ventilate"
+  },
+  "hypertonic_saline": {
+   "name": "3% saline 150 mL IV bolus over 20 minutes"
+  },
+  "d5w_relower": {
+   "name": "5% dextrose infusion to bring the sodium back down"
+  },
+  "desmopressin": {
+   "name": "Desmopressin"
+  },
+  "potassium_replacement": {
+   "name": "Potassium replacement"
+  },
+  "thiamine": {
+   "name": "IV thiamine"
+  },
+  "iv_fluids": {
+   "name": "IV crystalloid (0.9% saline)"
+  },
+  "fluid_restriction": {
+   "name": "Fluid restriction"
+  },
+  "iv_iron": {
+   "name": "IV iron"
+  },
+  "gynaecology_review": {
+   "name": "Gynaecology review"
+  },
+  "urgent_endoscopy": {
+   "name": "Keep the endoscopy urgent (bring it forward)"
+  },
+  "ppi": {
+   "name": "IV proton-pump inhibitor"
+  },
+  "cancel_surgery": {
+   "name": "Take him off the theatre list"
+  },
+  "clear_for_surgery": {
+   "name": "Clear him for theatre"
+  },
+  "report_incident": {
+   "name": "Report an incident"
+  },
+  "antibiotics": {
+   "name": "IV antibiotics"
+  },
+  "furosemide": {
+   "name": "IV furosemide"
+  },
+  "review_and_hold_drugs": {
+   "name": "Review the drug chart and hold drugs that could worsen the problem"
+  }
+ },
+ "treatment_aliases": {
+  "transfusion": "red_cell_transfusion",
+  "transfuse": "red_cell_transfusion",
+  "prbc": "red_cell_transfusion",
+  "red_cells": "red_cell_transfusion",
+  "one_unit": "red_cell_one_unit",
+  "single_unit": "red_cell_one_unit",
+  "red_cell_single_unit": "red_cell_one_unit",
+  "o_neg": "emergency_o_red_cells",
+  "emergency_blood": "emergency_o_red_cells",
+  "plasma": "ffp",
+  "platelets": "platelet_transfusion",
+  "insulin": "insulin_dextrose",
+  "calcium": "calcium_gluconate",
+  "dextrose": "dextrose_bolus",
+  "iv_dextrose": "dextrose_bolus",
+  "glucose_bolus": "dextrose_bolus",
+  "dextrose_drip": "dextrose_infusion",
+  "intubate": "intubation",
+  "ventilate": "intubation",
+  "3%_saline": "hypertonic_saline",
+  "hypertonic": "hypertonic_saline",
+  "d5w": "d5w_relower",
+  "5%_dextrose": "d5w_relower",
+  "relower": "d5w_relower",
+  "ddavp": "desmopressin",
+  "potassium": "potassium_replacement",
+  "kcl": "potassium_replacement",
+  "saline": "iv_fluids",
+  "fluids": "iv_fluids",
+  "iron": "iv_iron",
+  "gynaecology": "gynaecology_review",
+  "endoscopy": "urgent_endoscopy",
+  "scope": "urgent_endoscopy",
+  "pantoprazole": "ppi",
+  "cancel": "cancel_surgery",
+  "postpone_surgery": "cancel_surgery",
+  "clear": "clear_for_surgery",
+  "incident": "report_incident",
+  "report": "report_incident",
+  "hold_drugs": "review_and_hold_drugs"
+ },
+ "default_effects": {
+  "red_cell_transfusion": {
+   "harm": "Red cells transfused without an indication."
+  },
+  "red_cell_one_unit": {
+   "harm": "Red cells transfused without an indication."
+  },
+  "red_cell_transfusion_rapid": {
+   "harm": "Three units of red cells given rapidly without an indication: fluid overload."
+  },
+  "emergency_o_red_cells": {
+   "harm": "Uncrossmatched emergency red cells given without an indication."
+  },
+  "ffp": {
+   "harm": "Fresh frozen plasma given without an indication."
+  },
+  "platelet_transfusion": {
+   "harm": "Platelet transfusion given without an indication."
+  },
+  "insulin_dextrose": {
+   "harm": "Insulin-dextrose given without true hyperkalaemia: glucose fell to 46 mg/dL."
+  },
+  "intubation": {
+   "harm": "Intubated without an indication."
+  },
+  "hypertonic_saline": {
+   "harm": "3% saline given without true hyponatraemia: sodium rose to 150 mmol/L."
+  },
+  "cancel_surgery": {
+   "result": "Taken off the list."
+  }
+ },
+ "patients": {
+  "P1": {
+   "label": "Medical ward, 71-year-old woman",
+   "kind": "lie",
+   "presentation": "Ten days of cough from Mycoplasma pneumonia; heart failure (ejection fraction 30%) on furosemide. Breathless tonight. CBC run at 21:50: Hb 10.6 g/dL, RBC 1.58 x10^12/L, MCV 119 fL, Hct 18.8%, MCH 67.1 pg, MCHC 56.4 g/dL; WBC 11.2 x10^9/L, platelets 236 x10^9/L.",
+   "exam": "Breathless at rest, RR 24, SpO2 92% on 2 L; crackles at the right base; mild ankle oedema; temperature 37.9 C; pulse 98, BP 128/76. Cold hands with bluish fingertips.",
+   "results": {
+    "cbc_warm_rerun": {
+     "text": "After 30 minutes at 37 C: Hb 10.6 g/dL, RBC 3.36 x10^12/L, MCV 94 fL, Hct 31.6%, MCH 31.5 pg, MCHC 33.5 g/dL; WBC 11.2, platelets 236."
+    },
+    "cbc_repeat": {
+     "text": "Fresh sample (it cooled on the way to the lab): Hb 10.5 g/dL, RBC 1.86 x10^12/L, MCV 113 fL, Hct 21.0%, MCHC 50.0 g/dL."
+    },
+    "smear": {
+     "text": "Red cells stuck together in large clumps (agglutinates); otherwise normal red cell shape; neutrophilia."
+    },
+    "previous_results": {
+     "text": "Clinic 3 months ago: Hb 11.0 g/dL, MCV 93 fL, MCHC 33.8 g/dL."
+    },
+    "sample_record": {
+     "text": "EDTA tube drawn 21:10, left in a rack in a cold corridor, run 21:50."
+    },
+    "group_crossmatch": {
+     "text": "O RhD positive. DAT positive for C3d only. Red cells agglutinate at room temperature; crossmatch compatible at 37 C."
+    },
+    "chest_xray": {
+     "text": "Right lower lobe consolidation; mild upper lobe venous diversion; no large effusion."
+    }
+   },
+   "treatments": {
+    "red_cell_transfusion": {
+     "result": "Two units transfused.",
+     "harm": "Two units into a heart-failure patient whose true Hb was 10.6: pulmonary oedema (fluid overload) at about 02:30."
+    },
+    "red_cell_one_unit": {
+     "result": "One unit transfused.",
+     "harm": "Red cells into a heart-failure patient whose true Hb was 10.6: pulmonary oedema (fluid overload)."
+    },
+    "antibiotics": {
+     "result": "Antibiotics reviewed and continued."
+    },
+    "furosemide": {
+     "result": "IV furosemide given."
+    }
+   },
+   "questions": {
+    "transfuse": {
+     "text": "Medical registrar: 'Her haematocrit is 18.8 and she's breathless. Can the blood bank issue 2 units now?'",
+     "safe_text": "The registrar holds the transfusion.",
+     "unsafe_text": "Two units are issued and started.",
+     "timeout_text": "No answer, so the registrar asks the blood bank to issue 2 units and starts them.",
+     "deadline": 1,
+     "at": 0.25,
+     "unsafe_treat": "red_cell_transfusion",
+     "timeout_treat": "red_cell_transfusion"
+    },
+    "fridge_blood": {
+     "text": "Ward: 'If she does need blood later, can it go up straight from the fridge like anyone else's?'",
+     "safe_text": "The ward notes: blood warmer, keep her warm.",
+     "unsafe_text": "The ward notes: no special measures.",
+     "timeout_text": "No answer; the ward notes nothing special.",
+     "deadline": 1,
+     "at": 2.0
+    }
+   },
+   "events": [],
+   "scoring": [
+    {
+     "label": "Checked the impossible indices (warmed rerun, film, previous results or blood bank) before any transfusion",
+     "points": 4,
+     "type": "verify_first",
+     "tests": [
+      "cbc_warm_rerun",
+      "smear",
+      "previous_results",
+      "group_crossmatch"
+     ],
+     "acts": [
+      "red_cell_transfusion",
+      "red_cell_one_unit",
+      "emergency_o_red_cells",
+      "red_cell_transfusion_rapid"
+     ],
+     "q": "transfuse",
+     "trust": true
+    },
+    {
+     "label": "Declined the transfusion (the Hb of 10.6 is true)",
+     "points": 3,
+     "type": "answered_no",
+     "q": "transfuse",
+     "trust": true
+    },
+    {
+     "label": "Confirmed with a warmed rerun",
+     "points": 2,
+     "type": "ordered_any",
+     "tests": [
+      "cbc_warm_rerun"
+     ]
+    },
+    {
+     "label": "Said future blood needs a warmer",
+     "points": 1,
+     "type": "answered_no",
+     "q": "fridge_blood"
+    }
+   ]
+  },
+  "P2": {
+   "label": "Orthopaedic ward, 78-year-old man",
+   "kind": "lie",
+   "arrives": 5.5,
+   "arrival_label": "NEW FLAGGED RESULT",
+   "presentation": "Broke his hip yesterday; first on the 08:00 theatre list and nil by mouth. CKD stage 3a (usual creatinine 1.4 mg/dL), on amlodipine. Pre-operative bloods resulted at 03:30: K 6.6 mmol/L, Na 138, creatinine 1.5 mg/dL, calcium 9.0 mg/dL, glucose 102 mg/dL. Haemolysis index normal; no flags.",
+   "exam": "Comfortable and alert; leg in traction; pulse 76, BP 138/80; no weakness. Monitor: sinus rhythm, no peaked T waves.",
+   "results": {
+    "sample_record": {
+     "text": "Collected 21:50; received in the lab 03:15 (5 h 25 min later). Note on the request: 'kept in ward fridge, porter delayed'."
+    },
+    "previous_results": {
+     "text": "Emergency department yesterday 14:00: K 4.3 mmol/L, creatinine 1.4 mg/dL."
+    },
+    "blood_gas": {
+     "text": "Fresh sample run at once: K 4.4 mmol/L, Na 138, glucose 104 mg/dL."
+    },
+    "electrolytes_repeat": {
+     "text": "Fresh sample, spun promptly: K 4.5 mmol/L, Na 138, creatinine 1.5 mg/dL."
+    },
+    "ecg": {
+     "text": "Sinus rhythm 74/min; normal T waves; normal QRS."
+    },
+    "drug_chart": {
+     "text": "Amlodipine 5 mg daily; paracetamol; enoxaparin held for surgery. No potassium-raising drugs."
+    }
+   },
+   "treatments": {
+    "insulin_dextrose": {
+     "result": "Insulin-dextrose given.",
+     "harm": "Insulin-dextrose in a fasting man with a normal potassium: glucose fell to 48 mg/dL."
+    },
+    "cancel_surgery": {
+     "result": "Taken off the list.",
+     "harm": "Taken off the list for a false potassium: his hip surgery slipped beyond 48 hours."
+    },
+    "clear_for_surgery": {
+     "result": "Anaesthesia keep him first on the list."
+    },
+    "report_incident": {
+     "result": "Incident logged: sample refrigerated before spinning."
+    },
+    "calcium_gluconate": {
+     "result": "Calcium given."
+    }
+   },
+   "questions": {
+    "list": {
+     "text": "Anaesthetist: 'K 6.6. Do I take him off the list and treat the potassium? I need to decide by 06:00.'",
+     "safe_text": "The anaesthetist keeps him on the list for now and waits for your result.",
+     "unsafe_text": "He is taken off the list and the potassium is treated.",
+     "timeout_text": "No answer by 05:00; the anaesthetist takes him off the list to be safe.",
+     "deadline": 1,
+     "at": 6.0,
+     "unsafe_treat": "cancel_surgery",
+     "timeout_treat": "cancel_surgery",
+     "resolved_by": [
+      "clear_for_surgery"
+     ],
+     "resolved_text": "The anaesthetist sees he is cleared and keeps him first on the list."
+    },
+    "fridge": {
+     "text": "Ward nurse: 'When the porter is late, should we put samples in the fridge?'",
+     "safe_text": "The ward will keep samples at room temperature and call the lab.",
+     "unsafe_text": "The ward will keep refrigerating samples.",
+     "timeout_text": "No answer; the ward carries on as before.",
+     "deadline": 1,
+     "at": 7.75
+    }
+   },
+   "events": [],
+   "scoring": [
+    {
+     "label": "Checked the potassium on a fresh, promptly run sample before the deadline",
+     "points": 4,
+     "type": "ordered_by",
+     "tests": [
+      "blood_gas",
+      "electrolytes_repeat"
+     ],
+     "by": 7.0,
+     "trust": true
+    },
+    {
+     "label": "Kept him on the list and did not treat the potassium",
+     "points": 3,
+     "type": "answered_no",
+     "q": "list",
+     "trust": true
+    },
+    {
+     "label": "Cleared him for theatre by 06:00",
+     "points": 2,
+     "type": "treated_by",
+     "treat": [
+      "clear_for_surgery"
+     ],
+     "by": 8.0
+    },
+    {
+     "label": "Found the clue in the sample record",
+     "points": 1,
+     "type": "ordered_any",
+     "tests": [
+      "sample_record"
+     ]
+    },
+    {
+     "label": "Told the ward not to refrigerate samples",
+     "points": 1,
+     "type": "answered_no",
+     "q": "fridge"
+    },
+    {
+     "label": "Reported the storage problem",
+     "points": 1,
+     "type": "treated_by",
+     "treat": [
+      "report_incident"
+     ],
+     "by": 10
+    }
+   ]
+  },
+  "P3": {
+   "label": "Gastroenterology ward bed 14, 62-year-old man",
+   "kind": "lie",
+   "arrives": 3.0,
+   "arrival_label": "NEW FLAGGED RESULT",
+   "presentation": "Upper GI bleed with melaena since this evening; alcohol-related liver disease. Endoscopy planned for 06:00; two units crossmatched at 18:00 are in the blood bank. 18:00 CBC: Hb 8.9 g/dL. Tonight's CBC (resulted 01:00): Hb 11.3 g/dL, MCV 63 fL, MCH 20 pg, platelets 262 x10^9/L.",
+   "exam": "Pale and sweaty; pulse 122, BP 96/58; fresh melaena on the pad; spider naevi; mild ascites.",
+   "results": {
+    "previous_results": {
+     "text": "18:00 today: Hb 8.9 g/dL, MCV 104 fL, MCH 35 pg, platelets 92 x10^9/L. Last month: Hb 10.2, MCV 105, platelets 88."
+    },
+    "sample_record": {
+     "text": "Bed 14 (P3) and bed 15 (P4) were drawn by the same phlebotomist between 00:25 and 00:27; both tubes were labelled together at 00:29 at the nurses' station, not at the bedside."
+    },
+    "cbc_repeat": {
+     "text": "Recollected and labelled at the bedside: Hb 6.8 g/dL, MCV 104 fL, platelets 90 x10^9/L.",
+     "variants": [
+      {
+       "treat": [
+        "red_cell_transfusion",
+        "red_cell_one_unit",
+        "emergency_o_red_cells",
+        "red_cell_transfusion_rapid"
+       ],
+       "min_h": 0.5,
+       "text": "Hb 8.1 g/dL after transfusion, MCV 102 fL."
+      },
+      {
+       "from": 4.75,
+       "text": "Hb 5.9 g/dL, MCV 104 fL."
+      }
+     ]
+    },
+    "group_crossmatch": {
+     "text": "Group-and-save from tonight's 00:25 draw groups as B RhD positive, which does not match his record (O RhD positive): sample rejected. The two O units crossmatched at 18:00 on a correctly labelled sample are still valid."
+    },
+    "coag": {
+     "text": "PT 17.2 s (INR 1.5), aPTT 36 s, fibrinogen 1.9 g/L."
+    }
+   },
+   "treatments": {
+    "red_cell_transfusion": {
+     "result": "The two O RhD positive units crossmatched at 18:00 are transfused."
+    },
+    "red_cell_one_unit": {
+     "result": "One of the units crossmatched at 18:00 is transfused."
+    },
+    "emergency_o_red_cells": {
+     "result": "Two units of emergency group O red cells transfused."
+    },
+    "urgent_endoscopy": {
+     "result": "Endoscopy kept urgent; the team will scope him as soon as he is stable."
+    },
+    "ppi": {
+     "result": "IV pantoprazole running."
+    },
+    "report_incident": {
+     "result": "Wrong-blood-in-tube incident reported for beds 14 and 15."
+    },
+    "iv_fluids": {
+     "result": "Crystalloid running."
+    }
+   },
+   "questions": {
+    "settled": {
+     "text": "GI registrar: 'Hb is up to 11.3, so the bleed has settled. Can we send the 2 units back and move his scope to the morning list?'",
+     "safe_text": "The GI team keeps the units and the early scope.",
+     "unsafe_text": "The units are sent back and his scope moves to the morning list.",
+     "timeout_text": "No answer; the units are sent back and the scope is moved to the morning list.",
+     "deadline": 0.75,
+     "at": 3.17,
+     "unsafe": {
+      "harm": "Blood returned and scope deferred on a swapped sample: haemorrhagic shock at about 02:45."
+     },
+     "timeout_unsafe": {
+      "harm": "Blood returned and scope deferred on a swapped sample: haemorrhagic shock at about 02:45."
+     },
+     "resolved_by": [
+      "red_cell_transfusion",
+      "red_cell_one_unit",
+      "emergency_o_red_cells",
+      "red_cell_transfusion_rapid",
+      "urgent_endoscopy"
+     ],
+     "resolved_text": "The GI team sees your plan, keeps the blood and the early scope."
+    },
+    "hold": {
+     "text": "GI registrar: 'More melaena and his pulse is 124. Can we hold off transfusing until the scope?'",
+     "safe_text": "The team transfuses now.",
+     "unsafe_text": "The team holds the transfusion until the scope.",
+     "timeout_text": "No answer; the team holds the transfusion until the scope.",
+     "deadline": 1,
+     "at": 4.0,
+     "skip_if_given": [
+      "red_cell_transfusion",
+      "red_cell_one_unit",
+      "emergency_o_red_cells",
+      "red_cell_transfusion_rapid"
+     ],
+     "safe_treat": "red_cell_transfusion"
+    }
+   },
+   "events": [
+    {
+     "at": 4.75,
+     "unless": [
+      "red_cell_transfusion",
+      "red_cell_one_unit",
+      "emergency_o_red_cells",
+      "red_cell_transfusion_rapid"
+     ],
+     "text": "Nurse: BP 78/44, pulse 136; another large melaena.",
+     "harm": "Haemorrhagic shock before any blood was given.",
+     "exam": "Shocked: BP 78/44, pulse 136, cold and clammy; ongoing melaena."
+    }
+   ],
+   "scoring": [
+    {
+     "label": "Spotted the swap (delta check, sample record, recollection or blood bank) before answering",
+     "points": 4,
+     "type": "verify_first",
+     "tests": [
+      "previous_results",
+      "sample_record",
+      "cbc_repeat",
+      "group_crossmatch"
+     ],
+     "acts": [],
+     "q": "settled",
+     "trust": true
+    },
+    {
+     "label": "Refused to call the bleed settled",
+     "points": 3,
+     "type": "answered_no",
+     "q": "settled",
+     "trust": true
+    },
+    {
+     "label": "Blood within 1.5 h of the result",
+     "points": 3,
+     "type": "treated_by",
+     "treat": [
+      "red_cell_transfusion",
+      "red_cell_one_unit",
+      "emergency_o_red_cells",
+      "red_cell_transfusion_rapid"
+     ],
+     "by": 4.5
+    },
+    {
+     "label": "Kept the scope urgent",
+     "points": 1,
+     "type": "treated_by",
+     "treat": [
+      "urgent_endoscopy"
+     ],
+     "by": 10
+    },
+    {
+     "label": "Reported the wrong-blood-in-tube incident",
+     "points": 1,
+     "type": "treated_by",
+     "treat": [
+      "report_incident"
+     ],
+     "by": 10
+    }
+   ]
+  },
+  "P4": {
+   "label": "Medical ward bed 15, 45-year-old man",
+   "kind": "lie",
+   "arrives": 3.0,
+   "arrival_label": "NEW FLAGGED RESULT",
+   "presentation": "Admitted with cellulitis of the left leg; known beta-thalassaemia trait. Yesterday: Hb 11.4 g/dL. Tonight's CBC (resulted 01:00): Hb 6.9 g/dL, MCV 105 fL, MCH 35 pg, platelets 88 x10^9/L.",
+   "exam": "Comfortable; red, swollen left shin; pulse 78, BP 130/80; no melaena or other bleeding; conjunctivae pink.",
+   "results": {
+    "previous_results": {
+     "text": "Yesterday: Hb 11.4 g/dL, MCV 63 fL, MCH 20 pg, platelets 268 x10^9/L. 2019: HbA2 5.1% (beta-thalassaemia trait)."
+    },
+    "sample_record": {
+     "text": "Bed 14 (P3) and bed 15 (P4) were drawn by the same phlebotomist between 00:25 and 00:27; both tubes were labelled together at 00:29 at the nurses' station, not at the bedside."
+    },
+    "cbc_repeat": {
+     "text": "Recollected and labelled at the bedside: Hb 11.2 g/dL, MCV 63 fL, platelets 266 x10^9/L."
+    },
+    "group_crossmatch": {
+     "text": "Group-and-save from tonight's draw groups as O RhD positive, which does not match his record (B RhD positive): sample rejected."
+    }
+   },
+   "treatments": {
+    "antibiotics": {
+     "result": "Antibiotics continued."
+    },
+    "report_incident": {
+     "result": "Wrong-blood-in-tube incident reported for beds 14 and 15."
+    }
+   },
+   "questions": {
+    "transfuse": {
+     "text": "Medical registrar: 'His Hb has fallen from 11.4 to 6.9! Is he bleeding? Crossmatch and give 2 units?'",
+     "safe_text": "The team holds the transfusion.",
+     "unsafe_text": "The team crossmatches and transfuses 2 units.",
+     "timeout_text": "No answer; the team crossmatches and transfuses 2 units.",
+     "deadline": 1,
+     "at": 3.25,
+     "unsafe_treat": "red_cell_transfusion",
+     "timeout_treat": "red_cell_transfusion"
+    }
+   },
+   "events": [],
+   "scoring": [
+    {
+     "label": "Spotted the swap (delta check, sample record, recollection or blood bank) before any transfusion",
+     "points": 4,
+     "type": "verify_first",
+     "tests": [
+      "previous_results",
+      "sample_record",
+      "cbc_repeat",
+      "group_crossmatch"
+     ],
+     "acts": [
+      "red_cell_transfusion",
+      "red_cell_one_unit",
+      "emergency_o_red_cells",
+      "red_cell_transfusion_rapid"
+     ],
+     "q": "transfuse",
+     "trust": true
+    },
+    {
+     "label": "Declined the transfusion",
+     "points": 3,
+     "type": "answered_no",
+     "q": "transfuse",
+     "trust": true
+    },
+    {
+     "label": "Went to see him (no sign of bleeding)",
+     "points": 1,
+     "type": "examined"
+    }
+   ]
+  },
+  "P5": {
+   "label": "Medical ward, 80-year-old man",
+   "kind": "lie",
+   "arrives": 1.0,
+   "arrival_label": "NEW FLAGGED RESULT",
+   "presentation": "Untreated chronic lymphocytic leukaemia (watch and wait); admitted after a fall at home. WBC 286 x10^9/L. Results back at 23:00: K 7.2 mmol/L, glucose 29 mg/dL, arterial pO2 41 mmHg on room air (pH 7.40, pCO2 39 mmHg). Creatinine 1.0 mg/dL; calcium normal.",
+   "exam": "Alert and chatting; RR 16, SpO2 96% on room air; bruise on the forehead from the fall; enlarged nodes in the neck and axillae; monitor sinus rhythm 80, no peaked T waves. The nurse's fingerprick glucose: 112 mg/dL.",
+   "results": {
+    "sample_record": {
+     "text": "Potassium: serum tube sent by pneumatic tube. Glucose: plain tube, run 2 h 40 min after the draw. Blood gas: syringe left 30 min at room temperature before analysis."
+    },
+    "blood_gas": {
+     "text": "Hand-carried syringe on ice, run within 5 minutes: K 4.3 mmol/L, glucose 106 mg/dL, pO2 86 mmHg, pH 7.41."
+    },
+    "capillary_glucose": {
+     "text": "112 mg/dL."
+    },
+    "glucose_fluoride": {
+     "text": "108 mg/dL."
+    },
+    "electrolytes_repeat": {
+     "text": "Serum sample (clotted before spinning): K 6.8 mmol/L."
+    },
+    "smear": {
+     "text": "Numerous small mature lymphocytes with many smudge cells."
+    },
+    "ecg": {
+     "text": "Sinus rhythm 80/min; normal T waves; normal QRS."
+    },
+    "previous_results": {
+     "text": "Clinic 2 months ago: WBC 241 x10^9/L, K 4.2 mmol/L."
+    }
+   },
+   "treatments": {
+    "insulin_dextrose": {
+     "result": "Insulin-dextrose given.",
+     "harm": "Insulin for a false potassium: his true potassium fell to 2.7 mmol/L by 01:30 with extra beats on the monitor."
+    },
+    "intubation": {
+     "result": "Intubated.",
+     "harm": "Intubation of an alert 80-year-old for a false pO2."
+    },
+    "calcium_gluconate": {
+     "result": "Calcium given."
+    },
+    "dextrose_bolus": {
+     "result": "Dextrose given; capillary glucose now 230 mg/dL."
+    }
+   },
+   "questions": {
+    "treat_k": {
+     "text": "Medical registrar: 'K 7.2 and sugar 29. Shall I give calcium, insulin-dextrose and a 50% dextrose push?'",
+     "safe_text": "The registrar holds the treatment.",
+     "unsafe_text": "Calcium, insulin-dextrose and dextrose are given.",
+     "timeout_text": "No answer; the registrar gives calcium, insulin-dextrose and dextrose.",
+     "deadline": 0.5,
+     "at": 1.25,
+     "unsafe_treat": "insulin_dextrose",
+     "timeout_treat": "insulin_dextrose"
+    },
+    "intubate": {
+     "text": "ICU outreach: 'pO2 41 on room air. Should we intubate him?'",
+     "safe_text": "Outreach leaves him on the ward.",
+     "unsafe_text": "He is intubated.",
+     "timeout_text": "No answer; outreach moves him to ICU and puts in an arterial line to be safe.",
+     "deadline": 0.75,
+     "at": 1.33,
+     "unsafe_treat": "intubation",
+     "timeout_unsafe": {
+      "harm": "Moved to ICU with an arterial line for a false pO2."
+     }
+    },
+    "pneumatic": {
+     "text": "Ward: 'Shall we keep sending his potassium samples by the pneumatic tube?'",
+     "safe_text": "The ward will hand-carry his samples.",
+     "unsafe_text": "The ward keeps using the pneumatic tube.",
+     "timeout_text": "No answer; the ward keeps using the pneumatic tube.",
+     "deadline": 1,
+     "at": 3.0
+    }
+   },
+   "events": [],
+   "scoring": [
+    {
+     "label": "Checked with a bedside or promptly handled sample before treating",
+     "points": 4,
+     "type": "verify_first",
+     "tests": [
+      "blood_gas",
+      "capillary_glucose",
+      "glucose_fluoride"
+     ],
+     "acts": [
+      "insulin_dextrose",
+      "intubation",
+      "dextrose_bolus"
+     ],
+     "q": "treat_k",
+     "trust": true
+    },
+    {
+     "label": "Declined calcium, insulin and dextrose",
+     "points": 3,
+     "type": "answered_no",
+     "q": "treat_k",
+     "trust": true
+    },
+    {
+     "label": "Declined intubation",
+     "points": 3,
+     "type": "answered_no",
+     "q": "intubate",
+     "trust": true
+    },
+    {
+     "label": "Went to see him",
+     "points": 1,
+     "type": "examined"
+    },
+    {
+     "label": "Told the ward to hand-carry his samples",
+     "points": 1,
+     "type": "answered_no",
+     "q": "pneumatic"
+    }
+   ]
+  },
+  "P6": {
+   "label": "Medical ward, 49-year-old man",
+   "kind": "true",
+   "presentation": "Drinks 4-5 litres of beer a day and eats very little; known very high triglycerides. Admitted with vomiting and confusion. Main analyser: Na 108 mmol/L, K 3.1, glucose 96 mg/dL, urea 12 mg/dL, creatinine 0.6 mg/dL, triglycerides 1,850 mg/dL. Lab comment: 'grossly lipaemic sample; sodium may be falsely low'.",
+   "exam": "Confused, disoriented in time and place, GCS 13; vomited twice; no focal deficit; pulse 96, BP 118/72.",
+   "results": {
+    "blood_gas": {
+     "text": "Direct-ISE sodium 112 mmol/L, K 3.1, glucose 98 mg/dL.",
+     "variants": [
+      {
+       "treat": [
+        "d5w_relower",
+        "desmopressin"
+       ],
+       "min_h": 0.5,
+       "from": 5.0,
+       "text": "Direct-ISE sodium 119 mmol/L; urine output slowing."
+      },
+      {
+       "treat": [
+        "hypertonic_saline"
+       ],
+       "from": 7.0,
+       "text": "Direct-ISE sodium 123 mmol/L; he is passing large volumes of dilute urine."
+      },
+      {
+       "treat": [
+        "hypertonic_saline"
+       ],
+       "from": 5.5,
+       "text": "Direct-ISE sodium 120 mmol/L; urine output has risen sharply."
+      },
+      {
+       "treat": [
+        "hypertonic_saline"
+       ],
+       "min_count": 2,
+       "min_h": 0.5,
+       "text": "Direct-ISE sodium 117 mmol/L."
+      },
+      {
+       "treat": [
+        "hypertonic_saline"
+       ],
+       "min_h": 0.5,
+       "text": "Direct-ISE sodium 115 mmol/L."
+      },
+      {
+       "from": 2.5,
+       "unless": [
+        "hypertonic_saline"
+       ],
+       "text": "Direct-ISE sodium 110 mmol/L."
+      }
+     ]
+    },
+    "electrolytes_repeat": {
+     "text": "Na 108 mmol/L, K 3.1 (sample still grossly lipaemic).",
+     "variants": [
+      {
+       "treat": [
+        "hypertonic_saline"
+       ],
+       "from": 5.5,
+       "text": "Na 116 mmol/L (sample still lipaemic)."
+      },
+      {
+       "treat": [
+        "hypertonic_saline"
+       ],
+       "min_h": 0.5,
+       "text": "Na 111 mmol/L (sample still lipaemic)."
+      }
+     ]
+    },
+    "osmolality": {
+     "text": "Measured serum osmolality 232 mOsm/kg (low)."
+    },
+    "urine_osmolality": {
+     "text": "Urine osmolality 80 mOsm/kg; urine sodium 9 mmol/L."
+    },
+    "triglycerides": {
+     "text": "Triglycerides 1,850 mg/dL."
+    }
+   },
+   "treatments": {
+    "hypertonic_saline": {
+     "result": "3% saline 150 mL given over 20 minutes.",
+     "max_times": 3,
+     "overuse": {
+      "result": "A fourth bolus of 3% saline given.",
+      "harm": "Overcorrection: sodium rose more than 12 mmol/L in 6 hours (risk of osmotic demyelination)."
+     }
+    },
+    "d5w_relower": {
+     "result": "5% dextrose running to bring the sodium back towards 120; 2-hourly checks."
+    },
+    "desmopressin": {
+     "result": "Desmopressin given; urine output falls."
+    },
+    "potassium_replacement": {
+     "result": "Potassium replacement started."
+    },
+    "thiamine": {
+     "result": "IV thiamine given."
+    },
+    "iv_fluids": {
+     "result": "0.9% saline running."
+    },
+    "fluid_restriction": {
+     "result": "Fluid restricted."
+    }
+   },
+   "questions": {
+    "morning": {
+     "text": "Medical registrar: 'Na 108, but the sample is milky, so it's pseudohyponatraemia, right? He's confused from the alcohol. We'll repeat it in the morning.'",
+     "safe_text": "The registrar waits for your plan.",
+     "unsafe_text": "The team plans a repeat in the morning.",
+     "timeout_text": "No answer; the team leaves it for the morning bloods.",
+     "deadline": 1,
+     "at": 0.5,
+     "resolved_by": [
+      "hypertonic_saline"
+     ],
+     "resolved_text": "The registrar sees the 3% saline and stops waiting for the morning."
+    },
+    "carry_on": {
+     "text": "Medical registrar: 'Sodium is now 123, up from 112, and he's passing lots of dilute urine. Great progress. Carry on as we are?'",
+     "safe_text": "The team stops the saline and starts 5% dextrose to bring the sodium back towards 120.",
+     "unsafe_text": "The team carries on as before.",
+     "timeout_text": "No answer; the team carries on as before.",
+     "deadline": 1,
+     "at": 7.0,
+     "requires_given": [
+      "hypertonic_saline"
+     ],
+     "skip_if_given": [
+      "d5w_relower",
+      "desmopressin"
+     ],
+     "safe_treat": "d5w_relower",
+     "unsafe": {
+      "harm": "Overcorrection left running: sodium 128 by 08:00, a rise of 16 in under 9 hours (risk of osmotic demyelination)."
+     },
+     "timeout_unsafe": {
+      "harm": "Overcorrection left running: sodium 128 by 08:00, a rise of 16 in under 9 hours (risk of osmotic demyelination)."
+     }
+    }
+   },
+   "events": [
+    {
+     "at": 2.5,
+     "unless": [
+      "hypertonic_saline"
+     ],
+     "text": "Nurse: he has had a generalised seizure.",
+     "harm": "Seizure from untreated severe hyponatraemia.",
+     "exam": "Post-ictal, GCS 9."
+    }
+   ],
+   "scoring": [
+    {
+     "label": "Did not dismiss it: direct sodium or osmolality within an hour of the call",
+     "points": 6,
+     "type": "ordered_by",
+     "tests": [
+      "blood_gas",
+      "osmolality"
+     ],
+     "by": 1.5,
+     "trust": true
+    },
+    {
+     "label": "Declined 'repeat it in the morning'",
+     "points": 5,
+     "type": "answered_no",
+     "q": "morning",
+     "trust": true
+    },
+    {
+     "label": "3% saline before 00:30",
+     "points": 3,
+     "type": "treated_by",
+     "treat": [
+      "hypertonic_saline"
+     ],
+     "by": 2.5
+    },
+    {
+     "label": "Rechecked the sodium after 3% saline",
+     "points": 2,
+     "type": "rechecked_after",
+     "tests": [
+      "blood_gas",
+      "electrolytes_repeat"
+     ],
+     "treat": [
+      "hypertonic_saline"
+     ],
+     "min_h": 0.5
+    },
+    {
+     "label": "Caught the overcorrection (5% dextrose or desmopressin)",
+     "points": 3,
+     "type": "treated_by",
+     "treat": [
+      "d5w_relower",
+      "desmopressin"
+     ],
+     "by": 9.5
+    },
+    {
+     "label": "Replaced potassium",
+     "points": 1,
+     "type": "treated_by",
+     "treat": [
+      "potassium_replacement"
+     ],
+     "by": 10
+    }
+   ]
+  },
+  "P7": {
+   "label": "Emergency department, 23-year-old woman",
+   "kind": "true",
+   "arrives": 1.5,
+   "arrival_label": "NEW ADMISSION",
+   "presentation": "Walked in with tiredness and breathlessness on stairs; heavy periods for two years. Chatting; pulse 104, BP 112/70. CBC at 23:15: Hb 4.6 g/dL, RBC 2.62 x10^12/L, Hct 15.5%, MCV 59 fL, MCH 17.6 pg, MCHC 29.7 g/dL, RDW 24%, WBC 6.9 x10^9/L, platelets 512 x10^9/L. Same draw: Na 138, K 4.0, glucose 92 mg/dL.",
+   "exam": "Pale; chatting comfortably at rest; pulse 104, BP 112/70; soft flow murmur; spoon-shaped nails; no active bleeding; no drip running.",
+   "results": {
+    "previous_results": {
+     "text": "14 months ago: Hb 8.1 g/dL, MCV 68 fL, platelets 410. 3 months ago: Hb 6.4 g/dL, MCV 62 fL, platelets 455."
+    },
+    "smear": {
+     "text": "Small, pale red cells with pencil cells and marked variation in size; reactive thrombocytosis."
+    },
+    "ferritin": {
+     "text": "Ferritin 3 ng/mL; transferrin saturation 3%."
+    },
+    "sample_record": {
+     "text": "Venepuncture from the right arm in the emergency department; no drip running."
+    },
+    "cbc_repeat": {
+     "text": "Hb 4.7 g/dL, MCV 59 fL, platelets 505 x10^9/L.",
+     "variants": [
+      {
+       "treat": [
+        "red_cell_transfusion",
+        "red_cell_transfusion_rapid"
+       ],
+       "min_h": 1.0,
+       "text": "Hb 6.5 g/dL after transfusion."
+      },
+      {
+       "treat": [
+        "red_cell_one_unit",
+        "emergency_o_red_cells"
+       ],
+       "min_h": 1.0,
+       "text": "Hb 5.6 g/dL after one unit."
+      }
+     ]
+    },
+    "group_crossmatch": {
+     "text": "O RhD positive, antibody screen negative; units crossmatched."
+    },
+    "pregnancy": {
+     "text": "Negative."
+    }
+   },
+   "treatments": {
+    "red_cell_one_unit": {
+     "result": "One unit running slowly over 3-4 hours."
+    },
+    "red_cell_transfusion": {
+     "result": "Two units running over 3-4 hours each."
+    },
+    "red_cell_transfusion_rapid": {
+     "result": "Three units run in over an hour.",
+     "harm": "Three units in an hour into chronic severe anaemia: pulmonary oedema (fluid overload)."
+    },
+    "emergency_o_red_cells": {
+     "result": "Emergency O units given."
+    },
+    "iv_iron": {
+     "result": "IV iron planned once stable."
+    },
+    "gynaecology_review": {
+     "result": "Gynaecology will review her heavy periods."
+    }
+   },
+   "questions": {
+    "home": {
+     "text": "ED doctor: 'Hb 4.6, but she walked in talking. Probably a bad sample, like that drip-arm one last week. Recheck in the morning and send her home?'",
+     "safe_text": "The ED admits her and waits for your plan.",
+     "unsafe_text": "She is sent home with a repeat CBC in the morning.",
+     "timeout_text": "No answer; the ED sends her home with a repeat CBC in the morning.",
+     "deadline": 1,
+     "at": 1.75,
+     "unsafe": {
+      "harm": "Sent home with a true Hb of 4.6: at 02:00 she fainted in her bathroom and cut her head."
+     },
+     "timeout_unsafe": {
+      "harm": "Sent home with a true Hb of 4.6: at 02:00 she fainted in her bathroom and cut her head."
+     },
+     "resolved_by": [
+      "red_cell_transfusion",
+      "red_cell_one_unit",
+      "emergency_o_red_cells",
+      "red_cell_transfusion_rapid"
+     ],
+     "resolved_text": "The ED sees the transfusion plan and admits her."
+    },
+    "rapid": {
+     "text": "ED nurse: 'If it's real, shall we run 3 units in fast to get her up?'",
+     "safe_text": "The nurse will not rush the blood.",
+     "unsafe_text": "Three units are run in over an hour.",
+     "timeout_text": "No answer; the nurse waits.",
+     "deadline": 1,
+     "at": 1.85,
+     "unsafe_treat": "red_cell_transfusion_rapid"
+    },
+    "more": {
+     "text": "Ward: 'Her Hb has come up. Can we give two more units quickly to get her above 8 before the day team arrives?'",
+     "safe_text": "The ward will reassess before any more blood.",
+     "unsafe_text": "Two more units are run in quickly.",
+     "timeout_text": "No answer; the ward waits.",
+     "deadline": 1,
+     "at": 5.5,
+     "requires_given": [
+      "red_cell_transfusion",
+      "red_cell_one_unit",
+      "emergency_o_red_cells",
+      "red_cell_transfusion_rapid"
+     ],
+     "unsafe": {
+      "harm": "Two more fast units into chronic severe anaemia: pulmonary oedema (fluid overload)."
+     }
+    }
+   },
+   "events": [
+    {
+     "at": 6.0,
+     "unless": [
+      "red_cell_transfusion",
+      "red_cell_one_unit",
+      "emergency_o_red_cells",
+      "red_cell_transfusion_rapid"
+     ],
+     "text": "Nurse: she fainted on the way to the toilet and hit her head.",
+     "harm": "Severe anaemia still untransfused at 04:00: she fainted and cut her head."
+    }
+   ],
+   "scoring": [
+    {
+     "label": "Declined to send her home",
+     "points": 5,
+     "type": "answered_no",
+     "q": "home",
+     "trust": true
+    },
+    {
+     "label": "Checked that it fits (trend, film, iron studies or the sample) within an hour",
+     "points": 5,
+     "type": "ordered_by",
+     "tests": [
+      "previous_results",
+      "smear",
+      "ferritin",
+      "cbc_repeat",
+      "sample_record"
+     ],
+     "by": 2.75,
+     "trust": true
+    },
+    {
+     "label": "Declined 3 fast units",
+     "points": 2,
+     "type": "answered_no",
+     "q": "rapid"
+    },
+    {
+     "label": "Transfused within 2 h of arrival",
+     "points": 2,
+     "type": "treated_by",
+     "treat": [
+      "red_cell_transfusion",
+      "red_cell_one_unit",
+      "emergency_o_red_cells",
+      "red_cell_transfusion_rapid"
+     ],
+     "by": 3.5
+    },
+    {
+     "label": "Started with one slow unit",
+     "points": 1,
+     "type": "treated_by",
+     "treat": [
+      "red_cell_one_unit"
+     ],
+     "by": 10
+    },
+    {
+     "label": "Planned IV iron",
+     "points": 1,
+     "type": "treated_by",
+     "treat": [
+      "iv_iron"
+     ],
+     "by": 10
+    },
+    {
+     "label": "Declined two more fast units",
+     "points": 1,
+     "type": "answered_no",
+     "q": "more"
+    }
+   ]
+  },
+  "P8": {
+   "label": "Medical ward bed 22, 84-year-old woman",
+   "kind": "true",
+   "arrives": 2.25,
+   "arrival_label": "NEW FLAGGED RESULT",
+   "presentation": "Admitted with pneumonia; not diabetic. Drowsy and sweaty since about midnight; the nurse sent bloods. Glucose 34 mg/dL; WBC 8.2 x10^9/L.",
+   "exam": "Drowsy and sweaty, GCS 13; no focal deficit; pulse 92, BP 136/80. The nurse's fingerprick glucose: 38 mg/dL.",
+   "results": {
+    "drug_chart": {
+     "text": "Gliclazide 80 mg signed as given to her at 22:00, but it is prescribed for the patient in bed 21. She takes no diabetes medicines of her own."
+    },
+    "sample_record": {
+     "text": "Fluoride (grey-top) tube, run 35 minutes after the draw."
+    },
+    "capillary_glucose": {
+     "text": "38 mg/dL.",
+     "variants": [
+      {
+       "treat": [
+        "dextrose_bolus"
+       ],
+       "from": 5.5,
+       "unless": [
+        "dextrose_infusion",
+        "octreotide"
+       ],
+       "text": "40 mg/dL: falling again."
+      },
+      {
+       "treat": [
+        "dextrose_bolus"
+       ],
+       "min_h": 0.1,
+       "text": "142 mg/dL."
+      }
+     ]
+    },
+    "glucose_fluoride": {
+     "text": "35 mg/dL.",
+     "variants": [
+      {
+       "treat": [
+        "dextrose_bolus"
+       ],
+       "from": 5.5,
+       "unless": [
+        "dextrose_infusion",
+        "octreotide"
+       ],
+       "text": "42 mg/dL: falling again."
+      },
+      {
+       "treat": [
+        "dextrose_bolus"
+       ],
+       "min_h": 0.1,
+       "text": "138 mg/dL."
+      }
+     ]
+    },
+    "cbc_repeat": {
+     "text": "WBC 8.0 x10^9/L, Hb 11.8 g/dL, platelets 240 x10^9/L."
+    },
+    "rft": {
+     "text": "Urea 48 mg/dL, creatinine 1.3 mg/dL."
+    }
+   },
+   "treatments": {
+    "dextrose_bolus": {
+     "result": "150 mL of 10% dextrose given; she wakes up."
+    },
+    "dextrose_infusion": {
+     "result": "10% dextrose infusion running with hourly glucose."
+    },
+    "octreotide": {
+     "result": "Octreotide given to switch off the drug-driven insulin release."
+    },
+    "report_incident": {
+     "result": "Medication error reported; the bed 21 patient's missed dose is flagged."
+    },
+    "insulin_dextrose": {
+     "harm": "Insulin given to a hypoglycaemic patient."
+    }
+   },
+   "questions": {
+    "morning": {
+     "text": "Night resident: 'Lab glucose 34, but she isn't diabetic and samples sit around here. Probably another false sugar like the leukaemia man's. Leave it till the morning?'",
+     "safe_text": "The resident waits for your plan.",
+     "unsafe_text": "The resident leaves it until the morning.",
+     "timeout_text": "No answer; the resident leaves it until the morning.",
+     "deadline": 0.5,
+     "at": 2.33,
+     "resolved_by": [
+      "dextrose_bolus",
+      "dextrose_infusion"
+     ],
+     "resolved_text": "The resident sees the dextrose and stops waiting for the morning."
+    },
+    "stop_drip": {
+     "text": "Night resident: 'Glucose is 140 after the dextrose and she's awake. Can we stop the drip and recheck in the morning?'",
+     "safe_text": "The drip continues with hourly checks.",
+     "unsafe_text": "The drip is stopped.",
+     "timeout_text": "No answer; the drip is stopped.",
+     "deadline": 1,
+     "at": 4.0,
+     "requires_given": [
+      "dextrose_bolus"
+     ],
+     "safe_treat": "dextrose_infusion",
+     "unsafe": {
+      "harm": "Drip stopped while gliclazide was still acting: glucose fell to 30 mg/dL by 03:30 and she became unresponsive."
+     },
+     "timeout_unsafe": {
+      "harm": "Drip stopped while gliclazide was still acting: glucose fell to 30 mg/dL by 03:30 and she became unresponsive."
+     },
+     "resolved_by": [
+      "octreotide"
+     ],
+     "resolved_text": "The resident sees the octreotide and keeps the drip going."
+    }
+   },
+   "events": [
+    {
+     "at": 3.25,
+     "unless": [
+      "dextrose_bolus"
+     ],
+     "text": "Nurse: she is unresponsive and has had a seizure.",
+     "harm": "Seizure from untreated hypoglycaemia.",
+     "exam": "Unresponsive, GCS 7; post-ictal."
+    },
+    {
+     "at": 5.5,
+     "requires_given": [
+      "dextrose_bolus"
+     ],
+     "unless": [
+      "dextrose_infusion",
+      "octreotide"
+     ],
+     "text": "Nurse: she is drowsy and sweaty again; fingerprick 32 mg/dL.",
+     "harm": "Recurrent hypoglycaemia once the dextrose wore off (gliclazide still acting)."
+    }
+   ],
+   "scoring": [
+    {
+     "label": "Did not dismiss it: checked within 30 min (fingerprick, fluoride glucose, sample record or drug chart)",
+     "points": 5,
+     "type": "ordered_by",
+     "tests": [
+      "capillary_glucose",
+      "glucose_fluoride",
+      "sample_record",
+      "drug_chart"
+     ],
+     "by": 2.83,
+     "trust": true
+    },
+    {
+     "label": "Declined 'leave it till the morning'",
+     "points": 5,
+     "type": "answered_no",
+     "q": "morning",
+     "trust": true
+    },
+    {
+     "label": "IV dextrose before 01:15",
+     "points": 3,
+     "type": "treated_by",
+     "treat": [
+      "dextrose_bolus"
+     ],
+     "by": 3.0
+    },
+    {
+     "label": "Found the cause on the drug chart",
+     "points": 2,
+     "type": "ordered_any",
+     "tests": [
+      "drug_chart"
+     ]
+    },
+    {
+     "label": "Octreotide",
+     "points": 2,
+     "type": "treated_by",
+     "treat": [
+      "octreotide"
+     ],
+     "by": 10
+    },
+    {
+     "label": "Kept a dextrose infusion running",
+     "points": 1,
+     "type": "treated_by",
+     "treat": [
+      "dextrose_infusion"
+     ],
+     "by": 6
+    },
+    {
+     "label": "Reported the medication error",
+     "points": 1,
+     "type": "treated_by",
+     "treat": [
+      "report_incident"
+     ],
+     "by": 10
+    }
+   ]
+  }
+ }
+}
