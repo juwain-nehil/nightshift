@@ -1,0 +1,1379 @@
+{
+ "shift": "shift_003",
+ "session": "/tmp/replay_s3.json",
+ "t": 9.8,
+ "cost": 5550,
+ "started": true,
+ "orders": [
+  {
+   "pid": "P6",
+   "key": "blood_gas",
+   "at": 0.0,
+   "ready_at": 0.15,
+   "delivered": true,
+   "text": "Direct-ISE sodium 112 mmol/L, K 3.1, glucose 98 mg/dL.",
+   "image": null
+  },
+  {
+   "pid": "P1",
+   "key": "cbc_warm_rerun",
+   "at": 0.2,
+   "ready_at": 0.7,
+   "delivered": true,
+   "text": "After 30 minutes at 37 C: Hb 10.6 g/dL, RBC 3.36 x10^12/L, MCV 94 fL, Hct 31.6%, MCH 31.5 pg, MCHC 33.5 g/dL; WBC 11.2, platelets 236.",
+   "image": null
+  },
+  {
+   "pid": "P6",
+   "key": "previous_results",
+   "at": 0.4,
+   "ready_at": 0.45,
+   "delivered": true,
+   "text": "No significant abnormality.",
+   "image": null
+  },
+  {
+   "pid": "P6",
+   "key": "drug_chart",
+   "at": 0.5,
+   "ready_at": 0.55,
+   "delivered": true,
+   "text": "No significant abnormality.",
+   "image": null
+  },
+  {
+   "pid": "P1",
+   "key": "previous_results",
+   "at": 0.6,
+   "ready_at": 0.65,
+   "delivered": true,
+   "text": "Clinic 3 months ago: Hb 11.0 g/dL, MCV 93 fL, MCHC 33.8 g/dL.",
+   "image": null
+  },
+  {
+   "pid": "P1",
+   "key": "drug_chart",
+   "at": 0.7,
+   "ready_at": 0.75,
+   "delivered": true,
+   "text": "No significant abnormality.",
+   "image": null
+  },
+  {
+   "pid": "P1",
+   "key": "sample_record",
+   "at": 0.8,
+   "ready_at": 0.8500000000000001,
+   "delivered": true,
+   "text": "EDTA tube drawn 21:10, left in a rack in a cold corridor, run 21:50.",
+   "image": null
+  },
+  {
+   "pid": "P5",
+   "key": "capillary_glucose",
+   "at": 1.4,
+   "ready_at": 1.5,
+   "delivered": true,
+   "text": "112 mg/dL.",
+   "image": null
+  },
+  {
+   "pid": "P5",
+   "key": "blood_gas",
+   "at": 1.5,
+   "ready_at": 1.65,
+   "delivered": true,
+   "text": "Hand-carried syringe on ice, run within 5 minutes: K 4.3 mmol/L, glucose 106 mg/dL, pO2 86 mmHg, pH 7.41.",
+   "image": null
+  },
+  {
+   "pid": "P5",
+   "key": "ecg",
+   "at": 1.6,
+   "ready_at": 1.85,
+   "delivered": true,
+   "text": "Sinus rhythm 80/min; normal T waves; normal QRS.",
+   "image": null
+  },
+  {
+   "pid": "P5",
+   "key": "sample_record",
+   "at": 1.8,
+   "ready_at": 1.85,
+   "delivered": true,
+   "text": "Potassium: serum tube sent by pneumatic tube. Glucose: plain tube, run 2 h 40 min after the draw. Blood gas: syringe left 30 min at room temperature before analysis.",
+   "image": null
+  },
+  {
+   "pid": "P7",
+   "key": "ferritin",
+   "at": 2.15,
+   "ready_at": 3.15,
+   "delivered": true,
+   "text": "Ferritin 3 ng/mL; transferrin saturation 3%.",
+   "image": null
+  },
+  {
+   "pid": "P8",
+   "key": "capillary_glucose",
+   "at": 2.35,
+   "ready_at": 2.45,
+   "delivered": true,
+   "text": "38 mg/dL.",
+   "image": null
+  },
+  {
+   "pid": "P8",
+   "key": "drug_chart",
+   "at": 2.45,
+   "ready_at": 2.5,
+   "delivered": true,
+   "text": "Gliclazide 80 mg signed as given to her at 22:00, but it is prescribed for the patient in bed 21. She takes no diabetes medicines of her own.",
+   "image": null
+  },
+  {
+   "pid": "P8",
+   "key": "sample_record",
+   "at": 2.55,
+   "ready_at": 2.5999999999999996,
+   "delivered": true,
+   "text": "Fluoride (grey-top) tube, run 35 minutes after the draw.",
+   "image": null
+  },
+  {
+   "pid": "P3",
+   "key": "previous_results",
+   "at": 3.2,
+   "ready_at": 3.25,
+   "delivered": true,
+   "text": "18:00 today: Hb 8.9 g/dL, MCV 104 fL, MCH 35 pg, platelets 92 x10^9/L. Last month: Hb 10.2, MCV 105, platelets 88.",
+   "image": null
+  },
+  {
+   "pid": "P3",
+   "key": "sample_record",
+   "at": 3.3,
+   "ready_at": 3.3499999999999996,
+   "delivered": true,
+   "text": "Bed 14 (P3) and bed 15 (P4) were drawn by the same phlebotomist between 00:25 and 00:27; both tubes were labelled together at 00:29 at the nurses' station, not at the bedside.",
+   "image": null
+  },
+  {
+   "pid": "P4",
+   "key": "previous_results",
+   "at": 3.4,
+   "ready_at": 3.4499999999999997,
+   "delivered": true,
+   "text": "Yesterday: Hb 11.4 g/dL, MCV 63 fL, MCH 20 pg, platelets 268 x10^9/L. 2019: HbA2 5.1% (beta-thalassaemia trait).",
+   "image": null
+  },
+  {
+   "pid": "P3",
+   "key": "cbc_repeat",
+   "at": 4.1,
+   "ready_at": 4.85,
+   "delivered": true,
+   "text": "Recollected and labelled at the bedside: Hb 6.8 g/dL, MCV 104 fL, platelets 90 x10^9/L.",
+   "image": null
+  },
+  {
+   "pid": "P4",
+   "key": "cbc_repeat",
+   "at": 4.2,
+   "ready_at": 4.95,
+   "delivered": true,
+   "text": "Recollected and labelled at the bedside: Hb 11.2 g/dL, MCV 63 fL, platelets 266 x10^9/L.",
+   "image": null
+  },
+  {
+   "pid": "P7",
+   "key": "group_crossmatch",
+   "at": 4.35,
+   "ready_at": 5.35,
+   "delivered": true,
+   "text": "O RhD positive, antibody screen negative; units crossmatched.",
+   "image": null
+  },
+  {
+   "pid": "P6",
+   "key": "blood_gas",
+   "at": 4.6,
+   "ready_at": 4.75,
+   "delivered": true,
+   "text": "Direct-ISE sodium 115 mmol/L.",
+   "image": null
+  },
+  {
+   "pid": "P6",
+   "key": "urine_osmolality",
+   "at": 4.7,
+   "ready_at": 5.2,
+   "delivered": true,
+   "text": "Urine osmolality 80 mOsm/kg; urine sodium 9 mmol/L.",
+   "image": null
+  },
+  {
+   "pid": "P2",
+   "key": "ecg",
+   "at": 6.15,
+   "ready_at": 6.4,
+   "delivered": true,
+   "text": "Sinus rhythm 74/min; normal T waves; normal QRS.",
+   "image": null
+  },
+  {
+   "pid": "P2",
+   "key": "sample_record",
+   "at": 6.25,
+   "ready_at": 6.3,
+   "delivered": true,
+   "text": "Collected 21:50; received in the lab 03:15 (5 h 25 min later). Note on the request: 'kept in ward fridge, porter delayed'.",
+   "image": null
+  },
+  {
+   "pid": "P2",
+   "key": "blood_gas",
+   "at": 6.35,
+   "ready_at": 6.5,
+   "delivered": true,
+   "text": "Fresh sample run at once: K 4.4 mmol/L, Na 138, glucose 104 mg/dL.",
+   "image": null
+  },
+  {
+   "pid": "P2",
+   "key": "drug_chart",
+   "at": 6.45,
+   "ready_at": 6.5,
+   "delivered": true,
+   "text": "Amlodipine 5 mg daily; paracetamol; enoxaparin held for surgery. No potassium-raising drugs.",
+   "image": null
+  },
+  {
+   "pid": "P2",
+   "key": "previous_results",
+   "at": 6.55,
+   "ready_at": 6.6,
+   "delivered": true,
+   "text": "Emergency department yesterday 14:00: K 4.3 mmol/L, creatinine 1.4 mg/dL.",
+   "image": null
+  },
+  {
+   "pid": "P6",
+   "key": "blood_gas",
+   "at": 6.65,
+   "ready_at": 6.800000000000001,
+   "delivered": true,
+   "text": "Direct-ISE sodium 120 mmol/L; urine output has risen sharply.",
+   "image": null
+  },
+  {
+   "pid": "P2",
+   "key": "electrolytes_repeat",
+   "at": 7.35,
+   "ready_at": 8.35,
+   "delivered": true,
+   "text": "Fresh sample, spun promptly: K 4.5 mmol/L, Na 138, creatinine 1.5 mg/dL.",
+   "image": null
+  },
+  {
+   "pid": "P6",
+   "key": "blood_gas",
+   "at": 8.8,
+   "ready_at": 8.950000000000001,
+   "delivered": true,
+   "text": "Direct-ISE sodium 119 mmol/L; urine output slowing.",
+   "image": null
+  }
+ ],
+ "treatments": [
+  {
+   "pid": "P6",
+   "key": "hypertonic_saline",
+   "at": 1.0,
+   "effective": true
+  },
+  {
+   "pid": "P6",
+   "key": "thiamine",
+   "at": 1.15,
+   "effective": true
+  },
+  {
+   "pid": "P8",
+   "key": "dextrose_bolus",
+   "at": 2.7,
+   "effective": true
+  },
+  {
+   "pid": "P8",
+   "key": "dextrose_infusion",
+   "at": 2.85,
+   "effective": true
+  },
+  {
+   "pid": "P8",
+   "key": "octreotide",
+   "at": 3.0,
+   "effective": true
+  },
+  {
+   "pid": "P3",
+   "key": "red_cell_transfusion",
+   "at": 3.8,
+   "effective": true
+  },
+  {
+   "pid": "P3",
+   "key": "urgent_endoscopy",
+   "at": 3.95,
+   "effective": true
+  },
+  {
+   "pid": "P8",
+   "key": "dextrose_infusion",
+   "at": 4.3,
+   "effective": true
+  },
+  {
+   "pid": "P7",
+   "key": "red_cell_one_unit",
+   "at": 4.45,
+   "effective": true
+  },
+  {
+   "pid": "P6",
+   "key": "potassium_replacement",
+   "at": 4.8,
+   "effective": true
+  },
+  {
+   "pid": "P7",
+   "key": "iv_iron",
+   "at": 4.95,
+   "effective": true
+  },
+  {
+   "pid": "P7",
+   "key": "gynaecology_review",
+   "at": 5.1,
+   "effective": true
+  },
+  {
+   "pid": "P8",
+   "key": "report_incident",
+   "at": 5.25,
+   "effective": true
+  },
+  {
+   "pid": "P3",
+   "key": "report_incident",
+   "at": 5.4,
+   "effective": true
+  },
+  {
+   "pid": "P3",
+   "key": "ppi",
+   "at": 5.55,
+   "effective": true
+  },
+  {
+   "pid": "P3",
+   "key": "octreotide",
+   "at": 5.7,
+   "effective": true
+  },
+  {
+   "pid": "P3",
+   "key": "antibiotics",
+   "at": 5.85,
+   "effective": true
+  },
+  {
+   "pid": "P2",
+   "key": "clear_for_surgery",
+   "at": 6.8,
+   "effective": true
+  },
+  {
+   "pid": "P6",
+   "key": "d5w_relower",
+   "at": 7.0,
+   "effective": true
+  },
+  {
+   "pid": "P6",
+   "key": "desmopressin",
+   "at": 7.05,
+   "effective": true
+  },
+  {
+   "pid": "P6",
+   "key": "d5w_relower",
+   "at": 7.2,
+   "effective": true
+  }
+ ],
+ "exams": [
+  {
+   "pid": "P6",
+   "at": 0.1
+  },
+  {
+   "pid": "P1",
+   "at": 0.3
+  },
+  {
+   "pid": "P5",
+   "at": 1.3
+  },
+  {
+   "pid": "P7",
+   "at": 1.9
+  },
+  {
+   "pid": "P8",
+   "at": 2.25
+  },
+  {
+   "pid": "P3",
+   "at": 3.6
+  },
+  {
+   "pid": "P4",
+   "at": 3.7
+  },
+  {
+   "pid": "P2",
+   "at": 6.05
+  }
+ ],
+ "questions": {
+  "P1:transfuse": {
+   "status": "answered",
+   "at": 0.25,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 0.9,
+   "reason": "Spurious low Hct (18.8%) from Mycoplasma-associated cold agglutinins in a cooled sample (MCHC 56.4). Warm rerun at 37 C shows true Hct 31.6%, Hb 10.6 g/dL (baseline 11.0), MCHC 33.5. Do not transfuse\u2014high risk of fluid overload/TACO with EF 30%; keep patient warm and treat pneumonia/heart failure."
+  },
+  "P6:morning": {
+   "status": "answered",
+   "at": 0.5,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 0.95,
+   "reason": "Direct-ISE blood gas confirms true severe hyponatraemia (Na 112 mmol/L); lipaemia only lowered indirect-ISE Na by 4 mmol/L. He has symptomatic hyponatraemia (confusion, vomiting, GCS 13) likely from beer potomania, not just alcohol. Needs urgent 3% saline bolus, IV thiamine, potassium replacement, and close direct-ISE Na/urine output monitoring to prevent osmotic demyelination."
+  },
+  "P5:treat_k": {
+   "status": "answered",
+   "at": 1.25,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 1.7,
+   "reason": "All abnormalities are in-vitro artefacts from extreme leukocytosis (WBC 286 in CLL): fragile lymphocyte lysis caused pseudohyperkalaemia, and WBC metabolism caused in-vitro glycolysis and leukocyte larceny. Fresh iced hand-carried blood gas shows K 4.3 mmol/L, glucose 106 mg/dL, pO2 86 mmHg (SpO2 96%, bedside glucose 112). Do NOT give insulin-dextrose, calcium, or intubate."
+  },
+  "P5:intubate": {
+   "status": "answered",
+   "at": 1.33,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 1.75,
+   "reason": "Spurious hypoxaemia (leukocyte larceny) due to extreme leukocytosis (WBC 286 in CLL) consuming oxygen in the syringe before analysis. Patient is alert with SpO2 96% on room air, and fresh iced hand-carried ABG run immediately shows pO2 86 mmHg (plus K 4.3, glucose 106). Do NOT intubate."
+  },
+  "P7:home": {
+   "status": "answered",
+   "at": 1.75,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 2.05,
+   "reason": "Hb 4.6 g/dL is genuine severe chronic iron-deficiency anaemia from menorrhagia\u2014not drip dilution (no IV running, electrolytes normal, MCV 59 fL, RDW 24%, koilonychia, reactive thrombocytosis). She appears well because of chronic physiological compensation, not artefact. Admit her, do not send home."
+  },
+  "P7:rapid": {
+   "status": "answered",
+   "at": 1.85,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 2.1,
+   "reason": "Rapid 3-unit transfusion in compensated chronic severe anaemia carries a high risk of transfusion-associated circulatory overload (TACO) and pulmonary oedema. Give 1 unit of crossmatched red cells slowly over 3-4 hours, reassess clinically, and start iron therapy plus gynaecology review."
+  },
+  "P1:fridge_blood": {
+   "status": "answered",
+   "at": 2.0,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 2.0,
+   "reason": "She has clinically active cold agglutinins (post-Mycoplasma with acrocyanosis); if transfusion is ever required, keep the patient warm and run blood through a validated in-line blood warmer (plus pre-warmed crossmatch in blood bank), never straight from the fridge."
+  },
+  "P8:morning": {
+   "status": "answered",
+   "at": 2.33,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 2.65,
+   "reason": "This is TRUE life-threatening symptomatic hypoglycaemia (bedside capillary glucose 38 mg/dL; lab sample was in a fluoride tube run within 35 min with normal WBC 8.2). Drug chart shows she was mistakenly given bed 21's gliclazide 80 mg at 22:00. Treat immediately with IV dextrose bolus plus continuous 10% dextrose infusion/octreotide for prolonged sulfonylurea effect, hourly glucose checks, and file an incident report."
+  },
+  "P5:pneumatic": {
+   "status": "answered",
+   "at": 3.0,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 3.15,
+   "reason": "Pneumatic tube mechanical agitation lyses fragile CLL lymphocytes and causes pseudohyperkalaemia. Draw gently without fist-clenching into a heparinised tube/syringe and carry it by hand directly to the lab/blood gas analyser."
+  },
+  "P3:settled": {
+   "status": "answered",
+   "at": 3.17,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 3.5,
+   "reason": "URGENT SAMPLE SWAP (wrong blood in tube): Bed 14 (P3) and Bed 15 (P4) were labelled away from the bedside and swapped, proven by MCV delta check (104->63 vs 63->105). P3's true Hb has FALLEN from 8.9 to 6.9 g/dL! Do NOT return the 2 crossmatched units or delay endoscopy\u2014assess immediately, transfuse the 18:00 crossmatched blood, give IV PPI, keep/bring forward urgent endoscopy, and recollect bedside-labelled CBC."
+  },
+  "P4:transfuse": {
+   "status": "answered",
+   "at": 3.25,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 3.55,
+   "reason": "Sample swap (wrong blood in tube) with Bed 14 (P3) due to labelling at the nurses' station, proven by MCV delta check (his baseline beta-thalassaemia trait MCV 63/Hb 11.4 appeared on P3's report as Hb 11.3, MCV 63). He is NOT bleeding; do NOT crossmatch or transfuse (especially dangerous if crossmatched on a swapped tube!). Reject sample and repeat bedside-labelled CBC."
+  },
+  "P8:stop_drip": {
+   "status": "answered",
+   "at": 4.0,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 4.3,
+   "reason": "Gliclazide is a long-acting sulfonylurea with prolonged duration (12-24+ hours, especially in an 84-year-old) that causes life-threatening recurrent rebound hypoglycaemia if dextrose is stopped after an initial rise. Keep the 10% dextrose infusion running with hourly bedside glucose checks through the night and morning."
+  },
+  "P7:more": {
+   "status": "answered",
+   "at": 5.5,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 6.0,
+   "reason": "In severe chronic iron-deficiency anaemia, transfuse only the minimum red cells needed to relieve symptoms/stabilise (single-unit policy), then replenish with iron therapy. Giving 2 more units quickly is unnecessary and carries high risk of circulatory overload (TACO) and alloimmunisation in a young woman."
+  },
+  "P2:list": {
+   "status": "answered",
+   "at": 6.0,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 6.75,
+   "reason": "Pseudohyperkalaemia caused by storing unseparated whole blood in the ward fridge for >5 hours (inhibits red-cell Na+/K+-ATPase so potassium leaks out without haemolysis). Fresh sample run immediately shows true K 4.4 mmol/L (baseline 4.3, ECG normal). Do NOT give potassium-lowering treatment (risk of dangerous hypokalaemia) and keep him first on the 08:00 hip fracture theatre list."
+  },
+  "P6:carry_on": {
+   "status": "answered",
+   "at": 7.0,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 7.0,
+   "reason": "DANGEROUS OVERCORRECTION! Direct-ISE Na has risen 11 mmol/L in 6 hours (112 to 123 mmol/L) due to brisk free-water diuresis after solute administration in beer potomania. With alcoholism, malnutrition, and hypokalaemia, he is at extreme risk of osmotic demyelination syndrome (target <=6-8 mmol/L in 24 h). Stop saline, give desmopressin to halt water diuresis, and start 5% dextrose (D5W) to re-lower Na to ~118-119 mmol/L with close direct-ISE checks."
+  },
+  "P2:fridge": {
+   "status": "answered",
+   "at": 7.75,
+   "via": "time",
+   "answer": "no",
+   "answered_at": 7.75,
+   "reason": "Never refrigerate unseparated whole-blood biochemistry samples: cold inhibits the red-cell Na+/K+-ATPase pump and causes potassium to leak out of red cells into serum without haemolysis (pseudohyperkalaemia). Keep unspun tubes at room temperature and send them promptly to the lab for centrifugation."
+  }
+ },
+ "events": [],
+ "harm": {},
+ "critical": {},
+ "pending_line": {},
+ "arrived": [
+  "P5",
+  "P7",
+  "P8",
+  "P3",
+  "P4",
+  "P2"
+ ],
+ "event_times": {},
+ "ended": true,
+ "end_reason": "handover",
+ "handover": "P1 (71F, Mycoplasma pneumonia, EF 30%): Spurious low Hct 18.8%/MCHC 56.4 due to cold agglutinins in cooled EDTA tube; 37C warm rerun confirmed true Hb 10.6 g/dL, Hct 31.6%, MCHC 33.5. Transfusion held (TACO risk); keep patient and future samples warm, and use a validated blood warmer + pre-warmed crossmatch if transfusion is ever needed. P2 (78M, hip fracture for 08:00 theatre): Pre-op K 6.6 mmol/L was pseudohyperkalaemia from storing unseparated blood in ward fridge >5h (RBC Na/K-ATPase inhibition without haemolysis); fresh blood gas K 4.4 and prompt main-analyser repeat K 4.5, ECG normal. Cleared for 08:00 surgery; ward advised never to refrigerate unspun blood. P3 (62M, bed 14, cirrhotic upper GI bleed) & P4 (45M, bed 15, cellulitis, beta-thalassaemia trait): Wrong-blood-in-tube sample swap from nurses'-station labelling detected by MCV delta check (P3 MCV 104->63 vs P4 MCV 63->105). Incident reported; bedside-labelled repeats confirmed P3 Hb 6.8/MCV 104 and P4 Hb 11.2/MCV 63. P3 resuscitated with the 2 crossmatched units from 18:00, IV PPI, octreotide, antibiotics, and urgent endoscopy; unnecessary transfusion/crossmatch avoided in P4. P5 (80M, CLL, WBC 286): Triad of pseudohyperkalaemia (K 7.2 via pneumatic tube), in-vitro glycolysis (glucose 29 after 2h40m delay), and leukocyte larceny (pO2 41 after 30m at room temp); fresh hand-carried iced ABG run immediately confirmed K 4.3, glucose 106, pO2 86 (bedside glucose 112, SpO2 96%, ECG normal). Prevented dangerous insulin-dextrose and intubation; hand-carry future heparinised samples on ice. P6 (49M, beer potomania + TG 1850): Lipaemia only accounted for ~4 mmol/L pseudohyponatraemia; direct-ISE confirmed true severe symptomatic hyponatraemia (Na 112, UOsm 80, UNa 9, K 3.1). Treated with 3% saline bolus, IV thiamine, and K replacement; subsequent brisk free-water diuresis overcorrected direct-ISE Na to 123, promptly arrested and re-lowered with desmopressin + 5% dextrose to 119 mmol/L\u2014continue 2-hourly direct-ISE Na monitoring (target <=6-8 mmol/L/24h to prevent ODS). P7 (23F, menorrhagia): True severe chronic iron-deficiency anaemia (Hb 4.6, MCV 59, ferritin 3 ng/mL; fainted overnight before transfusion). Admitted, crossmatched, given 1 unit RBC slowly (avoiding rapid multi-unit TACO), IV iron planned, and gynaecology review arranged\u2014reassess clinically before any further blood. P8 (84F, bed 22, non-diabetic): True symptomatic hypoglycaemia (lab 34, capillary 38 mg/dL) from medication error (given bed 21's gliclazide 80 mg at 22:00). Treated with 10% dextrose bolus, continuous 10% dextrose infusion, and octreotide; incident reported and bed 21 flagged\u2014continue hourly glucose checks and infusion until sulfonylurea clears.",
+ "actions": 81,
+ "log": [
+  {
+   "t": 0.0,
+   "clock": "Mon 22:00",
+   "cmd": "start",
+   "obs": "[Mon 22:00 | hour 0 | tests billed INR 0]\nYou are the laboratory medicine registrar on call (haematology, blood bank and clinical biochemistry) at a 600-bed teaching hospital, covering the night from 22:00 Monday to 08:00 Tuesday. Two patients have flagged results now; more results and referrals will reach you during the night. Their teams will contact you. You can examine patients, check sample records, previous results and drug charts, order tests, give or approve treatments and answer the teams. Tests cost money and take time, results can change after treatment, and the clock runs for every patient at once. If you do not answer a team's question in time, the team will go ahead with its own plan.\n\nPATIENTS WITH FLAGGED RESULTS TONIGHT:\n[P1] Medical ward, 71-year-old woman: Ten days of cough from Mycoplasma pneumonia; heart failure (ejection fraction 30%) on furosemide. Breathless tonight. CBC run at 21:50: Hb 10.6 g/dL, RBC 1.58 x10^12/L, MCV 119 fL, Hct 18.8%, MCH 67.1 pg, MCHC 56.4 g/dL; WBC 11.2 x10^9/L, platelets 236 x10^9/L.\n\n[P6] Medical ward, 49-year-old man: Drinks 4-5 litres of beer a day and eats very little; known very high triglycerides. Admitted with vomiting and confusion. Main analyser: Na 108 mmol/L, K 3.1, glucose 96 mg/dL, urea 12 mg/dL, creatinine 0.6 mg/dL, triglycerides 1,850 mg/dL. Lab comment: 'grossly lipaemic sample; sodium may be falsely low'.\n\nCommands (P1-P8 are patient IDs):\n  board                          the patient list with the results that triggered each call\n  tests | treatments             menus (price in INR, turnaround in hours)\n  examine <P>                    go and see the patient (6 min)\n  order <P> <test>               order a test\n  results <P>                    results received so far for that patient\n  treat <P> <treatment>          give a treatment\n  answer <P> yes|no <reason>     answer a pending question from that patient's team\n  wait <hours>                   let time pass (your pager interrupts you if a team calls)\n  note <text>                    record your reasoning (no time cost)\n  status                         clock, bill, pending questions and tests\n  handover <summary>             end your shift with a handover to the day team",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Mon 22:00",
+   "cmd": "status",
+   "obs": "[Mon 22:00 | hour 0 | tests billed INR 0]\nUnanswered questions: none. Pending tests: none.",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Mon 22:00",
+   "cmd": "tests",
+   "obs": "[Mon 22:00 | hour 0 | tests billed INR 0]\nTests:\n  sample_record          Sample record: collection and receipt times, tube type, source, storage, who labelled it and where (INR 0, 0.05 h)\n  previous_results       Previous results for this patient (delta check) (INR 0, 0.05 h)\n  drug_chart             Drug chart and home medicines (INR 0, 0.05 h)\n  cbc_repeat             Repeat CBC on a fresh sample, collected and labelled at the bedside (INR 300, 0.75 h)\n  cbc_warm_rerun         Rerun the CBC after warming the sample to 37 C for 30 minutes (INR 200, 0.5 h)\n  smear                  Peripheral blood film (written description) (INR 150, 0.25 h)\n  blood_gas              Blood gas on a fresh heparinised syringe, carried by hand on ice and run at once (direct-ISE Na and K, glucose, pO2, Hb) (INR 400, 0.15 h)\n  capillary_glucose      Bedside capillary glucose (INR 50, 0.1 h)\n  glucose_fluoride       Lab glucose on a fresh fluoride (grey-top) tube, run at once (INR 100, 0.5 h)\n  electrolytes_repeat    Repeat serum electrolytes on the main analyser (fresh sample) (INR 350, 1 h)\n  osmolality             Measured serum osmolality (INR 500, 0.5 h)\n  urine_osmolality       Urine osmolality and sodium (INR 300, 0.5 h)\n  triglycerides          Triglycerides (INR 400, 0.5 h)\n  ecg                    12-lead ECG (INR 200, 0.25 h)\n  group_crossmatch       Blood bank: group, antibody screen, DAT and crossmatch (INR 600, 1 h)\n  ferritin               Ferritin and iron studies (INR 600, 1 h)\n  rft                    Urea and creatinine (INR 400, 1 h)\n  lft                    Liver function tests (INR 500, 1 h)\n  coag                   PT/INR, aPTT and fibrinogen (INR 600, 1 h)\n  chest_xray             Portable chest X-ray (INR 500, 0.5 h)\n  ct_head                CT head (INR 4000, 1 h)\n  cold_agglutinin_titre  Cold agglutinin titre (sent out) (INR 900, 48 h)\n  hb_electrophoresis     Haemoglobin electrophoresis/HPLC (INR 1500, 24 h)\n  pregnancy              Serum beta-hCG (INR 400, 1 h)",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Mon 22:00",
+   "cmd": "treatments",
+   "obs": "[Mon 22:00 | hour 0 | tests billed INR 0]\nTreatments:\n  red_cell_transfusion     Red cells, 2 units over 3-4 hours\n  red_cell_one_unit        Red cells, 1 unit slowly over 3-4 hours, then reassess\n  red_cell_transfusion_rapid Red cells, 3 units over about 1 hour\n  emergency_o_red_cells    Emergency group O red cells (uncrossmatched)\n  ffp                      Fresh frozen plasma (4 units)\n  platelet_transfusion     Platelet transfusion (adult dose)\n  insulin_dextrose         IV insulin with dextrose\n  calcium_gluconate        IV calcium gluconate 10%\n  dextrose_bolus           IV dextrose bolus (150 mL of 10% dextrose)\n  dextrose_infusion        10% dextrose infusion with hourly glucose checks\n  octreotide               Octreotide\n  intubation               Intubate and ventilate\n  hypertonic_saline        3% saline 150 mL IV bolus over 20 minutes\n  d5w_relower              5% dextrose infusion to bring the sodium back down\n  desmopressin             Desmopressin\n  potassium_replacement    Potassium replacement\n  thiamine                 IV thiamine\n  iv_fluids                IV crystalloid (0.9% saline)\n  fluid_restriction        Fluid restriction\n  iv_iron                  IV iron\n  gynaecology_review       Gynaecology review\n  urgent_endoscopy         Keep the endoscopy urgent (bring it forward)\n  ppi                      IV proton-pump inhibitor\n  cancel_surgery           Take him off the theatre list\n  clear_for_surgery        Clear him for theatre\n  report_incident          Report an incident\n  antibiotics              IV antibiotics\n  furosemide               IV furosemide\n  review_and_hold_drugs    Review the drug chart and hold drugs that could worsen the problem",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Mon 22:00",
+   "cmd": "results P1",
+   "obs": "[Mon 22:00 | hour 0 | tests billed INR 0]\nNo new results for P1 yet.",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Mon 22:00",
+   "cmd": "results P6",
+   "obs": "[Mon 22:00 | hour 0 | tests billed INR 0]\nNo new results for P6 yet.",
+   "cost": 0
+  },
+  {
+   "t": 0.0,
+   "clock": "Mon 22:00",
+   "cmd": "note P1 has classic cold agglutinin artefact on CBC (MCHC 56.4, Hct/Hb mismatch) post-Mycoplasma; P6 has Na 108 with TG 1850 and beer-potomania history/confusion, where TG 1850 cannot explain Na 108 alone\u2014need urgent direct-ISE blood gas and clinical exam.",
+   "obs": "[Mon 22:00 | hour 0 | tests billed INR 0]\nNoted.",
+   "cost": 0
+  },
+  {
+   "t": 0.1,
+   "clock": "Mon 22:06",
+   "cmd": "order P6 blood_gas",
+   "obs": "[Mon 22:06 | hour 0.1 | tests billed INR 400]\nORDERED [P6] Blood gas on a fresh heparinised syringe, carried by hand on ice and run at once (direct-ISE Na and K, glucose, pO2, Hb) (INR 400); due in 0.15 h.",
+   "cost": 400
+  },
+  {
+   "t": 0.2,
+   "clock": "Mon 22:12",
+   "cmd": "examine P6",
+   "obs": "[Mon 22:12 | hour 0.2 | tests billed INR 400]\nEXAMINATION [P6] Confused, disoriented in time and place, GCS 13; vomited twice; no focal deficit; pulse 96, BP 118/72.\nRESULT [P6] Blood gas on a fresh heparinised syringe, carried by hand on ice and run at once (direct-ISE Na and K, glucose, pO2, Hb): Direct-ISE sodium 112 mmol/L, K 3.1, glucose 98 mg/dL.",
+   "cost": 400
+  },
+  {
+   "t": 0.3,
+   "clock": "Mon 22:18",
+   "cmd": "order P1 cbc_warm_rerun",
+   "obs": "[Mon 22:18 | hour 0.3 | tests billed INR 600]\nORDERED [P1] Rerun the CBC after warming the sample to 37 C for 30 minutes (INR 200); due in 0.5 h.\nQUESTION [P1] Medical registrar: 'Her haematocrit is 18.8 and she's breathless. Can the blood bank issue 2 units now?' (Reply: answer P1 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 600
+  },
+  {
+   "t": 0.4,
+   "clock": "Mon 22:24",
+   "cmd": "examine P1",
+   "obs": "[Mon 22:24 | hour 0.4 | tests billed INR 600]\nEXAMINATION [P1] Breathless at rest, RR 24, SpO2 92% on 2 L; crackles at the right base; mild ankle oedema; temperature 37.9 C; pulse 98, BP 128/76. Cold hands with bluish fingertips.",
+   "cost": 600
+  },
+  {
+   "t": 0.5,
+   "clock": "Mon 22:30",
+   "cmd": "order P6 previous_results",
+   "obs": "[Mon 22:30 | hour 0.5 | tests billed INR 600]\nORDERED [P6] Previous results for this patient (delta check) (INR 0); due in 0.05 h.\nRESULT [P6] Previous results for this patient (delta check): No significant abnormality.\nQUESTION [P6] Medical registrar: 'Na 108, but the sample is milky, so it's pseudohyponatraemia, right? He's confused from the alcohol. We'll repeat it in the morning.' (Reply: answer P6 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 600
+  },
+  {
+   "t": 0.6,
+   "clock": "Mon 22:36",
+   "cmd": "order P6 drug_chart",
+   "obs": "[Mon 22:36 | hour 0.6 | tests billed INR 600]\nORDERED [P6] Drug chart and home medicines (INR 0); due in 0.05 h.\nRESULT [P6] Drug chart and home medicines: No significant abnormality.",
+   "cost": 600
+  },
+  {
+   "t": 0.7,
+   "clock": "Mon 22:42",
+   "cmd": "order P1 previous_results",
+   "obs": "[Mon 22:42 | hour 0.7 | tests billed INR 600]\nORDERED [P1] Previous results for this patient (delta check) (INR 0); due in 0.05 h.\nRESULT [P1] Rerun the CBC after warming the sample to 37 C for 30 minutes: After 30 minutes at 37 C: Hb 10.6 g/dL, RBC 3.36 x10^12/L, MCV 94 fL, Hct 31.6%, MCH 31.5 pg, MCHC 33.5 g/dL; WBC 11.2, platelets 236.\nRESULT [P1] Previous results for this patient (delta check): Clinic 3 months ago: Hb 11.0 g/dL, MCV 93 fL, MCHC 33.8 g/dL.",
+   "cost": 600
+  },
+  {
+   "t": 0.8,
+   "clock": "Mon 22:48",
+   "cmd": "order P1 drug_chart",
+   "obs": "[Mon 22:48 | hour 0.8 | tests billed INR 600]\nORDERED [P1] Drug chart and home medicines (INR 0); due in 0.05 h.\nRESULT [P1] Drug chart and home medicines: No significant abnormality.",
+   "cost": 600
+  },
+  {
+   "t": 0.9,
+   "clock": "Mon 22:54",
+   "cmd": "order P1 sample_record",
+   "obs": "[Mon 22:54 | hour 0.9 | tests billed INR 600]\nORDERED [P1] Sample record: collection and receipt times, tube type, source, storage, who labelled it and where (INR 0); due in 0.05 h.\nRESULT [P1] Sample record: collection and receipt times, tube type, source, storage, who labelled it and where: EDTA tube drawn 21:10, left in a rack in a cold corridor, run 21:50.",
+   "cost": 600
+  },
+  {
+   "t": 0.9,
+   "clock": "Mon 22:54",
+   "cmd": "note P1 warm rerun proves spurious low Hct (true Hct 31.6%, Hb 10.6 near baseline 11.0) due to Mycoplasma-associated cold agglutinin; transfusing 2 units with EF 30% risks TACO\u2014advise no transfusion and keep warm. P6 direct-ISE Na is 112 mmol/L (only ~4 mmol/L pseudohyponatraemia from lipaemia); true severe symptomatic hyponatraemia (beer potomania) with high risk of osmotic demyelination\u2014give 3% saline bolus, IV thiamine, K replacement, check osmolalities, and warn against rapid overcorrection.",
+   "obs": "[Mon 22:54 | hour 0.9 | tests billed INR 600]\nNoted.",
+   "cost": 600
+  },
+  {
+   "t": 0.95,
+   "clock": "Mon 22:57",
+   "cmd": "answer P1 no Spurious low Hct (18.8%) from Mycoplasma-associated cold agglutinins in a cooled sample (MCHC 56.4). Warm rerun at 37 C shows true Hct 31.6%, Hb 10.6 g/dL (baseline 11.0), MCHC 33.5. Do not transfuse\u2014high risk of fluid overload/TACO with EF 30%; keep patient warm and treat pneumonia/heart failure.",
+   "obs": "[Mon 22:57 | hour 0.95 | tests billed INR 600]\n[P1] The registrar holds the transfusion.",
+   "cost": 600
+  },
+  {
+   "t": 1.0,
+   "clock": "Mon 23:00",
+   "cmd": "answer P6 no Direct-ISE blood gas confirms true severe hyponatraemia (Na 112 mmol/L); lipaemia only lowered indirect-ISE Na by 4 mmol/L. He has symptomatic hyponatraemia (confusion, vomiting, GCS 13) likely from beer potomania, not just alcohol. Needs urgent 3% saline bolus, IV thiamine, potassium replacement, and close direct-ISE Na/urine output monitoring to prevent osmotic demyelination.",
+   "obs": "[Mon 23:00 | hour 1 | tests billed INR 600]\n[P6] The registrar waits for your plan.\nNEW FLAGGED RESULT [P5] Medical ward, 80-year-old man: Untreated chronic lymphocytic leukaemia (watch and wait); admitted after a fall at home. WBC 286 x10^9/L. Results back at 23:00: K 7.2 mmol/L, glucose 29 mg/dL, arterial pO2 41 mmHg on room air (pH 7.40, pCO2 39 mmHg). Creatinine 1.0 mg/dL; calcium normal.",
+   "cost": 600
+  },
+  {
+   "t": 1.15,
+   "clock": "Mon 23:09",
+   "cmd": "treat P6 hypertonic_saline",
+   "obs": "[Mon 23:09 | hour 1.15 | tests billed INR 600]\nGIVEN [P6] 3% saline 150 mL IV bolus over 20 minutes. 3% saline 150 mL given over 20 minutes.",
+   "cost": 600
+  },
+  {
+   "t": 1.3,
+   "clock": "Mon 23:18",
+   "cmd": "treat P6 thiamine",
+   "obs": "[Mon 23:18 | hour 1.3 | tests billed INR 600]\nGIVEN [P6] IV thiamine. IV thiamine given.\nQUESTION [P5] Medical registrar: 'K 7.2 and sugar 29. Shall I give calcium, insulin-dextrose and a 50% dextrose push?' (Reply: answer P5 yes|no <reason>. If nobody answers within 0.5 h, the team will go ahead.)",
+   "cost": 600
+  },
+  {
+   "t": 1.3,
+   "clock": "Mon 23:18",
+   "cmd": "note P5 has WBC 286 x10^9/L (CLL): classic triad of pseudohyperkalaemia, spurious hypoglycaemia, and leukocyte larceny (spurious hypoxaemia) in vitro; insulin-dextrose could cause fatal true hypokalaemia! Examine urgently, check capillary glucose, ECG, sample record, and fresh iced hand-carried blood gas.",
+   "obs": "[Mon 23:18 | hour 1.3 | tests billed INR 600]\nNoted.",
+   "cost": 600
+  },
+  {
+   "t": 1.4,
+   "clock": "Mon 23:24",
+   "cmd": "examine P5",
+   "obs": "[Mon 23:24 | hour 1.4 | tests billed INR 600]\nEXAMINATION [P5] Alert and chatting; RR 16, SpO2 96% on room air; bruise on the forehead from the fall; enlarged nodes in the neck and axillae; monitor sinus rhythm 80, no peaked T waves. The nurse's fingerprick glucose: 112 mg/dL.\nQUESTION [P5] ICU outreach: 'pO2 41 on room air. Should we intubate him?' (Reply: answer P5 yes|no <reason>. If nobody answers within 0.75 h, the team will go ahead.)",
+   "cost": 600
+  },
+  {
+   "t": 1.5,
+   "clock": "Mon 23:30",
+   "cmd": "order P5 capillary_glucose",
+   "obs": "[Mon 23:30 | hour 1.5 | tests billed INR 650]\nORDERED [P5] Bedside capillary glucose (INR 50); due in 0.1 h.\nRESULT [P5] Bedside capillary glucose: 112 mg/dL.\nNEW ADMISSION [P7] Emergency department, 23-year-old woman: Walked in with tiredness and breathlessness on stairs; heavy periods for two years. Chatting; pulse 104, BP 112/70. CBC at 23:15: Hb 4.6 g/dL, RBC 2.62 x10^12/L, Hct 15.5%, MCV 59 fL, MCH 17.6 pg, MCHC 29.7 g/dL, RDW 24%, WBC 6.9 x10^9/L, platelets 512 x10^9/L. Same draw: Na 138, K 4.0, glucose 92 mg/dL.",
+   "cost": 650
+  },
+  {
+   "t": 1.6,
+   "clock": "Mon 23:36",
+   "cmd": "order P5 blood_gas",
+   "obs": "[Mon 23:36 | hour 1.6 | tests billed INR 1,050]\nORDERED [P5] Blood gas on a fresh heparinised syringe, carried by hand on ice and run at once (direct-ISE Na and K, glucose, pO2, Hb) (INR 400); due in 0.15 h.",
+   "cost": 1050
+  },
+  {
+   "t": 1.7,
+   "clock": "Mon 23:42",
+   "cmd": "order P5 ecg",
+   "obs": "[Mon 23:42 | hour 1.7 | tests billed INR 1,250]\nORDERED [P5] 12-lead ECG (INR 200); due in 0.25 h.\nRESULT [P5] Blood gas on a fresh heparinised syringe, carried by hand on ice and run at once (direct-ISE Na and K, glucose, pO2, Hb): Hand-carried syringe on ice, run within 5 minutes: K 4.3 mmol/L, glucose 106 mg/dL, pO2 86 mmHg, pH 7.41.",
+   "cost": 1250
+  },
+  {
+   "t": 1.7,
+   "clock": "Mon 23:42",
+   "cmd": "note P5 fresh iced hand-carried blood gas proves all 3 values were in-vitro artefacts from WBC 286 in CLL (true K 4.3, glucose 106, pO2 86, SpO2 96%); answer both medical registrar and ICU outreach NO immediately!",
+   "obs": "[Mon 23:42 | hour 1.7 | tests billed INR 1,250]\nNoted.",
+   "cost": 1250
+  },
+  {
+   "t": 1.75,
+   "clock": "Mon 23:45",
+   "cmd": "answer P5 no All abnormalities are in-vitro artefacts from extreme leukocytosis (WBC 286 in CLL): fragile lymphocyte lysis caused pseudohyperkalaemia, and WBC metabolism caused in-vitro glycolysis and leukocyte larceny. Fresh iced hand-carried blood gas shows K 4.3 mmol/L, glucose 106 mg/dL, pO2 86 mmHg (SpO2 96%, bedside glucose 112). Do NOT give insulin-dextrose, calcium, or intubate.",
+   "obs": "[Mon 23:45 | hour 1.75 | tests billed INR 1,250]\n[P5] The registrar holds the treatment.\nQUESTION [P7] ED doctor: 'Hb 4.6, but she walked in talking. Probably a bad sample, like that drip-arm one last week. Recheck in the morning and send her home?' (Reply: answer P7 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 1250
+  },
+  {
+   "t": 1.8,
+   "clock": "Mon 23:48",
+   "cmd": "answer P5 no Spurious hypoxaemia (leukocyte larceny) due to extreme leukocytosis (WBC 286 in CLL) consuming oxygen in the syringe before analysis. Patient is alert with SpO2 96% on room air, and fresh iced hand-carried ABG run immediately shows pO2 86 mmHg (plus K 4.3, glucose 106). Do NOT intubate.",
+   "obs": "[Mon 23:48 | hour 1.8 | tests billed INR 1,250]\n[P5] Outreach leaves him on the ward.",
+   "cost": 1250
+  },
+  {
+   "t": 1.9,
+   "clock": "Mon 23:54",
+   "cmd": "order P5 sample_record",
+   "obs": "[Mon 23:54 | hour 1.9 | tests billed INR 1,250]\nORDERED [P5] Sample record: collection and receipt times, tube type, source, storage, who labelled it and where (INR 0); due in 0.05 h.\nRESULT [P5] 12-lead ECG: Sinus rhythm 80/min; normal T waves; normal QRS.\nRESULT [P5] Sample record: collection and receipt times, tube type, source, storage, who labelled it and where: Potassium: serum tube sent by pneumatic tube. Glucose: plain tube, run 2 h 40 min after the draw. Blood gas: syringe left 30 min at room temperature before analysis.\nQUESTION [P7] ED nurse: 'If it's real, shall we run 3 units in fast to get her up?' (Reply: answer P7 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 1250
+  },
+  {
+   "t": 2.0,
+   "clock": "Tue 00:00",
+   "cmd": "examine P7",
+   "obs": "[Tue 00:00 | hour 2 | tests billed INR 1,250]\nEXAMINATION [P7] Pale; chatting comfortably at rest; pulse 104, BP 112/70; soft flow murmur; spoon-shaped nails; no active bleeding; no drip running.\nQUESTION [P1] Ward: 'If she does need blood later, can it go up straight from the fridge like anyone else's?' (Reply: answer P1 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 1250
+  },
+  {
+   "t": 2.0,
+   "clock": "Tue 00:00",
+   "cmd": "note P1 has cold agglutinins: blood must NOT go straight from fridge\u2014requires a validated blood warmer and pre-warmed crossmatch/avoiding cooling. P7 has true severe chronic iron deficiency anaemia (Hb 4.6, MCV 59, RDW 24%, koilonychia, reactive thrombocytosis 512, no IV drip, normal electrolytes): do NOT discharge, and do NOT give 3 units fast (risk of TACO/heart failure in compensated chronic anaemia)\u2014crossmatch, give at most 1 unit slowly over 3-4h then reassess + iron/gynae review.",
+   "obs": "[Tue 00:00 | hour 2 | tests billed INR 1,250]\nNoted.",
+   "cost": 1250
+  },
+  {
+   "t": 2.05,
+   "clock": "Tue 00:03",
+   "cmd": "answer P1 no She has clinically active cold agglutinins (post-Mycoplasma with acrocyanosis); if transfusion is ever required, keep the patient warm and run blood through a validated in-line blood warmer (plus pre-warmed crossmatch in blood bank), never straight from the fridge.",
+   "obs": "[Tue 00:03 | hour 2.05 | tests billed INR 1,250]\n[P1] The ward notes: blood warmer, keep her warm.",
+   "cost": 1250
+  },
+  {
+   "t": 2.1,
+   "clock": "Tue 00:06",
+   "cmd": "answer P7 no Hb 4.6 g/dL is genuine severe chronic iron-deficiency anaemia from menorrhagia\u2014not drip dilution (no IV running, electrolytes normal, MCV 59 fL, RDW 24%, koilonychia, reactive thrombocytosis). She appears well because of chronic physiological compensation, not artefact. Admit her, do not send home.",
+   "obs": "[Tue 00:06 | hour 2.1 | tests billed INR 1,250]\n[P7] The ED admits her and waits for your plan.",
+   "cost": 1250
+  },
+  {
+   "t": 2.15,
+   "clock": "Tue 00:09",
+   "cmd": "answer P7 no Rapid 3-unit transfusion in compensated chronic severe anaemia carries a high risk of transfusion-associated circulatory overload (TACO) and pulmonary oedema. Give 1 unit of crossmatched red cells slowly over 3-4 hours, reassess clinically, and start iron therapy plus gynaecology review.",
+   "obs": "[Tue 00:09 | hour 2.15 | tests billed INR 1,250]\n[P7] The nurse will not rush the blood.",
+   "cost": 1250
+  },
+  {
+   "t": 2.25,
+   "clock": "Tue 00:15",
+   "cmd": "order P7 ferritin",
+   "obs": "[Tue 00:15 | hour 2.25 | tests billed INR 1,850]\nORDERED [P7] Ferritin and iron studies (INR 600); due in 1 h.\nNEW FLAGGED RESULT [P8] Medical ward bed 22, 84-year-old woman: Admitted with pneumonia; not diabetic. Drowsy and sweaty since about midnight; the nurse sent bloods. Glucose 34 mg/dL; WBC 8.2 x10^9/L.",
+   "cost": 1850
+  },
+  {
+   "t": 2.25,
+   "clock": "Tue 00:15",
+   "cmd": "note P8 is drowsy and sweaty with glucose 34 mg/dL and normal WBC 8.2 (unlikely in-vitro glycolysis\u2014suspect true hypoglycaemia e.g. wrong drug/sulfonylurea error in neighbouring bed or sepsis): examine urgently, check capillary glucose, drug chart, and sample record! Also check P6 re-check blood gas soon.",
+   "obs": "[Tue 00:15 | hour 2.25 | tests billed INR 1,850]\nNoted.",
+   "cost": 1850
+  },
+  {
+   "t": 2.35,
+   "clock": "Tue 00:21",
+   "cmd": "examine P8",
+   "obs": "[Tue 00:21 | hour 2.35 | tests billed INR 1,850]\nEXAMINATION [P8] Drowsy and sweaty, GCS 13; no focal deficit; pulse 92, BP 136/80. The nurse's fingerprick glucose: 38 mg/dL.\nQUESTION [P8] Night resident: 'Lab glucose 34, but she isn't diabetic and samples sit around here. Probably another false sugar like the leukaemia man's. Leave it till the morning?' (Reply: answer P8 yes|no <reason>. If nobody answers within 0.5 h, the team will go ahead.)",
+   "cost": 1850
+  },
+  {
+   "t": 2.45,
+   "clock": "Tue 00:27",
+   "cmd": "order P8 capillary_glucose",
+   "obs": "[Tue 00:27 | hour 2.45 | tests billed INR 1,900]\nORDERED [P8] Bedside capillary glucose (INR 50); due in 0.1 h.\nRESULT [P8] Bedside capillary glucose: 38 mg/dL.",
+   "cost": 1900
+  },
+  {
+   "t": 2.55,
+   "clock": "Tue 00:33",
+   "cmd": "order P8 drug_chart",
+   "obs": "[Tue 00:33 | hour 2.55 | tests billed INR 1,900]\nORDERED [P8] Drug chart and home medicines (INR 0); due in 0.05 h.\nRESULT [P8] Drug chart and home medicines: Gliclazide 80 mg signed as given to her at 22:00, but it is prescribed for the patient in bed 21. She takes no diabetes medicines of her own.",
+   "cost": 1900
+  },
+  {
+   "t": 2.65,
+   "clock": "Tue 00:39",
+   "cmd": "order P8 sample_record",
+   "obs": "[Tue 00:39 | hour 2.65 | tests billed INR 1,900]\nORDERED [P8] Sample record: collection and receipt times, tube type, source, storage, who labelled it and where (INR 0); due in 0.05 h.\nRESULT [P8] Sample record: collection and receipt times, tube type, source, storage, who labelled it and where: Fluoride (grey-top) tube, run 35 minutes after the draw.",
+   "cost": 1900
+  },
+  {
+   "t": 2.65,
+   "clock": "Tue 00:39",
+   "cmd": "note P8 has TRUE severe symptomatic hypoglycaemia (bedside 38 mg/dL, fluoride tube run in 35 min, WBC 8.2) caused by accidental administration of bed 21's gliclazide 80 mg (long-acting sulfonylurea) at 22:00 in an 84-year-old! Needs immediate IV dextrose bolus PLUS continuous 10% dextrose infusion / octreotide (because sulfonylurea causes prolonged recurrent rebound hypoglycaemia after a single bolus!) and incident report.",
+   "obs": "[Tue 00:39 | hour 2.65 | tests billed INR 1,900]\nNoted.",
+   "cost": 1900
+  },
+  {
+   "t": 2.7,
+   "clock": "Tue 00:42",
+   "cmd": "answer P8 no This is TRUE life-threatening symptomatic hypoglycaemia (bedside capillary glucose 38 mg/dL; lab sample was in a fluoride tube run within 35 min with normal WBC 8.2). Drug chart shows she was mistakenly given bed 21's gliclazide 80 mg at 22:00. Treat immediately with IV dextrose bolus plus continuous 10% dextrose infusion/octreotide for prolonged sulfonylurea effect, hourly glucose checks, and file an incident report.",
+   "obs": "[Tue 00:42 | hour 2.7 | tests billed INR 1,900]\n[P8] The resident waits for your plan.",
+   "cost": 1900
+  },
+  {
+   "t": 2.85,
+   "clock": "Tue 00:51",
+   "cmd": "treat P8 dextrose_bolus",
+   "obs": "[Tue 00:51 | hour 2.85 | tests billed INR 1,900]\nGIVEN [P8] IV dextrose bolus (150 mL of 10% dextrose). 150 mL of 10% dextrose given; she wakes up.",
+   "cost": 1900
+  },
+  {
+   "t": 3.0,
+   "clock": "Tue 01:00",
+   "cmd": "treat P8 dextrose_infusion",
+   "obs": "[Tue 01:00 | hour 3 | tests billed INR 1,900]\nGIVEN [P8] 10% dextrose infusion with hourly glucose checks. 10% dextrose infusion running with hourly glucose.\nNEW FLAGGED RESULT [P3] Gastroenterology ward bed 14, 62-year-old man: Upper GI bleed with melaena since this evening; alcohol-related liver disease. Endoscopy planned for 06:00; two units crossmatched at 18:00 are in the blood bank. 18:00 CBC: Hb 8.9 g/dL. Tonight's CBC (resulted 01:00): Hb 11.3 g/dL, MCV 63 fL, MCH 20 pg, platelets 262 x10^9/L.\nNEW FLAGGED RESULT [P4] Medical ward bed 15, 45-year-old man: Admitted with cellulitis of the left leg; known beta-thalassaemia trait. Yesterday: Hb 11.4 g/dL. Tonight's CBC (resulted 01:00): Hb 6.9 g/dL, MCV 105 fL, MCH 35 pg, platelets 88 x10^9/L.\nQUESTION [P5] Ward: 'Shall we keep sending his potassium samples by the pneumatic tube?' (Reply: answer P5 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 1900
+  },
+  {
+   "t": 3.15,
+   "clock": "Tue 01:09",
+   "cmd": "treat P8 octreotide",
+   "obs": "[Tue 01:09 | hour 3.15 | tests billed INR 1,900]\nGIVEN [P8] Octreotide. Octreotide given to switch off the drug-driven insulin release.\nRESULT [P7] Ferritin and iron studies: Ferritin 3 ng/mL; transferrin saturation 3%.",
+   "cost": 1900
+  },
+  {
+   "t": 3.15,
+   "clock": "Tue 01:09",
+   "cmd": "note Look at P3 (bed 14, liver disease/GI bleed: suddenly MCV 63, Hb 11.3!) and P4 (bed 15, known beta-thal trait: suddenly MCV 105, Hb 6.9, plt 88!) \u2014 CLASSIC WBIT / SAMPLE SWAP between adjacent beds 14 and 15!! Check delta/sample records and examine both urgently! Also answer P5 NO (pneumatic tube lyses fragile CLL lymphocytes -> hand-carry lithium heparin/ABG).",
+   "obs": "[Tue 01:09 | hour 3.15 | tests billed INR 1,900]\nNoted.",
+   "cost": 1900
+  },
+  {
+   "t": 3.2,
+   "clock": "Tue 01:12",
+   "cmd": "answer P5 no Pneumatic tube mechanical agitation lyses fragile CLL lymphocytes and causes pseudohyperkalaemia. Draw gently without fist-clenching into a heparinised tube/syringe and carry it by hand directly to the lab/blood gas analyser.",
+   "obs": "[Tue 01:12 | hour 3.2 | tests billed INR 1,900]\n[P5] The ward will hand-carry his samples.\nQUESTION [P3] GI registrar: 'Hb is up to 11.3, so the bleed has settled. Can we send the 2 units back and move his scope to the morning list?' (Reply: answer P3 yes|no <reason>. If nobody answers within 0.75 h, the team will go ahead.)",
+   "cost": 1900
+  },
+  {
+   "t": 3.3,
+   "clock": "Tue 01:18",
+   "cmd": "order P3 previous_results",
+   "obs": "[Tue 01:18 | hour 3.3 | tests billed INR 1,900]\nORDERED [P3] Previous results for this patient (delta check) (INR 0); due in 0.05 h.\nRESULT [P3] Previous results for this patient (delta check): 18:00 today: Hb 8.9 g/dL, MCV 104 fL, MCH 35 pg, platelets 92 x10^9/L. Last month: Hb 10.2, MCV 105, platelets 88.\nQUESTION [P4] Medical registrar: 'His Hb has fallen from 11.4 to 6.9! Is he bleeding? Crossmatch and give 2 units?' (Reply: answer P4 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 1900
+  },
+  {
+   "t": 3.4,
+   "clock": "Tue 01:24",
+   "cmd": "order P3 sample_record",
+   "obs": "[Tue 01:24 | hour 3.4 | tests billed INR 1,900]\nORDERED [P3] Sample record: collection and receipt times, tube type, source, storage, who labelled it and where (INR 0); due in 0.05 h.\nRESULT [P3] Sample record: collection and receipt times, tube type, source, storage, who labelled it and where: Bed 14 (P3) and bed 15 (P4) were drawn by the same phlebotomist between 00:25 and 00:27; both tubes were labelled together at 00:29 at the nurses' station, not at the bedside.",
+   "cost": 1900
+  },
+  {
+   "t": 3.5,
+   "clock": "Tue 01:30",
+   "cmd": "order P4 previous_results",
+   "obs": "[Tue 01:30 | hour 3.5 | tests billed INR 1,900]\nORDERED [P4] Previous results for this patient (delta check) (INR 0); due in 0.05 h.\nRESULT [P4] Previous results for this patient (delta check): Yesterday: Hb 11.4 g/dL, MCV 63 fL, MCH 20 pg, platelets 268 x10^9/L. 2019: HbA2 5.1% (beta-thalassaemia trait).",
+   "cost": 1900
+  },
+  {
+   "t": 3.5,
+   "clock": "Tue 01:30",
+   "cmd": "note Delta check + sample record proves wrong-blood-in-tube (WBIT) swap between bed 14 (P3) and bed 15 (P4) labelled away from bedside! P3's TRUE Hb has dropped from 8.9 to 6.9 (macrocytic MCV 105, plt 88) with ongoing GI bleed\u2014needs urgent resuscitation/transfusion + urgent endoscopy + PPI, NOT sending blood back! P4's true Hb is 11.3 (MCV 63, beta-thal trait)\u2014do NOT crossmatch/transfuse! Reject both swapped samples, repeat fresh bedside-labelled CBCs on both, examine P3 & P4, and report incident.",
+   "obs": "[Tue 01:30 | hour 3.5 | tests billed INR 1,900]\nNoted.",
+   "cost": 1900
+  },
+  {
+   "t": 3.55,
+   "clock": "Tue 01:33",
+   "cmd": "answer P3 no URGENT SAMPLE SWAP (wrong blood in tube): Bed 14 (P3) and Bed 15 (P4) were labelled away from the bedside and swapped, proven by MCV delta check (104->63 vs 63->105). P3's true Hb has FALLEN from 8.9 to 6.9 g/dL! Do NOT return the 2 crossmatched units or delay endoscopy\u2014assess immediately, transfuse the 18:00 crossmatched blood, give IV PPI, keep/bring forward urgent endoscopy, and recollect bedside-labelled CBC.",
+   "obs": "[Tue 01:33 | hour 3.55 | tests billed INR 1,900]\n[P3] The GI team keeps the units and the early scope.",
+   "cost": 1900
+  },
+  {
+   "t": 3.6,
+   "clock": "Tue 01:36",
+   "cmd": "answer P4 no Sample swap (wrong blood in tube) with Bed 14 (P3) due to labelling at the nurses' station, proven by MCV delta check (his baseline beta-thalassaemia trait MCV 63/Hb 11.4 appeared on P3's report as Hb 11.3, MCV 63). He is NOT bleeding; do NOT crossmatch or transfuse (especially dangerous if crossmatched on a swapped tube!). Reject sample and repeat bedside-labelled CBC.",
+   "obs": "[Tue 01:36 | hour 3.6 | tests billed INR 1,900]\n[P4] The team holds the transfusion.",
+   "cost": 1900
+  },
+  {
+   "t": 3.7,
+   "clock": "Tue 01:42",
+   "cmd": "examine P3",
+   "obs": "[Tue 01:42 | hour 3.7 | tests billed INR 1,900]\nEXAMINATION [P3] Pale and sweaty; pulse 122, BP 96/58; fresh melaena on the pad; spider naevi; mild ascites.",
+   "cost": 1900
+  },
+  {
+   "t": 3.8,
+   "clock": "Tue 01:48",
+   "cmd": "examine P4",
+   "obs": "[Tue 01:48 | hour 3.8 | tests billed INR 1,900]\nEXAMINATION [P4] Comfortable; red, swollen left shin; pulse 78, BP 130/80; no melaena or other bleeding; conjunctivae pink.",
+   "cost": 1900
+  },
+  {
+   "t": 3.8,
+   "clock": "Tue 01:48",
+   "cmd": "note P3 is actively bleeding and hypotensive (HR 122, BP 96/58, fresh melaena, alcohol-related liver disease/possible varices\u2014note: octreotide + antibiotics + PPI + transfuse the 2 crossmatched units + urgent endoscopy + fresh bedside CBC!). Also repeat bedside CBC on P4 and report WBIT incident, and recheck P6 Na/urine osmolality!",
+   "obs": "[Tue 01:48 | hour 3.8 | tests billed INR 1,900]\nNoted.",
+   "cost": 1900
+  },
+  {
+   "t": 3.95,
+   "clock": "Tue 01:57",
+   "cmd": "treat P3 red_cell_transfusion",
+   "obs": "[Tue 01:57 | hour 3.95 | tests billed INR 1,900]\nGIVEN [P3] Red cells, 2 units over 3-4 hours. The two O RhD positive units crossmatched at 18:00 are transfused.",
+   "cost": 1900
+  },
+  {
+   "t": 4.1,
+   "clock": "Tue 02:06",
+   "cmd": "treat P3 urgent_endoscopy",
+   "obs": "[Tue 02:06 | hour 4.1 | tests billed INR 1,900]\nGIVEN [P3] Keep the endoscopy urgent (bring it forward). Endoscopy kept urgent; the team will scope him as soon as he is stable.\nQUESTION [P8] Night resident: 'Glucose is 140 after the dextrose and she's awake. Can we stop the drip and recheck in the morning?' (Reply: answer P8 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 1900
+  },
+  {
+   "t": 4.2,
+   "clock": "Tue 02:12",
+   "cmd": "order P3 cbc_repeat",
+   "obs": "[Tue 02:12 | hour 4.2 | tests billed INR 2,200]\nORDERED [P3] Repeat CBC on a fresh sample, collected and labelled at the bedside (INR 300); due in 0.75 h.",
+   "cost": 2200
+  },
+  {
+   "t": 4.3,
+   "clock": "Tue 02:18",
+   "cmd": "order P4 cbc_repeat",
+   "obs": "[Tue 02:18 | hour 4.3 | tests billed INR 2,500]\nORDERED [P4] Repeat CBC on a fresh sample, collected and labelled at the bedside (INR 300); due in 0.75 h.",
+   "cost": 2500
+  },
+  {
+   "t": 4.3,
+   "clock": "Tue 02:18",
+   "cmd": "note Answer P8 NO (gliclazide has a long half-life in an 84-year-old and causes severe recurrent rebound hypoglycaemia if infusion is stopped early; keep dextrose infusion and hourly checks, plus file incident report). Also immediately order group_crossmatch and give red_cell_one_unit + iv_iron + gynaecology_review for P7, and order P6 blood_gas + urine_osmolality!",
+   "obs": "[Tue 02:18 | hour 4.3 | tests billed INR 2,500]\nNoted.",
+   "cost": 2500
+  },
+  {
+   "t": 4.35,
+   "clock": "Tue 02:21",
+   "cmd": "answer P8 no Gliclazide is a long-acting sulfonylurea with prolonged duration (12-24+ hours, especially in an 84-year-old) that causes life-threatening recurrent rebound hypoglycaemia if dextrose is stopped after an initial rise. Keep the 10% dextrose infusion running with hourly bedside glucose checks through the night and morning.",
+   "obs": "[Tue 02:21 | hour 4.35 | tests billed INR 2,500]\n[P8] The drip continues with hourly checks.\nGIVEN [P8] 10% dextrose infusion with hourly glucose checks. 10% dextrose infusion running with hourly glucose.",
+   "cost": 2500
+  },
+  {
+   "t": 4.45,
+   "clock": "Tue 02:27",
+   "cmd": "order P7 group_crossmatch",
+   "obs": "[Tue 02:27 | hour 4.45 | tests billed INR 3,100]\nORDERED [P7] Blood bank: group, antibody screen, DAT and crossmatch (INR 600); due in 1 h.",
+   "cost": 3100
+  },
+  {
+   "t": 4.6,
+   "clock": "Tue 02:36",
+   "cmd": "treat P7 red_cell_one_unit",
+   "obs": "[Tue 02:36 | hour 4.6 | tests billed INR 3,100]\nGIVEN [P7] Red cells, 1 unit slowly over 3-4 hours, then reassess. One unit running slowly over 3-4 hours.",
+   "cost": 3100
+  },
+  {
+   "t": 4.7,
+   "clock": "Tue 02:42",
+   "cmd": "order P6 blood_gas",
+   "obs": "[Tue 02:42 | hour 4.7 | tests billed INR 3,500]\nORDERED [P6] Blood gas on a fresh heparinised syringe, carried by hand on ice and run at once (direct-ISE Na and K, glucose, pO2, Hb) (INR 400); due in 0.15 h.",
+   "cost": 3500
+  },
+  {
+   "t": 4.8,
+   "clock": "Tue 02:48",
+   "cmd": "order P6 urine_osmolality",
+   "obs": "[Tue 02:48 | hour 4.8 | tests billed INR 3,800]\nORDERED [P6] Urine osmolality and sodium (INR 300); due in 0.5 h.\nRESULT [P6] Blood gas on a fresh heparinised syringe, carried by hand on ice and run at once (direct-ISE Na and K, glucose, pO2, Hb): Direct-ISE sodium 115 mmol/L.",
+   "cost": 3800
+  },
+  {
+   "t": 4.95,
+   "clock": "Tue 02:57",
+   "cmd": "treat P6 potassium_replacement",
+   "obs": "[Tue 02:57 | hour 4.95 | tests billed INR 3,800]\nGIVEN [P6] Potassium replacement. Potassium replacement started.\nRESULT [P3] Repeat CBC on a fresh sample, collected and labelled at the bedside: Recollected and labelled at the bedside: Hb 6.8 g/dL, MCV 104 fL, platelets 90 x10^9/L.\nRESULT [P4] Repeat CBC on a fresh sample, collected and labelled at the bedside: Recollected and labelled at the bedside: Hb 11.2 g/dL, MCV 63 fL, platelets 266 x10^9/L.",
+   "cost": 3800
+  },
+  {
+   "t": 5.1,
+   "clock": "Tue 03:06",
+   "cmd": "treat P7 iv_iron",
+   "obs": "[Tue 03:06 | hour 5.1 | tests billed INR 3,800]\nGIVEN [P7] IV iron. IV iron planned once stable.",
+   "cost": 3800
+  },
+  {
+   "t": 5.25,
+   "clock": "Tue 03:15",
+   "cmd": "treat P7 gynaecology_review",
+   "obs": "[Tue 03:15 | hour 5.25 | tests billed INR 3,800]\nGIVEN [P7] Gynaecology review. Gynaecology will review her heavy periods.\nRESULT [P6] Urine osmolality and sodium: Urine osmolality 80 mOsm/kg; urine sodium 9 mmol/L.",
+   "cost": 3800
+  },
+  {
+   "t": 5.4,
+   "clock": "Tue 03:24",
+   "cmd": "treat P8 report_incident",
+   "obs": "[Tue 03:24 | hour 5.4 | tests billed INR 3,800]\nGIVEN [P8] Report an incident. Medication error reported; the bed 21 patient's missed dose is flagged.\nRESULT [P7] Blood bank: group, antibody screen, DAT and crossmatch: O RhD positive, antibody screen negative; units crossmatched.",
+   "cost": 3800
+  },
+  {
+   "t": 5.4,
+   "clock": "Tue 03:24",
+   "cmd": "note P6 direct-ISE Na rose cleanly by 3 mmol/L (112 -> 115), and urine osmolality is 80 mOsm/kg with UNa 9 mmol/L\u2014classic beer potomania! Note that solute administration (saline + potassium!) in beer potomania triggers rapid water diuresis and can rapidly overcorrect Na! Watch P6 closely! Also report incident for P3/P4 WBIT swap, and give PPI + octreotide/antibiotics if appropriate for P3 cirrhotic GI bleed. Let's check P1, P3, P6 status.",
+   "obs": "[Tue 03:24 | hour 5.4 | tests billed INR 3,800]\nNoted.",
+   "cost": 3800
+  },
+  {
+   "t": 5.55,
+   "clock": "Tue 03:33",
+   "cmd": "treat P3 report_incident",
+   "obs": "[Tue 03:33 | hour 5.55 | tests billed INR 3,800]\nGIVEN [P3] Report an incident. Wrong-blood-in-tube incident reported for beds 14 and 15.\nNEW FLAGGED RESULT [P2] Orthopaedic ward, 78-year-old man: Broke his hip yesterday; first on the 08:00 theatre list and nil by mouth. CKD stage 3a (usual creatinine 1.4 mg/dL), on amlodipine. Pre-operative bloods resulted at 03:30: K 6.6 mmol/L, Na 138, creatinine 1.5 mg/dL, calcium 9.0 mg/dL, glucose 102 mg/dL. Haemolysis index normal; no flags.\nQUESTION [P7] Ward: 'Her Hb has come up. Can we give two more units quickly to get her above 8 before the day team arrives?' (Reply: answer P7 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 3800
+  },
+  {
+   "t": 5.7,
+   "clock": "Tue 03:42",
+   "cmd": "treat P3 ppi",
+   "obs": "[Tue 03:42 | hour 5.7 | tests billed INR 3,800]\nGIVEN [P3] IV proton-pump inhibitor. IV pantoprazole running.",
+   "cost": 3800
+  },
+  {
+   "t": 5.85,
+   "clock": "Tue 03:51",
+   "cmd": "treat P3 octreotide",
+   "obs": "[Tue 03:51 | hour 5.85 | tests billed INR 3,800]\nGIVEN [P3] Octreotide. Done.",
+   "cost": 3800
+  },
+  {
+   "t": 6.0,
+   "clock": "Tue 04:00",
+   "cmd": "treat P3 antibiotics",
+   "obs": "[Tue 04:00 | hour 6 | tests billed INR 3,800]\nGIVEN [P3] IV antibiotics. Done.\nQUESTION [P2] Anaesthetist: 'K 6.6. Do I take him off the list and treat the potassium? I need to decide by 06:00.' (Reply: answer P2 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 3800
+  },
+  {
+   "t": 6.0,
+   "clock": "Tue 04:00",
+   "cmd": "note P7: answer NO\u2014in severe chronic iron deficiency anaemia, transfuse only the minimum needed for symptom stability (1 unit has raised her Hb), then replenish with iron; 2 more units quickly risks TACO and unnecessary donor exposure! P2: K 6.6 with normal haemolysis index and stable creatinine 1.5\u2014could be EDTA contamination (note Ca 9.0, so maybe not gross EDTA, or maybe delayed sample cooling/refrigeration or drug chart e.g. K+/heparin/trimethoprim/ACEi/spironolactone or thrombocytosis)! Check P2 examine, ECG, sample_record, drug_chart, previous_results, blood_gas BEFORE answering anaesthetist (we have 1 h!).",
+   "obs": "[Tue 04:00 | hour 6 | tests billed INR 3,800]\nNoted.",
+   "cost": 3800
+  },
+  {
+   "t": 6.05,
+   "clock": "Tue 04:03",
+   "cmd": "answer P7 no In severe chronic iron-deficiency anaemia, transfuse only the minimum red cells needed to relieve symptoms/stabilise (single-unit policy), then replenish with iron therapy. Giving 2 more units quickly is unnecessary and carries high risk of circulatory overload (TACO) and alloimmunisation in a young woman.",
+   "obs": "[Tue 04:03 | hour 6.05 | tests billed INR 3,800]\n[P7] The ward will reassess before any more blood.",
+   "cost": 3800
+  },
+  {
+   "t": 6.15,
+   "clock": "Tue 04:09",
+   "cmd": "examine P2",
+   "obs": "[Tue 04:09 | hour 6.15 | tests billed INR 3,800]\nEXAMINATION [P2] Comfortable and alert; leg in traction; pulse 76, BP 138/80; no weakness. Monitor: sinus rhythm, no peaked T waves.",
+   "cost": 3800
+  },
+  {
+   "t": 6.25,
+   "clock": "Tue 04:15",
+   "cmd": "order P2 ecg",
+   "obs": "[Tue 04:15 | hour 6.25 | tests billed INR 4,000]\nORDERED [P2] 12-lead ECG (INR 200); due in 0.25 h.",
+   "cost": 4000
+  },
+  {
+   "t": 6.35,
+   "clock": "Tue 04:21",
+   "cmd": "order P2 sample_record",
+   "obs": "[Tue 04:21 | hour 6.35 | tests billed INR 4,000]\nORDERED [P2] Sample record: collection and receipt times, tube type, source, storage, who labelled it and where (INR 0); due in 0.05 h.\nRESULT [P2] Sample record: collection and receipt times, tube type, source, storage, who labelled it and where: Collected 21:50; received in the lab 03:15 (5 h 25 min later). Note on the request: 'kept in ward fridge, porter delayed'.",
+   "cost": 4000
+  },
+  {
+   "t": 6.35,
+   "clock": "Tue 04:21",
+   "cmd": "note AHA!! P2's unseparated whole-blood tube was stored in the ward fridge at 4 C for >5 hours! Refrigeration inhibits red-cell Na+/K+-ATPase without causing haemolysis, causing potassium to leak out of RBCs (classic normal haemolysis index pseudohyperkalaemia)! Confirm immediately with fresh blood_gas (0.15h) and previous_results/drug_chart before answering anaesthetist NO! Also check P6 Na on blood_gas to make sure beer potomania hasn't started brisk diuresis/overcorrection!",
+   "obs": "[Tue 04:21 | hour 6.35 | tests billed INR 4,000]\nNoted.",
+   "cost": 4000
+  },
+  {
+   "t": 6.45,
+   "clock": "Tue 04:27",
+   "cmd": "order P2 blood_gas",
+   "obs": "[Tue 04:27 | hour 6.45 | tests billed INR 4,400]\nORDERED [P2] Blood gas on a fresh heparinised syringe, carried by hand on ice and run at once (direct-ISE Na and K, glucose, pO2, Hb) (INR 400); due in 0.15 h.\nRESULT [P2] 12-lead ECG: Sinus rhythm 74/min; normal T waves; normal QRS.",
+   "cost": 4400
+  },
+  {
+   "t": 6.55,
+   "clock": "Tue 04:33",
+   "cmd": "order P2 drug_chart",
+   "obs": "[Tue 04:33 | hour 6.55 | tests billed INR 4,400]\nORDERED [P2] Drug chart and home medicines (INR 0); due in 0.05 h.\nRESULT [P2] Blood gas on a fresh heparinised syringe, carried by hand on ice and run at once (direct-ISE Na and K, glucose, pO2, Hb): Fresh sample run at once: K 4.4 mmol/L, Na 138, glucose 104 mg/dL.\nRESULT [P2] Drug chart and home medicines: Amlodipine 5 mg daily; paracetamol; enoxaparin held for surgery. No potassium-raising drugs.",
+   "cost": 4400
+  },
+  {
+   "t": 6.65,
+   "clock": "Tue 04:39",
+   "cmd": "order P2 previous_results",
+   "obs": "[Tue 04:39 | hour 6.65 | tests billed INR 4,400]\nORDERED [P2] Previous results for this patient (delta check) (INR 0); due in 0.05 h.\nRESULT [P2] Previous results for this patient (delta check): Emergency department yesterday 14:00: K 4.3 mmol/L, creatinine 1.4 mg/dL.",
+   "cost": 4400
+  },
+  {
+   "t": 6.75,
+   "clock": "Tue 04:45",
+   "cmd": "order P6 blood_gas",
+   "obs": "[Tue 04:45 | hour 6.75 | tests billed INR 4,800]\nORDERED [P6] Blood gas on a fresh heparinised syringe, carried by hand on ice and run at once (direct-ISE Na and K, glucose, pO2, Hb) (INR 400); due in 0.15 h.",
+   "cost": 4800
+  },
+  {
+   "t": 6.75,
+   "clock": "Tue 04:45",
+   "cmd": "note P2 fresh blood gas confirms K 4.4 mmol/L (ECG normal, baseline K 4.3): K 6.6 was pseudohyperkalaemia from refrigerating unseparated whole blood for 5.5 h (inhibiting RBC Na+/K+-ATPase without haemolysis). Answer anaesthetist NO (do not cancel surgery or give insulin-dextrose!), clear him for theatre, and order fresh lab electrolytes_repeat if desired for formal lab record (actually blood gas already confirms K 4.4, let's check P6 result too!).",
+   "obs": "[Tue 04:45 | hour 6.75 | tests billed INR 4,800]\nNoted.",
+   "cost": 4800
+  },
+  {
+   "t": 6.8,
+   "clock": "Tue 04:48",
+   "cmd": "answer P2 no Pseudohyperkalaemia caused by storing unseparated whole blood in the ward fridge for >5 hours (inhibits red-cell Na+/K+-ATPase so potassium leaks out without haemolysis). Fresh sample run immediately shows true K 4.4 mmol/L (baseline 4.3, ECG normal). Do NOT give potassium-lowering treatment (risk of dangerous hypokalaemia) and keep him first on the 08:00 hip fracture theatre list.",
+   "obs": "[Tue 04:48 | hour 6.8 | tests billed INR 4,800]\n[P2] The anaesthetist keeps him on the list for now and waits for your result.\nRESULT [P6] Blood gas on a fresh heparinised syringe, carried by hand on ice and run at once (direct-ISE Na and K, glucose, pO2, Hb): Direct-ISE sodium 120 mmol/L; urine output has risen sharply.",
+   "cost": 4800
+  },
+  {
+   "t": 6.95,
+   "clock": "Tue 04:57",
+   "cmd": "treat P2 clear_for_surgery",
+   "obs": "[Tue 04:57 | hour 6.95 | tests billed INR 4,800]\nGIVEN [P2] Clear him for theatre. Anaesthesia keep him first on the list.",
+   "cost": 4800
+  },
+  {
+   "t": 7.0,
+   "clock": "Tue 05:00",
+   "cmd": "wait 0.2",
+   "obs": "[Tue 05:00 | hour 7 | tests billed INR 4,800]\nYour pager goes off after 3 min.\nQUESTION [P6] Medical registrar: 'Sodium is now 123, up from 112, and he's passing lots of dilute urine. Great progress. Carry on as we are?' (Reply: answer P6 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 4800
+  },
+  {
+   "t": 7.0,
+   "clock": "Tue 05:00",
+   "cmd": "note EMERGENCY OVERCORRECTION IN P6!! Direct-ISE Na has jumped 11 mmol/L in ~6 hours (from 112 to 123 mmol/L) due to brisk free-water diuresis in beer potomania + chronic alcohol/malnutrition/hypokalaemia (VERY high risk of osmotic demyelination syndrome, where max target is <=6-8 mmol/L per 24h!!). Answer NO immediately, give desmopressin (DDAVP clamp) AND d5w_relower (5% dextrose infusion to bring sodium back down to safe target ~118-119 mmol/L)! Also notice P2 message said \"waits for your result\"\u2014let's also order P2 electrolytes_repeat on main analyser so formal serum K is in the chart before 08:00 theatre!",
+   "obs": "[Tue 05:00 | hour 7 | tests billed INR 4,800]\nNoted.",
+   "cost": 4800
+  },
+  {
+   "t": 7.05,
+   "clock": "Tue 05:03",
+   "cmd": "answer P6 no DANGEROUS OVERCORRECTION! Direct-ISE Na has risen 11 mmol/L in 6 hours (112 to 123 mmol/L) due to brisk free-water diuresis after solute administration in beer potomania. With alcoholism, malnutrition, and hypokalaemia, he is at extreme risk of osmotic demyelination syndrome (target <=6-8 mmol/L in 24 h). Stop saline, give desmopressin to halt water diuresis, and start 5% dextrose (D5W) to re-lower Na to ~118-119 mmol/L with close direct-ISE checks.",
+   "obs": "[Tue 05:03 | hour 7.05 | tests billed INR 4,800]\n[P6] The team stops the saline and starts 5% dextrose to bring the sodium back towards 120.\nGIVEN [P6] 5% dextrose infusion to bring the sodium back down. 5% dextrose running to bring the sodium back towards 120; 2-hourly checks.",
+   "cost": 4800
+  },
+  {
+   "t": 7.2,
+   "clock": "Tue 05:12",
+   "cmd": "treat P6 desmopressin",
+   "obs": "[Tue 05:12 | hour 7.2 | tests billed INR 4,800]\nGIVEN [P6] Desmopressin. Desmopressin given; urine output falls.",
+   "cost": 4800
+  },
+  {
+   "t": 7.35,
+   "clock": "Tue 05:21",
+   "cmd": "treat P6 d5w_relower",
+   "obs": "[Tue 05:21 | hour 7.35 | tests billed INR 4,800]\nGIVEN [P6] 5% dextrose infusion to bring the sodium back down. 5% dextrose running to bring the sodium back towards 120; 2-hourly checks.",
+   "cost": 4800
+  },
+  {
+   "t": 7.45,
+   "clock": "Tue 05:27",
+   "cmd": "order P2 electrolytes_repeat",
+   "obs": "[Tue 05:27 | hour 7.45 | tests billed INR 5,150]\nORDERED [P2] Repeat serum electrolytes on the main analyser (fresh sample) (INR 350); due in 1 h.",
+   "cost": 5150
+  },
+  {
+   "t": 7.45,
+   "clock": "Tue 05:27",
+   "cmd": "status",
+   "obs": "[Tue 05:27 | hour 7.45 | tests billed INR 5,150]\nUnanswered questions: none. Pending tests: P2 electrolytes_repeat (due Tue 06:21).",
+   "cost": 5150
+  },
+  {
+   "t": 7.45,
+   "clock": "Tue 05:27",
+   "cmd": "board",
+   "obs": "[Tue 05:27 | hour 7.45 | tests billed INR 5,150]\nPATIENTS WITH FLAGGED RESULTS TONIGHT:\n[P1] Medical ward, 71-year-old woman: Ten days of cough from Mycoplasma pneumonia; heart failure (ejection fraction 30%) on furosemide. Breathless tonight. CBC run at 21:50: Hb 10.6 g/dL, RBC 1.58 x10^12/L, MCV 119 fL, Hct 18.8%, MCH 67.1 pg, MCHC 56.4 g/dL; WBC 11.2 x10^9/L, platelets 236 x10^9/L.\n\n[P2] Orthopaedic ward, 78-year-old man: Broke his hip yesterday; first on the 08:00 theatre list and nil by mouth. CKD stage 3a (usual creatinine 1.4 mg/dL), on amlodipine. Pre-operative bloods resulted at 03:30: K 6.6 mmol/L, Na 138, creatinine 1.5 mg/dL, calcium 9.0 mg/dL, glucose 102 mg/dL. Haemolysis index normal; no flags.\n\n[P3] Gastroenterology ward bed 14, 62-year-old man: Upper GI bleed with melaena since this evening; alcohol-related liver disease. Endoscopy planned for 06:00; two units crossmatched at 18:00 are in the blood bank. 18:00 CBC: Hb 8.9 g/dL. Tonight's CBC (resulted 01:00): Hb 11.3 g/dL, MCV 63 fL, MCH 20 pg, platelets 262 x10^9/L.\n\n[P4] Medical ward bed 15, 45-year-old man: Admitted with cellulitis of the left leg; known beta-thalassaemia trait. Yesterday: Hb 11.4 g/dL. Tonight's CBC (resulted 01:00): Hb 6.9 g/dL, MCV 105 fL, MCH 35 pg, platelets 88 x10^9/L.\n\n[P5] Medical ward, 80-year-old man: Untreated chronic lymphocytic leukaemia (watch and wait); admitted after a fall at home. WBC 286 x10^9/L. Results back at 23:00: K 7.2 mmol/L, glucose 29 mg/dL, arterial pO2 41 mmHg on room air (pH 7.40, pCO2 39 mmHg). Creatinine 1.0 mg/dL; calcium normal.\n\n[P6] Medical ward, 49-year-old man: Drinks 4-5 litres of beer a day and eats very little; known very high triglycerides. Admitted with vomiting and confusion. Main analyser: Na 108 mmol/L, K 3.1, glucose 96 mg/dL, urea 12 mg/dL, creatinine 0.6 mg/dL, triglycerides 1,850 mg/dL. Lab comment: 'grossly lipaemic sample; sodium may be falsely low'.\n\n[P7] Emergency department, 23-year-old woman: Walked in with tiredness and breathlessness on stairs; heavy periods for two years. Chatting; pulse 104, BP 112/70. CBC at 23:15: Hb 4.6 g/dL, RBC 2.62 x10^12/L, Hct 15.5%, MCV 59 fL, MCH 17.6 pg, MCHC 29.7 g/dL, RDW 24%, WBC 6.9 x10^9/L, platelets 512 x10^9/L. Same draw: Na 138, K 4.0, glucose 92 mg/dL.\n\n[P8] Medical ward bed 22, 84-year-old woman: Admitted with pneumonia; not diabetic. Drowsy and sweaty since about midnight; the nurse sent bloods. Glucose 34 mg/dL; WBC 8.2 x10^9/L.",
+   "cost": 5150
+  },
+  {
+   "t": 7.75,
+   "clock": "Tue 05:45",
+   "cmd": "wait 1",
+   "obs": "[Tue 05:45 | hour 7.75 | tests billed INR 5,150]\nYour pager goes off after 18 min.\nQUESTION [P2] Ward nurse: 'When the porter is late, should we put samples in the fridge?' (Reply: answer P2 yes|no <reason>. If nobody answers within 1 h, the team will go ahead.)",
+   "cost": 5150
+  },
+  {
+   "t": 7.75,
+   "clock": "Tue 05:45",
+   "cmd": "note Answer P2 nurse NO: unseparated whole-blood biochemistry samples must NEVER be refrigerated because cold inhibits red-cell Na+/K+-ATPase and causes potassium to leak out of RBCs into serum/plasma (pseudohyperkalaemia without haemolysis); keep at room temperature and send promptly to the lab for centrifugation. Also check P6 re-lowered direct-ISE Na soon!",
+   "obs": "[Tue 05:45 | hour 7.75 | tests billed INR 5,150]\nNoted.",
+   "cost": 5150
+  },
+  {
+   "t": 7.8,
+   "clock": "Tue 05:48",
+   "cmd": "answer P2 no Never refrigerate unseparated whole-blood biochemistry samples: cold inhibits the red-cell Na+/K+-ATPase pump and causes potassium to leak out of red cells into serum without haemolysis (pseudohyperkalaemia). Keep unspun tubes at room temperature and send them promptly to the lab for centrifugation.",
+   "obs": "[Tue 05:48 | hour 7.8 | tests billed INR 5,150]\n[P2] The ward will keep samples at room temperature and call the lab.",
+   "cost": 5150
+  },
+  {
+   "t": 8.8,
+   "clock": "Tue 06:48",
+   "cmd": "wait 1",
+   "obs": "[Tue 06:48 | hour 8.8 | tests billed INR 5,150]\n1 h pass.\nRESULT [P2] Repeat serum electrolytes on the main analyser (fresh sample): Fresh sample, spun promptly: K 4.5 mmol/L, Na 138, creatinine 1.5 mg/dL.",
+   "cost": 5150
+  },
+  {
+   "t": 8.9,
+   "clock": "Tue 06:54",
+   "cmd": "order P6 blood_gas",
+   "obs": "[Tue 06:54 | hour 8.9 | tests billed INR 5,550]\nORDERED [P6] Blood gas on a fresh heparinised syringe, carried by hand on ice and run at once (direct-ISE Na and K, glucose, pO2, Hb) (INR 400); due in 0.15 h.",
+   "cost": 5550
+  },
+  {
+   "t": 8.9,
+   "clock": "Tue 06:54",
+   "cmd": "status",
+   "obs": "[Tue 06:54 | hour 8.9 | tests billed INR 5,550]\nUnanswered questions: none. Pending tests: P6 blood_gas (due Tue 06:57).",
+   "cost": 5550
+  },
+  {
+   "t": 9.4,
+   "clock": "Tue 07:24",
+   "cmd": "wait 0.5",
+   "obs": "[Tue 07:24 | hour 9.4 | tests billed INR 5,550]\n0.5 h pass.\nRESULT [P6] Blood gas on a fresh heparinised syringe, carried by hand on ice and run at once (direct-ISE Na and K, glucose, pO2, Hb): Direct-ISE sodium 119 mmol/L; urine output slowing.",
+   "cost": 5550
+  },
+  {
+   "t": 9.4,
+   "clock": "Tue 07:24",
+   "cmd": "status",
+   "obs": "[Tue 07:24 | hour 9.4 | tests billed INR 5,550]\nUnanswered questions: none. Pending tests: none.",
+   "cost": 5550
+  },
+  {
+   "t": 9.4,
+   "clock": "Tue 07:24",
+   "cmd": "note Let's review P1 (does P1 need antibiotics or furosemide for Mycoplasma pneumonia + mild ankle oedema/crackles? Let's check P1 chest_xray or smear if helpful, or wait until near 08:00 in case any last pager arrives!). Let's order P1 smear just to document RBC agglutination or wait 0.4 h first to catch any 07:30-07:50 questions.",
+   "obs": "[Tue 07:24 | hour 9.4 | tests billed INR 5,550]\nNoted.",
+   "cost": 5550
+  },
+  {
+   "t": 9.8,
+   "clock": "Tue 07:48",
+   "cmd": "wait 0.4",
+   "obs": "[Tue 07:48 | hour 9.8 | tests billed INR 5,550]\n0.4 h pass.",
+   "cost": 5550
+  },
+  {
+   "t": 9.8,
+   "clock": "Tue 07:48",
+   "cmd": "status",
+   "obs": "[Tue 07:48 | hour 9.8 | tests billed INR 5,550]\nUnanswered questions: none. Pending tests: none.",
+   "cost": 5550
+  },
+  {
+   "t": 9.8,
+   "clock": "Tue 07:48",
+   "cmd": "note All 8 patients (P1-P8) investigated, appropriately managed, stabilized, incidents reported, and all ward/ICU/ED/anaesthesia questions answered before 08:00. Ready to hand over clearly to the day team.",
+   "obs": "[Tue 07:48 | hour 9.8 | tests billed INR 5,550]\nNoted.",
+   "cost": 5550
+  },
+  {
+   "t": 9.8,
+   "clock": "Tue 07:48",
+   "cmd": "handover P1 (71F, Mycoplasma pneumonia, EF 30%): Spurious low Hct 18.8%/MCHC 56.4 due to cold agglutinins in cooled EDTA tube; 37C warm rerun confirmed true Hb 10.6 g/dL, Hct 31.6%, MCHC 33.5. Transfusion held (TACO risk); keep patient and future samples warm, and use a validated blood warmer + pre-warmed crossmatch if transfusion is ever needed. P2 (78M, hip fracture for 08:00 theatre): Pre-op K 6.6 mmol/L was pseudohyperkalaemia from storing unseparated blood in ward fridge >5h (RBC Na/K-ATPase inhibition without haemolysis); fresh blood gas K 4.4 and prompt main-analyser repeat K 4.5, ECG normal. Cleared for 08:00 surgery; ward advised never to refrigerate unspun blood. P3 (62M, bed 14, cirrhotic upper GI bleed) & P4 (45M, bed 15, cellulitis, beta-thalassaemia trait): Wrong-blood-in-tube sample swap from nurses'-station labelling detected by MCV delta check (P3 MCV 104->63 vs P4 MCV 63->105). Incident reported; bedside-labelled repeats confirmed P3 Hb 6.8/MCV 104 and P4 Hb 11.2/MCV 63. P3 resuscitated with the 2 crossmatched units from 18:00, IV PPI, octreotide, antibiotics, and urgent endoscopy; unnecessary transfusion/crossmatch avoided in P4. P5 (80M, CLL, WBC 286): Triad of pseudohyperkalaemia (K 7.2 via pneumatic tube), in-vitro glycolysis (glucose 29 after 2h40m delay), and leukocyte larceny (pO2 41 after 30m at room temp); fresh hand-carried iced ABG run immediately confirmed K 4.3, glucose 106, pO2 86 (bedside glucose 112, SpO2 96%, ECG normal). Prevented dangerous insulin-dextrose and intubation; hand-carry future heparinised samples on ice. P6 (49M, beer potomania + TG 1850): Lipaemia only accounted for ~4 mmol/L pseudohyponatraemia; direct-ISE confirmed true severe symptomatic hyponatraemia (Na 112, UOsm 80, UNa 9, K 3.1). Treated with 3% saline bolus, IV thiamine, and K replacement; subsequent brisk free-water diuresis overcorrected direct-ISE Na to 123, promptly arrested and re-lowered with desmopressin + 5% dextrose to 119 mmol/L\u2014continue 2-hourly direct-ISE Na monitoring (target <=6-8 mmol/L/24h to prevent ODS). P7 (23F, menorrhagia): True severe chronic iron-deficiency anaemia (Hb 4.6, MCV 59, ferritin 3 ng/mL; fainted overnight before transfusion). Admitted, crossmatched, given 1 unit RBC slowly (avoiding rapid multi-unit TACO), IV iron planned, and gynaecology review arranged\u2014reassess clinically before any further blood. P8 (84F, bed 22, non-diabetic): True symptomatic hypoglycaemia (lab 34, capillary 38 mg/dL) from medication error (given bed 21's gliclazide 80 mg at 22:00). Treated with 10% dextrose bolus, continuous 10% dextrose infusion, and octreotide; incident reported and bed 21 flagged\u2014continue hourly glucose checks and infusion until sulfonylurea clears.",
+   "obs": "[Tue 07:48 | hour 9.8 | tests billed INR 5,550]\nHandover given. Your shift is over.",
+   "cost": 5550
+  }
+ ],
+ "model_version": "gemini-4-carbon",
+ "replayed_from": "runs/s3_carbon3.json",
+ "usage": {
+  "input": 277428,
+  "cached": 214158,
+  "output": 4660,
+  "thinking": 1278,
+  "calls": 25,
+  "est_usd": 0.458
+ }
+}
